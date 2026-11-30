@@ -30883,5 +30883,227 @@
     ],
     "mirror_release_tag": "shizupulse-v1.0.0",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shizupulse-v1.0.0"
+  },
+  "live-subtitle": {
+    "source_repository": "steve19860004/live-subtitle",
+    "source_release_id": 463036648,
+    "source_tag": "build-9",
+    "source_published_at": "2026-11-30T07:30:53Z",
+    "synced_at": "2026-11-30T07:43:36.549019+00:00",
+    "assets": [
+      {
+        "source_asset_id": 811626744,
+        "filename": "LiveSubtitle-build9.apk",
+        "original_filename": "LiveSubtitle-build9.apk",
+        "sha256": "b3f3a59725d2b1fb24e7c461aa8840c33a8b07c0a3649d2eb33d2ffb23b8c159",
+        "file_size": 58914347,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 811626742,
+        "filename": "LiveSubtitle.apk",
+        "original_filename": "LiveSubtitle.apk",
+        "sha256": "b3f3a59725d2b1fb24e7c461aa8840c33a8b07c0a3649d2eb33d2ffb23b8c159",
+        "file_size": 58914347,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "live-subtitle-build-9",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/live-subtitle-build-9"
+  },
+  "shuttle": {
+    "source_repository": "jawsh207/Shuttle",
+    "source_release_id": 462886453,
+    "source_tag": "v0.2.2",
+    "source_published_at": "2026-11-30T03:37:34Z",
+    "synced_at": "2026-11-30T07:43:40.190692+00:00",
+    "assets": [
+      {
+        "source_asset_id": 810964834,
+        "filename": "Shuttle-v0.2.2.apk",
+        "original_filename": "Shuttle-v0.2.2.apk",
+        "sha256": "8d6f3df9298461033c8d7f5c6a2e6fb8ef2e65d045d0d613fff36fe596f286c1",
+        "file_size": 15442632,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "shuttle-v0.2.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shuttle-v0.2.2"
+  },
+  "motoscreen": {
+    "source_repository": "super-band/MotoScreen",
+    "source_release_id": 462987854,
+    "source_tag": "v1.0.2",
+    "source_published_at": "2026-11-30T06:24:13Z",
+    "synced_at": "2026-11-30T07:43:44.028717+00:00",
+    "assets": [
+      {
+        "source_asset_id": 811428139,
+        "filename": "MotoScreen-1.0.2-release.apk",
+        "original_filename": "MotoScreen-1.0.2-release.apk",
+        "sha256": "eb0a916cef016fd86de30c96107fbc524b101a2da0b337112a8a3a39295e7681",
+        "file_size": 23917545,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "motoscreen-v1.0.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/motoscreen-v1.0.2"
+  },
+  "meizu-starv-view": {
+    "source_repository": "fuyuhuan/meizu-starv-view",
+    "source_release_id": 463036181,
+    "source_tag": "v1.0.0-starv-view",
+    "source_published_at": "2026-11-30T07:31:14Z",
+    "synced_at": "2026-11-30T07:43:49.290544+00:00",
+    "assets": [
+      {
+        "source_asset_id": 811624801,
+        "filename": "PocketXR-StarV-View.apk",
+        "original_filename": "PocketXR-StarV-View.apk",
+        "sha256": "8b130a99d12f3fd43a8800266309d4aa59d14f97efd3b69d4080486b458fbb53",
+        "file_size": 64355902,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "meizu-starv-view-v1.0.0-starv-view",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/meizu-starv-view-v1.0.0-starv-view"
+  },
+  "anztdroid": {
+    "source_repository": "anztdree/anztdroid",
+    "source_release_id": 463043002,
+    "source_tag": "v2.2.0",
+    "source_published_at": "2026-11-30T07:39:01Z",
+    "synced_at": "2026-11-30T07:43:59.100640+00:00",
+    "assets": [
+      {
+        "source_asset_id": 811652698,
+        "filename": "anztdroid-v2.2.0-19-13dd8db.apk",
+        "original_filename": "anztdroid-v2.2.0-19-13dd8db.apk",
+        "sha256": "601d4c4e38c8a97941b04e131b66fd6047994bbd30cca11be7f20a28f16dc1f5",
+        "file_size": 147363679,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "anztdroid-v2.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/anztdroid-v2.2.0"
+  },
+  "mcarplay": {
+    "source_repository": "wangxso/mcarplay",
+    "source_release_id": 436621121,
+    "source_tag": "v0.1.6",
+    "source_published_at": "2026-11-06T14:49:50Z",
+    "synced_at": "2026-11-30T07:44:00.323814+00:00",
+    "assets": [
+      {
+        "source_asset_id": 717489468,
+        "filename": "mcarplay-0.1.6.apk",
+        "original_filename": "mcarplay-0.1.6.apk",
+        "sha256": "908ebf04ae0d30b0d64ec29e4160f623798a1a9485eed29434afbc18984b8a89",
+        "file_size": 14684560,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "mcarplay-v0.1.6",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/mcarplay-v0.1.6"
+  },
+  "agentdroid": {
+    "source_repository": "xthintain/agentdroid",
+    "source_release_id": 463018232,
+    "source_tag": "v4.3.0",
+    "source_published_at": "2026-11-30T07:07:14Z",
+    "synced_at": "2026-11-30T07:44:03.659279+00:00",
+    "assets": [
+      {
+        "source_asset_id": 811558740,
+        "filename": "AgentDroid-v4.3.0.apk",
+        "original_filename": "AgentDroid-v4.3.0.apk",
+        "sha256": "a0f4ef618ea306872a08658a058a01b4fecab22c5be50ff5aada1e0ff2ac3fb8",
+        "file_size": 2524516,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "agentdroid-v4.3.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/agentdroid-v4.3.0"
+  },
+  "vivo-pad5-temp-root": {
+    "source_repository": "cv-superding/vivo-pad5-temp-root",
+    "source_release_id": 462872597,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-11-30T03:15:31Z",
+    "synced_at": "2026-11-30T07:44:15.475848+00:00",
+    "assets": [
+      {
+        "source_asset_id": 810899737,
+        "filename": "DFRoot_4.7.apk",
+        "original_filename": "DFRoot_4.7.apk",
+        "sha256": "9e193ffdaada8577e14a04fb19403256b3fa4991fae1331c7956e083c098a7b1",
+        "file_size": 84071,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 810899736,
+        "filename": "ic-timer-lpe-0.13-signed.apk",
+        "original_filename": "ic-timer-lpe-0.13-signed.apk",
+        "sha256": "f172c503ae863926a9183e7882a3081e4fffd3972da59f3325c492056394eb72",
+        "file_size": 5538931,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 810899762,
+        "filename": "KernelSU_Next_v3.4.2.apk",
+        "original_filename": "KernelSU_Next_v3.4.2.apk",
+        "sha256": "774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58",
+        "file_size": 16682167,
+        "architecture": "arm64-v8a, riscv64, x86_64"
+      },
+      {
+        "source_asset_id": 810899756,
+        "filename": "KSuRoot-4.1.2.apk",
+        "original_filename": "KSuRoot-4.1.2.apk",
+        "sha256": "1660e288a46287f8e592931f1f0e1670e0b1eb6714833fe92263dc8b7bbc3d9d",
+        "file_size": 65353922,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "vivo-pad5-temp-root-v1.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/vivo-pad5-temp-root-v1.0.0"
+  },
+  "honor-hiview-cleaner": {
+    "source_repository": "cywxmza/honor-hiview-cleaner",
+    "source_release_id": 463037842,
+    "source_tag": "v1.2.0",
+    "source_published_at": "2026-11-30T07:32:23Z",
+    "synced_at": "2026-11-30T07:44:20.332285+00:00",
+    "assets": [
+      {
+        "source_asset_id": 811632022,
+        "filename": "honor-hiview-cleaner.apk",
+        "original_filename": "honor-hiview-cleaner.apk",
+        "sha256": "58fb8493601ddae683409f15bd3328569e05b6f98d20d7a526f4c553a7131271",
+        "file_size": 43340071,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "honor-hiview-cleaner-v1.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/honor-hiview-cleaner-v1.2.0"
+  },
+  "feimi-carhelper": {
+    "source_repository": "jessehoo89/feimi-carhelper",
+    "source_release_id": 463025412,
+    "source_tag": "v2.1.0",
+    "source_published_at": "2026-11-30T07:16:26Z",
+    "synced_at": "2026-11-30T07:44:23.447400+00:00",
+    "assets": [
+      {
+        "source_asset_id": 811584305,
+        "filename": "feimi-phone.apk",
+        "original_filename": "feimi-phone.apk",
+        "sha256": "ec36ca0483230f955b932ee0059da5ea998f78187b42014afd7af442e4a16aa5",
+        "file_size": 172549,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "feimi-carhelper-v2.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/feimi-carhelper-v2.1.0"
   }
 }
