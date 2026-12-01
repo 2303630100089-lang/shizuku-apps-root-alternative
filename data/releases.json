@@ -31153,5 +31153,192 @@
     ],
     "mirror_release_tag": "feimi-carhelper-v2.1.0",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/feimi-carhelper-v2.1.0"
+  },
+  "shangyin-auto": {
+    "source_repository": "niezhenhao/shangyin-auto",
+    "source_release_id": 464157977,
+    "source_tag": "v4.1.7",
+    "source_published_at": "2026-12-01T01:29:32Z",
+    "synced_at": "2026-12-01T01:41:51.483947+00:00",
+    "assets": [
+      {
+        "source_asset_id": 815248535,
+        "filename": "ShangYin-v4.1.7-release.apk",
+        "original_filename": "ShangYin-v4.1.7-release.apk",
+        "sha256": "37cac56b7c692d7b381fa97ed15783137cff50f40bad89c8ea379acd4bd9497c",
+        "file_size": 47447167,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "shangyin-auto-v4.1.7",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shangyin-auto-v4.1.7"
+  },
+  "pocket-pet": {
+    "source_repository": "Theproudcold/pocket-pet",
+    "source_release_id": 464150790,
+    "source_tag": "v0.2.0",
+    "source_published_at": "2026-12-01T01:19:27Z",
+    "synced_at": "2026-12-01T01:41:56.665653+00:00",
+    "assets": [
+      {
+        "source_asset_id": 815216130,
+        "filename": "pocket-pet-android-v0.2.0.apk",
+        "original_filename": "pocket-pet-android-v0.2.0.apk",
+        "sha256": "a52b2bcdb138c833da1a7ac5365e4fe539d45d87376f944e526ebbe4a89691ac",
+        "file_size": 59682029,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "pocket-pet-v0.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocket-pet-v0.2.0"
+  },
+  "shizudroid": {
+    "source_repository": "glmrkk09/ShizuDroid",
+    "source_release_id": 463242170,
+    "source_tag": "1.0.0",
+    "source_published_at": "2026-11-30T10:58:18Z",
+    "synced_at": "2026-12-01T01:42:02.957866+00:00",
+    "assets": [
+      {
+        "source_asset_id": 812301074,
+        "filename": "ShizuDroid-arm64-v8a.apk",
+        "original_filename": "ShizuDroid-arm64-v8a.apk",
+        "sha256": "440d22c60ade72623404dacadc869a56d797e664cc57b4c109af45cae06a5b16",
+        "file_size": 6453375,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 812302218,
+        "filename": "ShizuDroid-armeabi-v7a.apk",
+        "original_filename": "ShizuDroid-armeabi-v7a.apk",
+        "sha256": "440d22c60ade72623404dacadc869a56d797e664cc57b4c109af45cae06a5b16",
+        "file_size": 6453375,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 812301575,
+        "filename": "ShizuDroid-x86_64.apk",
+        "original_filename": "ShizuDroid-x86_64.apk",
+        "sha256": "440d22c60ade72623404dacadc869a56d797e664cc57b4c109af45cae06a5b16",
+        "file_size": 6453375,
+        "architecture": "x86_64"
+      }
+    ],
+    "mirror_release_tag": "shizudroid-1.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shizudroid-1.0.0"
+  },
+  "gamepadman-android": {
+    "source_repository": "gusdslara/gamepadman-android",
+    "source_release_id": 464120129,
+    "source_tag": "v1.3.0",
+    "source_published_at": "2026-12-01T00:37:16Z",
+    "synced_at": "2026-12-01T01:42:06.772988+00:00",
+    "assets": [
+      {
+        "source_asset_id": 815094314,
+        "filename": "GamepadMan-1.3.0.apk",
+        "original_filename": "GamepadMan-1.3.0.apk",
+        "sha256": "901dbd2284a26cb0aa0d377cf0f53f79ee6ea931175d7abaec589842686d9d5a",
+        "file_size": 7391190,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "gamepadman-android-v1.3.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/gamepadman-android-v1.3.0"
+  },
+  "yansui-ai": {
+    "source_repository": "MoYan1638/yansui-ai",
+    "source_release_id": 464140513,
+    "source_tag": "v0.8.110",
+    "source_published_at": "2026-12-01T01:06:03Z",
+    "synced_at": "2026-12-01T01:42:10.875084+00:00",
+    "assets": [
+      {
+        "source_asset_id": 815171352,
+        "filename": "yansui-ai-0.8.110-release.apk",
+        "original_filename": "yansui-ai-0.8.110-release.apk",
+        "sha256": "66079ded0e4faee0946303dff1efd1289ca4eae32e9884de269ba76163dd285f",
+        "file_size": 34427320,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "yansui-ai-v0.8.110",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/yansui-ai-v0.8.110"
+  },
+  "tapneko": {
+    "source_repository": "IrisRainbowNeko/TapNeko",
+    "source_release_id": 464150867,
+    "source_tag": "v0.18.1",
+    "source_published_at": "2026-12-01T01:19:36Z",
+    "synced_at": "2026-12-01T01:42:13.876242+00:00",
+    "assets": [
+      {
+        "source_asset_id": 815216645,
+        "filename": "TapNeko-0.18.1.apk",
+        "original_filename": "TapNeko-0.18.1.apk",
+        "sha256": "eebb9979f02c337d8bcd6db48da22ae562aa69d82a5927f33ac20a5f8d496947",
+        "file_size": 3961624,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "tapneko-v0.18.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tapneko-v0.18.1"
+  },
+  "apkupdateross": {
+    "source_repository": "EikeiDev/apkupdateross",
+    "source_release_id": 464066678,
+    "source_tag": "1.3.9",
+    "source_published_at": "2026-11-30T23:20:34Z",
+    "synced_at": "2026-12-01T01:42:16.870895+00:00",
+    "assets": [
+      {
+        "source_asset_id": 814883416,
+        "filename": "com.apkupdateross-release.apk",
+        "original_filename": "com.apkupdateross-release.apk",
+        "sha256": "10a4a94f2ff27e6999453b409d61fab85c660e2532c141640df833036228ddce",
+        "file_size": 4181103,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "apkupdateross-1.3.9",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/apkupdateross-1.3.9"
+  },
+  "auto-security-mode": {
+    "source_repository": "dragonslayers-k/Auto-Security-Mode",
+    "source_release_id": 450119805,
+    "source_tag": "v1.0.2",
+    "source_published_at": "2026-11-18T14:42:02Z",
+    "synced_at": "2026-12-01T01:42:20.174113+00:00",
+    "assets": [
+      {
+        "source_asset_id": 763756533,
+        "filename": "Auto-Security-1.0.2.apk",
+        "original_filename": "Auto-Security-1.0.2.apk",
+        "sha256": "0a3812db56365eadc8f978684a033f112fd5905119c7fe75bb09812f0c93cd7d",
+        "file_size": 752148,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "auto-security-mode-v1.0.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/auto-security-mode-v1.0.2"
+  },
+  "leafsign-android": {
+    "source_repository": "yejiu0210/LeafSign-Android",
+    "source_release_id": 464156960,
+    "source_tag": "v0.5.16",
+    "source_published_at": "2026-12-01T01:28:18Z",
+    "synced_at": "2026-12-01T01:42:23.486760+00:00",
+    "assets": [
+      {
+        "source_asset_id": 815243704,
+        "filename": "LeafSign-0.5.16.apk",
+        "original_filename": "LeafSign-0.5.16.apk",
+        "sha256": "20043810b601ece794833698306f3cd773cadccec15cdcfd20299b79b811a8ac",
+        "file_size": 8600156,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "leafsign-android-v0.5.16",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/leafsign-android-v0.5.16"
   }
 }
