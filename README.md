@@ -1543,16 +1543,16 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
+| ⚡ **PJM** | dhhxfggg2023 | `v2.1.11` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pjm-v2.1.11) | [Upstream](https://github.com/dhhxfggg2023/PJM/releases) |
+| ⚡ **Liubai** | nlhaiuy | `v1.0.115` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/liubai-v1.0.115) | [Upstream](https://github.com/nlhaiuy/Liubai/releases) |
+| ⚡ **TempDeGoogle** | aianime0012-coder | `v1.0.1` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tempdegoogle-v1.0.1) | [Upstream](https://github.com/aianime0012-coder/TempDeGoogle/releases) |
+| ⚡ **Huijui-PlayDeck** | HUIJUI-NEXT | `v1.1.1` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/huijui-playdeck-v1.1.1) | [Upstream](https://github.com/HUIJUI-NEXT/Huijui-PlayDeck/releases) |
 | ⚡ **PerfCat-releases** | system32crowdstrikewin11 | `v7.2.1` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/perfcat-releases-v7.2.1) | [Upstream](https://github.com/system32crowdstrikewin11/PerfCat-releases/releases) |
+| ⚡ **peace-quality-assistant** | shblock1680 | `v11.3` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/peace-quality-assistant-v11.3) | [Upstream](https://github.com/shblock1680/peace-quality-assistant/releases) |
 | ⚡ **OpenManager** | uamo11 | `v2.0.49` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/openmanager-v2.0.49) | [Upstream](https://github.com/uamo11/OpenManager/releases) |
 | ⚡ **LagFix** | FDzaki-dev | `build-170` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/lagfix-build-170) | [Upstream](https://github.com/FDzaki-dev/LagFix/releases) |
 | ⚡ **CarPToCarL** | jjuugk | `v1.3.2` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/carptocarl-v1.3.2) | [Upstream](https://github.com/jjuugk/CarPToCarL/releases) |
-| ⚡ **key-sync-enhanced** | xyblue135 | `v5.4.11-android16` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/key-sync-enhanced-v5.4.11-android16) | [Upstream](https://github.com/xyblue135/key-sync-enhanced/releases) |
-| ⚡ **adb-toolbox** | dandelions | `v1.1.52` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/adb-toolbox-v1.1.52) | [Upstream](https://github.com/dandelions/adb-toolbox/releases) |
-| ⚡ **Olyvexis** | Kryvanta | `v0.2.2` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/olyvexis-v0.2.2) | [Upstream](https://github.com/Kryvanta/Olyvexis/releases) |
-| ⚡ **open-headunit** | andreknieriem | `v.4.1.0` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/open-headunit-v.4.1.0) | [Upstream](https://github.com/andreknieriem/open-headunit/releases) |
-| ⚡ **adb-phon** | drugoj00 | `v28.0` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/adb-phon-v28.0) | [Upstream](https://github.com/drugoj00/adb-phon/releases) |
-| ⚡ **oneCR** | L-Malakar | `0.3.8` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/onecr-0.3.8) | [Upstream](https://github.com/L-Malakar/oneCR/releases) |
+| ⚡ **GhostPad** | Foxnet-Lab | `v3.1` | 2026-12-02 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/ghostpad-v3.1) | [Upstream](https://github.com/Foxnet-Lab/GhostPad/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
