@@ -1571,16 +1571,16 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
+| ⚡ **HyperRotate** | Nastas95 | `1.2.0` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hyperrotate-1.2.0) | [Upstream](https://github.com/Nastas95/HyperRotate/releases) |
+| ⚡ **FinaSU** | LyraVoid | `v1.8.2` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/finasu-v1.8.2) | [Upstream](https://github.com/LyraVoid/FinaSU/releases) |
+| ⚡ **pulse-agent** | uiwcvb | `v4.0.61` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pulse-agent-v4.0.61) | [Upstream](https://github.com/uiwcvb/pulse-agent/releases) |
+| ⚡ **agy-go** | Kailian5922 | `v1.0.0` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/agy-go-v1.0.0) | [Upstream](https://github.com/Kailian5922/agy-go/releases) |
+| ⚡ **WingGamePad** | nfsking2 | `v1.0` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/winggamepad-v1.0) | [Upstream](https://github.com/nfsking2/WingGamePad/releases) |
+| ⚡ **FileManager** | aesophor | `v1.3.0` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/filemanager-v1.3.0) | [Upstream](https://github.com/aesophor/FileManager/releases) |
 | ⚡ **mywork** | z2846852 | `v0.2.454` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/mywork-v0.2.454) | [Upstream](https://github.com/z2846852/mywork/releases) |
 | ⚡ **BotForge** | a2006-dev | `v1.11.5` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/botforge-v1.11.5) | [Upstream](https://github.com/a2006-dev/BotForge/releases) |
 | ⚡ **ketaiqian** | shuhigh3 | `v1.18.17` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/ketaiqian-v1.18.17) | [Upstream](https://github.com/shuhigh3/ketaiqian/releases) |
 | ⚡ **ShellStore** | rentianyu | `v2.31.0` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shellstore-v2.31.0) | [Upstream](https://github.com/rentianyu/ShellStore/releases) |
-| ⚡ **io.github.wumisc.antiburn** | Xposed-Modules-Repo | `192-3.5.4` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/io-github-wumisc-antiburn-192-3.5.4) | [Upstream](https://github.com/Xposed-Modules-Repo/io.github.wumisc.antiburn/releases) |
-| ⚡ **ShutterSoundZero** | hoons1994 | `v1.6.6` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shuttersoundzero-v1.6.6) | [Upstream](https://github.com/hoons1994/ShutterSoundZero/releases) |
-| ⚡ **MotoScreen** | super-band | `v1.0.17` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/motoscreen-v1.0.17) | [Upstream](https://github.com/super-band/MotoScreen/releases) |
-| ⚡ **Spectra** | shreyagarwal72 | `v1.9.0` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/spectra-v1.9.0) | [Upstream](https://github.com/shreyagarwal72/Spectra/releases) |
-| ⚡ **smart-explorer** | b1ue-man | `v0.5.217` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/smart-explorer-v0.5.217) | [Upstream](https://github.com/b1ue-man/smart-explorer/releases) |
-| ⚡ **ONYX** | Klod9s | `v1.5.0` | 2026-12-03 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/onyx-v1.5.0) | [Upstream](https://github.com/Klod9s/ONYX/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
