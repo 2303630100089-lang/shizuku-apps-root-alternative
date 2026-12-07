@@ -33627,5 +33627,241 @@
     ],
     "mirror_release_tag": "autodora-next-v1.0.0",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/autodora-next-v1.0.0"
+  },
+  "limbus-patcher": {
+    "source_repository": "XiaozheQAQ/Limbus-Patcher",
+    "source_release_id": 471856993,
+    "source_tag": "v1.1.1",
+    "source_published_at": "2026-12-07T05:38:03Z",
+    "synced_at": "2026-12-07T07:37:49.198751+00:00",
+    "assets": [
+      {
+        "source_asset_id": 844066643,
+        "filename": "LimbusPatcher-v1.1.1.apk",
+        "original_filename": "LimbusPatcher-v1.1.1.apk",
+        "sha256": "5c4b893bb696d253a091aad1b29663e8c2841c536221228fb5e4af1f30f61353",
+        "file_size": 1592291,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "limbus-patcher-v1.1.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/limbus-patcher-v1.1.1"
+  },
+  "tarndsp": {
+    "source_repository": "Sphelos/TarnDSP",
+    "source_release_id": 471937018,
+    "source_tag": "v0.3.0",
+    "source_published_at": "2026-12-07T07:23:15Z",
+    "synced_at": "2026-12-07T07:37:54.745637+00:00",
+    "assets": [
+      {
+        "source_asset_id": 844387525,
+        "filename": "TarnDSP-v0.3.0-arm64-v8a.apk",
+        "original_filename": "TarnDSP-v0.3.0-arm64-v8a.apk",
+        "sha256": "64a0a20bcfec2ab571236c1adbbeec8aed9fc52c45399eeafa64715b0fe36418",
+        "file_size": 12266770,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "tarndsp-v0.3.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tarndsp-v0.3.0"
+  },
+  "truecoloros": {
+    "source_repository": "thedeadunknown/TrueColorOS",
+    "source_release_id": 471887639,
+    "source_tag": "v1.1.0",
+    "source_published_at": "2026-12-07T06:23:18Z",
+    "synced_at": "2026-12-07T07:38:02.365648+00:00",
+    "assets": [
+      {
+        "source_asset_id": 844195037,
+        "filename": "TrueColorOS.apk",
+        "original_filename": "TrueColorOS.apk",
+        "sha256": "3c28b6dd178e6115378863f9cb6813b70839a75b9a1755b0e3762fbca7a495a2",
+        "file_size": 54167852,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "truecoloros-v1.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/truecoloros-v1.1.0"
+  },
+  "rootward": {
+    "source_repository": "RC-9246/rootward",
+    "source_release_id": 471850679,
+    "source_tag": "v2.3.1",
+    "source_published_at": "2026-12-07T05:28:29Z",
+    "synced_at": "2026-12-07T07:38:08.817463+00:00",
+    "assets": [
+      {
+        "source_asset_id": 844041047,
+        "filename": "Rootward-2.3.1.apk",
+        "original_filename": "Rootward-2.3.1.apk",
+        "sha256": "7031799bd8b531fade97087fe0d09291f7d6ae0ec0419ef253cb90ca97ee7874",
+        "file_size": 370433,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 844041043,
+        "filename": "Rootward-Shizuku-1.9.apk",
+        "original_filename": "Rootward-Shizuku-1.9.apk",
+        "sha256": "f3c88fe6e8ad4c9b52326934908584fc5b456d2f03c6515c848b1474e8aa89ef",
+        "file_size": 1095665,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "rootward-v2.3.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/rootward-v2.3.1"
+  },
+  "lunixis": {
+    "source_repository": "Kryvanta/Lunixis",
+    "source_release_id": 471305399,
+    "source_tag": "v0.1.0",
+    "source_published_at": "2026-12-06T15:36:21Z",
+    "synced_at": "2026-12-07T07:38:14.508938+00:00",
+    "assets": [
+      {
+        "source_asset_id": 841483196,
+        "filename": "Lunixis-0.1.0.apk",
+        "original_filename": "Lunixis-0.1.0.apk",
+        "sha256": "58100c3589b59008b8fb395c08a07d7a8fae1424f8965100eba6dec5488c3ebe",
+        "file_size": 26856239,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "lunixis-v0.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/lunixis-v0.1.0"
+  },
+  "roborok-go-mobile": {
+    "source_repository": "ezargg64-lgtm/roborok-go-mobile",
+    "source_release_id": 471928734,
+    "source_tag": "v0.6.0",
+    "source_published_at": "2026-12-07T07:13:22Z",
+    "synced_at": "2026-12-07T07:38:18.889316+00:00",
+    "assets": [
+      {
+        "source_asset_id": 844356228,
+        "filename": "RoboRok.apk",
+        "original_filename": "RoboRok.apk",
+        "sha256": "a76b8df1857f17753f486863faad59db8a1f8781522ccb2d7a0b87389fe35e76",
+        "file_size": 6628116,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "roborok-go-mobile-v0.6.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/roborok-go-mobile-v0.6.0"
+  },
+  "shizuku-test": {
+    "source_repository": "amanrealhere/shizuku-test",
+    "source_release_id": 471897361,
+    "source_tag": "screenshot-baa348f",
+    "source_published_at": "2026-12-07T06:35:03Z",
+    "synced_at": "2026-12-07T07:38:23.580427+00:00",
+    "assets": [
+      {
+        "source_asset_id": 844233531,
+        "filename": "Screenshot-2026-12-07-baa348f.apk",
+        "original_filename": "Screenshot-2026-12-07-baa348f.apk",
+        "sha256": "4053e5cc8bd8f640242ee46bd570560b13d0b02c31ccc2bb3ef3b299f9ee3d8d",
+        "file_size": 6177558,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "shizuku-test-screenshot-baa348f",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shizuku-test-screenshot-baa348f"
+  },
+  "gaocang": {
+    "source_repository": "YeJing22/GaoCang",
+    "source_release_id": 471923162,
+    "source_tag": "v0.3.0",
+    "source_published_at": "2026-12-07T07:07:38Z",
+    "synced_at": "2026-12-07T07:38:29.157295+00:00",
+    "assets": [
+      {
+        "source_asset_id": 844335081,
+        "filename": "GaoCang-v0.3.0.apk",
+        "original_filename": "GaoCang-v0.3.0.apk",
+        "sha256": "bed51be86b44a2203c08085e80905cc3660a348c1e295a28fc7b78a2388bbe8e",
+        "file_size": 19229750,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "gaocang-v0.3.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/gaocang-v0.3.0"
+  },
+  "novavr": {
+    "source_repository": "dhilipmpms/NovaVR",
+    "source_release_id": 433716541,
+    "source_tag": "0.3.0",
+    "source_published_at": "2026-11-04T09:05:59Z",
+    "synced_at": "2026-12-07T07:38:34.324860+00:00",
+    "assets": [
+      {
+        "source_asset_id": 708904066,
+        "filename": "Nova-VR-Stable.apk",
+        "original_filename": "Nova-VR-Stable.apk",
+        "sha256": "7bed39e05e5a1aec576e0f21079c6a4e66a67e426ce08eb5821afe71fbe47009",
+        "file_size": 14211816,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "novavr-0.3.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/novavr-0.3.0"
+  },
+  "exdp-workstation": {
+    "source_repository": "AxtonJi/ExDP-WorkStation",
+    "source_release_id": 471929571,
+    "source_tag": "v1.4.2",
+    "source_published_at": "2026-12-07T07:14:16Z",
+    "synced_at": "2026-12-07T07:38:38.890485+00:00",
+    "assets": [
+      {
+        "source_asset_id": 844359219,
+        "filename": "ExDP-WorkStation-v1.4.2.apk",
+        "original_filename": "ExDP-WorkStation-v1.4.2.apk",
+        "sha256": "fc06b84de073e17c9749d2da2ceefe40120ce82d8eb1fdafd1d5d1f79e1d7b5d",
+        "file_size": 6062664,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "exdp-workstation-v1.4.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/exdp-workstation-v1.4.2"
+  },
+  "clear-app": {
+    "source_repository": "dung56xd4nuce-ship-it/clear-app",
+    "source_release_id": 471908842,
+    "source_tag": "latest",
+    "source_published_at": "2026-12-07T06:49:57Z",
+    "synced_at": "2026-12-07T07:38:43.616751+00:00",
+    "assets": [
+      {
+        "source_asset_id": 844281793,
+        "filename": "MiBoost-Lite.apk",
+        "original_filename": "MiBoost-Lite.apk",
+        "sha256": "1ec8e1d034dba5a39d19dcfd7b60bf640e90baa64d3bf4d9ed6a1704aac0ff2e",
+        "file_size": 5990318,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "clear-app-latest",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/clear-app-latest"
+  },
+  "kuroha": {
+    "source_repository": "xrnix/Kuroha",
+    "source_release_id": 470648053,
+    "source_tag": "v2.3.0",
+    "source_published_at": "2026-12-05T20:50:52Z",
+    "synced_at": "2026-12-07T07:38:49.278406+00:00",
+    "assets": [
+      {
+        "source_asset_id": 838201893,
+        "filename": "kuroha-v2.3.0.apk",
+        "original_filename": "kuroha-v2.3.0.apk",
+        "sha256": "875f5f6e4b27dcd74197b14a16d911012ff7c249c1bc91b0a415a453a93483c9",
+        "file_size": 25765689,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "kuroha-v2.3.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/kuroha-v2.3.0"
   }
 }
