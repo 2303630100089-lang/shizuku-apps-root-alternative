@@ -24607,22 +24607,22 @@
   },
   "astralparty-toys-android": {
     "source_repository": "higashitaniyume/AstralParty.Toys.Android",
-    "source_release_id": 473464116,
-    "source_tag": "v1.9.0",
-    "source_published_at": "2026-12-08T09:01:55Z",
-    "synced_at": "2026-12-08T17:32:35.666456+00:00",
+    "source_release_id": 476081173,
+    "source_tag": "v1.9.1",
+    "source_published_at": "2026-12-10T02:18:19Z",
+    "synced_at": "2026-12-10T02:48:18.653937+00:00",
     "assets": [
       {
-        "source_asset_id": 849629250,
-        "filename": "aspatoys-1.9.0.apk",
-        "original_filename": "aspatoys-1.9.0.apk",
-        "sha256": "7ba30c8748863725b23fd02c56af586c0d7211fe5e3c9d1d508c35593ea771d7",
-        "file_size": 43355815,
-        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+        "source_asset_id": 858265237,
+        "filename": "aspatoys-1.9.1.apk",
+        "original_filename": "aspatoys-1.9.1.apk",
+        "sha256": "2c9fee101884cd3f75d991d76aaf641e656d306ebca1145e335d417840fca72a",
+        "file_size": 36272025,
+        "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "astralparty-toys-android-v1.9.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/astralparty-toys-android-v1.9.0"
+    "mirror_release_tag": "astralparty-toys-android-v1.9.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/astralparty-toys-android-v1.9.1"
   },
   "houston": {
     "source_repository": "12th-devs/Houston",
@@ -34892,5 +34892,211 @@
     ],
     "mirror_release_tag": "car-auto-hotspot-v1.12.09.02",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/car-auto-hotspot-v1.12.09.02"
+  },
+  "permguard": {
+    "source_repository": "tsme128d-dev/PermGuard",
+    "source_release_id": 476068466,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-10T02:00:13Z",
+    "synced_at": "2026-12-10T02:47:19.301618+00:00",
+    "assets": [
+      {
+        "source_asset_id": 858210262,
+        "filename": "PermGuard.apk",
+        "original_filename": "PermGuard.apk",
+        "sha256": "17ba8e212b8bbf8eec5e14304c9ca9280c061d23e3dc37ec26072c195609dced",
+        "file_size": 16128150,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "permguard-v1.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/permguard-v1.0.0"
+  },
+  "hyperpush": {
+    "source_repository": "Abed-01/HyperPush",
+    "source_release_id": 475659632,
+    "source_tag": "v3.1.1",
+    "source_published_at": "2026-12-09T18:49:01Z",
+    "synced_at": "2026-12-10T02:47:23.566355+00:00",
+    "assets": [
+      {
+        "source_asset_id": 856738920,
+        "filename": "HyperPush-v3.1.1-release.apk",
+        "original_filename": "HyperPush-v3.1.1-release.apk",
+        "sha256": "4b62af070e4075347a05cd3f8a85f224629fa292d697303324d8f329a26a19fe",
+        "file_size": 12230023,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "hyperpush-v3.1.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hyperpush-v3.1.1"
+  },
+  "coloros17-redmi-note-8-notes": {
+    "source_repository": "theonlyasdk/coloros17-redmi-note-8-notes",
+    "source_release_id": 475326479,
+    "source_tag": "v1.0",
+    "source_published_at": "2026-12-09T14:35:16Z",
+    "synced_at": "2026-12-10T02:47:28.587031+00:00",
+    "assets": [
+      {
+        "source_asset_id": 855767339,
+        "filename": "BlurOptimizer-v1.0.apk",
+        "original_filename": "BlurOptimizer-v1.0.apk",
+        "sha256": "23dfcadcf1f8fc5a633d392da2a051ebfe604f3a9c45df97512a457f687d450e",
+        "file_size": 12754,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 855767342,
+        "filename": "IChargerFix-v1.0.apk",
+        "original_filename": "IChargerFix-v1.0.apk",
+        "sha256": "cc63dc66a1513406894739c92386b3d1085a7fb30a03c4e2b9109b2a8bb4023a",
+        "file_size": 12754,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "coloros17-redmi-note-8-notes-v1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/coloros17-redmi-note-8-notes-v1.0"
+  },
+  "aura-island": {
+    "source_repository": "pixelpulsegb/aura-island",
+    "source_release_id": 475810852,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-09T20:56:38Z",
+    "synced_at": "2026-12-10T02:47:32.303625+00:00",
+    "assets": [
+      {
+        "source_asset_id": 857445884,
+        "filename": "AuraIsland-v1.0.0.apk",
+        "original_filename": "AuraIsland-v1.0.0.apk",
+        "sha256": "cb49e2d786ee20d061908d6df05ba1fe31819c48ad42e7f12360e9101021edf1",
+        "file_size": 2960828,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "aura-island-v1.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/aura-island-v1.0.0"
+  },
+  "pocketrig": {
+    "source_repository": "arrazyfathan/PocketRig",
+    "source_release_id": 474664460,
+    "source_tag": "v1.7.0",
+    "source_published_at": "2026-12-09T04:03:29Z",
+    "synced_at": "2026-12-10T02:47:36.234134+00:00",
+    "assets": [
+      {
+        "source_asset_id": 853626356,
+        "filename": "PocketRig-v1.7.0.apk",
+        "original_filename": "PocketRig-v1.7.0.apk",
+        "sha256": "dfae949fc40e0ae16adf070cc34fe05361954dcda0414c33eb71b7be8c3b2ec9",
+        "file_size": 3544947,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "pocketrig-v1.7.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocketrig-v1.7.0"
+  },
+  "nova": {
+    "source_repository": "aibro-ctrl/Nova",
+    "source_release_id": 476044635,
+    "source_tag": "v3.12.3",
+    "source_published_at": "2026-12-10T01:25:28Z",
+    "synced_at": "2026-12-10T02:47:55.391782+00:00",
+    "assets": [
+      {
+        "source_asset_id": 858104729,
+        "filename": "nova-3.12.3-release.apk",
+        "original_filename": "nova-3.12.3-release.apk",
+        "sha256": "6bbfe9d198bdd8402ab0a6e38538712362544696cace4bfa991cc7a844204a53",
+        "file_size": 87638755,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      },
+      {
+        "source_asset_id": 858104735,
+        "filename": "nova-3.12.3-wear.apk",
+        "original_filename": "nova-3.12.3-wear.apk",
+        "sha256": "403ebea8ed8b9391422c0b05c7ccf154f7aa15c96c58de3532b82bdd0fd50b9a",
+        "file_size": 12678471,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "nova-v3.12.3",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nova-v3.12.3"
+  },
+  "dsh-go-root": {
+    "source_repository": "thousand-winds/dsh-go-root",
+    "source_release_id": 474632097,
+    "source_tag": "v1.7.0.2",
+    "source_published_at": "2026-12-09T03:15:55Z",
+    "synced_at": "2026-12-10T02:48:12.735585+00:00",
+    "assets": [
+      {
+        "source_asset_id": 853483087,
+        "filename": "dsh-go-root-1.7.0.2-arm64.apk",
+        "original_filename": "dsh-go-root-1.7.0.2-arm64.apk",
+        "sha256": "f1bce4973e499e90f3482cbcb547b0a7dfedbfbe9e29c753f06ffb1aa823d592",
+        "file_size": 234776317,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "dsh-go-root-v1.7.0.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/dsh-go-root-v1.7.0.2"
+  },
+  "gu-native": {
+    "source_repository": "khorne-hub/gu-native",
+    "source_release_id": 476091535,
+    "source_tag": "v1.0.2.7",
+    "source_published_at": "2026-12-10T02:32:44Z",
+    "synced_at": "2026-12-10T02:48:23.416059+00:00",
+    "assets": [
+      {
+        "source_asset_id": 858310053,
+        "filename": "MHGU-1.0.2.7.apk",
+        "original_filename": "MHGU-1.0.2.7.apk",
+        "sha256": "1a195e551ca2ae69ca274a3c6576592459b22a9b5b3e9fb909e4cdf2fe55adfb",
+        "file_size": 8748948,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "gu-native-v1.0.2.7",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/gu-native-v1.0.2.7"
+  },
+  "headlink": {
+    "source_repository": "headlink-app/headlink",
+    "source_release_id": 476022457,
+    "source_tag": "v0.1.0-rc1",
+    "source_published_at": "2026-12-10T00:53:32Z",
+    "synced_at": "2026-12-10T02:48:27.197843+00:00",
+    "assets": [
+      {
+        "source_asset_id": 858004072,
+        "filename": "headlink-0.1.0-rc1.apk",
+        "original_filename": "headlink-0.1.0-rc1.apk",
+        "sha256": "ebf8451da8e2df6ea3bc835598de108ba6ae0718671ea62ecaa357f189b5fb67",
+        "file_size": 1502998,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "headlink-v0.1.0-rc1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/headlink-v0.1.0-rc1"
+  },
+  "aurora-float": {
+    "source_repository": "michinini/aurora-float",
+    "source_release_id": 476068036,
+    "source_tag": "v2.3.0",
+    "source_published_at": "2026-12-10T01:59:41Z",
+    "synced_at": "2026-12-10T02:48:31.141308+00:00",
+    "assets": [
+      {
+        "source_asset_id": 858207952,
+        "filename": "AuroraFloat.apk",
+        "original_filename": "AuroraFloat.apk",
+        "sha256": "0772d7c1e6287969cfe10a0f0bd8f3878a4b2276b859a50a056f2d9a490b5183",
+        "file_size": 210618,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "aurora-float-v2.3.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/aurora-float-v2.3.0"
   }
 }
