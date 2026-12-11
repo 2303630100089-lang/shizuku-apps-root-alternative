@@ -1784,16 +1784,16 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
+| ⚡ **a11y-driver** | MerlinShieh | `v0.4.9` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/a11y-driver-v0.4.9) | [Upstream](https://github.com/MerlinShieh/a11y-driver/releases) |
+| ⚡ **Vertex-android-ai-agent** | ethan71950701 | `build-1942-ebcec7c` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/vertex-android-ai-agent-build-1942-ebcec7c) | [Upstream](https://github.com/ethan71950701/Vertex-android-ai-agent/releases) |
+| ⚡ **d5rg_musicPlayer** | Snowsonata | `v1.0.1` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/d5rg-musicplayer-v1.0.1) | [Upstream](https://github.com/Snowsonata/d5rg_musicPlayer/releases) |
+| ⚡ **ExtRotSync** | aluluvip | `v1.2.0` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/extrotsync-v1.2.0) | [Upstream](https://github.com/aluluvip/ExtRotSync/releases) |
 | ⚡ **E7M** | Kirep-06 | `v1.2.5` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/e7m-v1.2.5) | [Upstream](https://github.com/Kirep-06/E7M/releases) |
 | ⚡ **Bloo** | ServerReset | `build-5138` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/bloo-build-5138) | [Upstream](https://github.com/ServerReset/Bloo/releases) |
 | ⚡ **cloudy-u-android** | diegonmarcos | `cloud-comms-mail-20261211.043849` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cloudy-u-android-cloud-comms-mail-20261211.043849) | [Upstream](https://github.com/diegonmarcos/cloudy-u-android/releases) |
 | ⚡ **kirizuku** | kasimeka | `v1.9.0` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/kirizuku-v1.9.0) | [Upstream](https://github.com/kasimeka/kirizuku/releases) |
 | ⚡ **ruruDown** | Uminory | `v1.0.6.2` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/rurudown-v1.0.6.2) | [Upstream](https://github.com/Uminory/ruruDown/releases) |
 | ⚡ **hok-ace-patch** | halixm-dev | `android-v2.1.3.1` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hok-ace-patch-android-v2.1.3.1) | [Upstream](https://github.com/halixm-dev/hok-ace-patch/releases) |
-| ⚡ **ONYX** | Klod9s | `V1.8.2` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/onyx-V1.8.2) | [Upstream](https://github.com/Klod9s/ONYX/releases) |
-| ⚡ **XM-Expense-Tracker** | xm0710 | `v0.28.2` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/xm-expense-tracker-v0.28.2) | [Upstream](https://github.com/xm0710/XM-Expense-Tracker/releases) |
-| ⚡ **Olyvexis** | Kryvanta | `v0.3.12` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/olyvexis-v0.3.12) | [Upstream](https://github.com/Kryvanta/Olyvexis/releases) |
-| ⚡ **TrueColorOS** | thedeadunknown | `v1.2.0` | 2026-12-11 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/truecoloros-v1.2.0) | [Upstream](https://github.com/thedeadunknown/TrueColorOS/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
