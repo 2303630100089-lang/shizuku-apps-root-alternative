@@ -1871,16 +1871,16 @@ A dedicated zero-dependency terminal companion to search 500+ apps, inspect meta
 
 | App | Developer | Version | Released | APK | Upstream |
 |:---|:---|:---|:---|:---|:---|
+| ⚡ **mobile** | amkoval | `android-latest` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/mobile-android-latest) | [Upstream](https://github.com/amkoval/mobile/releases) |
+| ⚡ **tools** | darulkirom | `v0.1.2` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tools-v0.1.2) | [Upstream](https://github.com/darulkirom/tools/releases) |
+| ⚡ **zs-profil** | szsolt76 | `v2.0.0-alpha5` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/zs-profil-v2.0.0-alpha5) | [Upstream](https://github.com/szsolt76/zs-profil/releases) |
+| ⚡ **opencyvis-silly-girl** | Aprilming | `v2.3.4` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/opencyvis-silly-girl-v2.3.4) | [Upstream](https://github.com/Aprilming/opencyvis-silly-girl/releases) |
+| ⚡ **ultragit-uploader** | write2mustaf-cpu | `v1.0.4` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/ultragit-uploader-v1.0.4) | [Upstream](https://github.com/write2mustaf-cpu/ultragit-uploader/releases) |
+| ⚡ **access-tech-hub** | prasanththonikkuzhiyil-png | `v1.16` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/access-tech-hub-v1.16) | [Upstream](https://github.com/prasanththonikkuzhiyil-png/access-tech-hub/releases) |
 | ⚡ **Aperio** | lxm5440-ai | `v2.3.54+141` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/aperio-v2.3.54-141) | [Upstream](https://github.com/lxm5440-ai/Aperio/releases) |
-| ⚡ **ShutterSoundZero** | hoons1994 | `v1.6.11` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shuttersoundzero-v1.6.11) | [Upstream](https://github.com/hoons1994/ShutterSoundZero/releases) |
-| ⚡ **Bloo** | ServerReset | `build-5311` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/bloo-build-5311) | [Upstream](https://github.com/ServerReset/Bloo/releases) |
-| ⚡ **pocket-xr** | pocket-xr | `v1.6.90` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocket-xr-v1.6.90) | [Upstream](https://github.com/pocket-xr/pocket-xr/releases) |
-| ⚡ **radon-player** | Radon999 | `v8.3.0` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/radon-player-v8.3.0) | [Upstream](https://github.com/Radon999/radon-player/releases) |
-| ⚡ **QuickStartMD3** | wenflight | `v1.4.1` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/quickstartmd3-v1.4.1) | [Upstream](https://github.com/wenflight/QuickStartMD3/releases) |
-| ⚡ **PocketRig** | arrazyfathan | `v1.8.0` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocketrig-v1.8.0) | [Upstream](https://github.com/arrazyfathan/PocketRig/releases) |
-| ⚡ **xiaomi-rear-pet-offline** | nzz0991999-ai | `v1.0.16` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/xiaomi-rear-pet-offline-v1.0.16) | [Upstream](https://github.com/nzz0991999-ai/xiaomi-rear-pet-offline/releases) |
-| ⚡ **mywork** | z2846852 | `v0.2.497` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/mywork-v0.2.497) | [Upstream](https://github.com/z2846852/mywork/releases) |
-| ⚡ **Manga-Manhwa** | Ragnarok1771 | `v1.0.97` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/manga-manhwa-v1.0.97) | [Upstream](https://github.com/Ragnarok1771/Manga-Manhwa/releases) |
+| ⚡ **app-frezzer** | antonidev0 | `ultima` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/app-frezzer-ultima) | [Upstream](https://github.com/antonidev0/app-frezzer/releases) |
+| ⚡ **InputSwitch** | Timqt | `v1.4.0` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/inputswitch-v1.4.0) | [Upstream](https://github.com/Timqt/InputSwitch/releases) |
+| ⚡ **hachineo** | chenshi723 | `v0.3.3` | 2026-12-14 | [⬇️ Download](https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hachineo-v0.3.3) | [Upstream](https://github.com/chenshi723/hachineo/releases) |
 
 </details>
 <!-- RECENT-UPDATES-END -->
