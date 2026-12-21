@@ -39033,5 +39033,146 @@
     ],
     "mirror_release_tag": "mi-preinstall-cleaner-v2.1",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/mi-preinstall-cleaner-v2.1"
+  },
+  "file-explorer": {
+    "source_repository": "chenchenmu5-svg/File-Explorer",
+    "source_release_id": 490712897,
+    "source_tag": "26H2Beta12.37.0",
+    "source_published_at": "2026-12-21T04:45:52Z",
+    "synced_at": "2026-12-21T05:02:32.902638+00:00",
+    "assets": [
+      {
+        "source_asset_id": 914028372,
+        "filename": "File-Explorer-26H2-12.37.0.apk",
+        "original_filename": "File-Explorer-26H2-12.37.0.apk",
+        "sha256": "b8aaa7cf62204c8b13e6c1f2339be033b3e23d1be18b7dbcb11772aa54b44e06",
+        "file_size": 21003128,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "file-explorer-26H2Beta12.37.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/file-explorer-26H2Beta12.37.0"
+  },
+  "super-flasher-advanced": {
+    "source_repository": "shivrajtode/Super-Flasher-Advanced",
+    "source_release_id": 490718609,
+    "source_tag": "v1.0.1-beta",
+    "source_published_at": "2026-12-21T04:51:14Z",
+    "synced_at": "2026-12-21T05:02:37.828391+00:00",
+    "assets": [
+      {
+        "source_asset_id": 914053158,
+        "filename": "SuperFlasherAdvanced-v1.0.1-beta.apk",
+        "original_filename": "SuperFlasherAdvanced-v1.0.1-beta.apk",
+        "sha256": "bc356a50152cd0be3e93314c163644f11fce58ff6d2dbcc476160d8547f85e15",
+        "file_size": 29796514,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "super-flasher-advanced-v1.0.1-beta",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/super-flasher-advanced-v1.0.1-beta"
+  },
+  "android-side-tab": {
+    "source_repository": "vlad8110/android-side-tab",
+    "source_release_id": 490666830,
+    "source_tag": "v2.66-android",
+    "source_published_at": "2026-12-21T03:35:27Z",
+    "synced_at": "2026-12-21T05:02:41.412808+00:00",
+    "assets": [
+      {
+        "source_asset_id": 913822307,
+        "filename": "SideTab-tablet.apk",
+        "original_filename": "SideTab-tablet.apk",
+        "sha256": "78f10655fd37e626876af9aec060495aba38d2b047e585e2e9b2f151dd461d20",
+        "file_size": 236464,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "android-side-tab-v2.66-android",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/android-side-tab-v2.66-android"
+  },
+  "booka": {
+    "source_repository": "mikabuka114514/Booka",
+    "source_release_id": 490322525,
+    "source_tag": "4.1.0",
+    "source_published_at": "2026-12-20T19:13:19Z",
+    "synced_at": "2026-12-21T05:02:46.371755+00:00",
+    "assets": [
+      {
+        "source_asset_id": 912153251,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "1999e2b55e659b521de32164d1e19b46601d9f0d469676223db23d2afd53404e",
+        "file_size": 17652784,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "booka-4.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/booka-4.1.0"
+  },
+  "nekorecord": {
+    "source_repository": "swtneko/NekoRecord",
+    "source_release_id": 490724944,
+    "source_tag": "v1.0.22",
+    "source_published_at": "2026-12-21T05:00:34Z",
+    "synced_at": "2026-12-21T05:02:52.689098+00:00",
+    "assets": [
+      {
+        "source_asset_id": 914082657,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "223c2c17a00d742291027f94a8cb5168986e2134d98cde33c4bdc2dcf9197691",
+        "file_size": 58190180,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "nekorecord-v1.0.22",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nekorecord-v1.0.22"
+  },
+  "secondphone": {
+    "source_repository": "sweetheart-dev/secondphone",
+    "source_release_id": 490707705,
+    "source_tag": "v0.3.1",
+    "source_published_at": "2026-12-21T04:35:24Z",
+    "synced_at": "2026-12-21T05:03:00.085675+00:00",
+    "assets": [
+      {
+        "source_asset_id": 914006542,
+        "filename": "secondphone-v0.3.1.apk",
+        "original_filename": "secondphone-v0.3.1.apk",
+        "sha256": "e6d2156a23c06cfd14bc91733d19703f551ef4702837a0d813692ea61350f899",
+        "file_size": 21757549,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 914006544,
+        "filename": "secondphone.apk",
+        "original_filename": "secondphone.apk",
+        "sha256": "e6d2156a23c06cfd14bc91733d19703f551ef4702837a0d813692ea61350f899",
+        "file_size": 21757549,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "secondphone-v0.3.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/secondphone-v0.3.1"
+  },
+  "lunaexplorer": {
+    "source_repository": "LunaFOSS/lunaexplorer",
+    "source_release_id": 479761018,
+    "source_tag": "v1.17.0",
+    "source_published_at": "2026-12-12T19:35:38Z",
+    "synced_at": "2026-12-21T05:03:08.155086+00:00",
+    "assets": [
+      {
+        "source_asset_id": 871449563,
+        "filename": "LunaExplorer-1.17.0.apk",
+        "original_filename": "LunaExplorer-1.17.0.apk",
+        "sha256": "75e0bbc98668c6cb1d41e5ccb11b4c3c2f945821ffaf4b7e8fc803d39c64f29f",
+        "file_size": 122081947,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "lunaexplorer-v1.17.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/lunaexplorer-v1.17.0"
   }
 }
