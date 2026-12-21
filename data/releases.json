@@ -38902,5 +38902,300 @@
     ],
     "mirror_release_tag": "lunaexplorer-v1.17.0",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/lunaexplorer-v1.17.0"
+  },
+  "updroid": {
+    "source_repository": "balalev/UpDroid",
+    "source_release_id": 491839739,
+    "source_tag": "v0.1.4",
+    "source_published_at": "2026-12-21T20:49:59Z",
+    "synced_at": "2026-12-21T20:59:10.225219+00:00",
+    "assets": [
+      {
+        "source_asset_id": 917825464,
+        "filename": "UpDroid-v0.1.4.apk",
+        "original_filename": "UpDroid-v0.1.4.apk",
+        "sha256": "4660c27f62380a22c25f93cdd9a5270dfcc80e95aa1b1bc4bb988d2e881d37ba",
+        "file_size": 5129193,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "updroid-v0.1.4",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/updroid-v0.1.4"
+  },
+  "3dac-player": {
+    "source_repository": "Jack4B/3DAC-Player",
+    "source_release_id": 491823606,
+    "source_tag": "v3.8.0",
+    "source_published_at": "2026-12-21T20:36:07Z",
+    "synced_at": "2026-12-21T20:59:16.482133+00:00",
+    "assets": [
+      {
+        "source_asset_id": 917769276,
+        "filename": "3DAC.Player.apk",
+        "original_filename": "3DAC.Player.apk",
+        "sha256": "95e37f3954468f482af032945f818798befeecae44cac27a47912ac01db673d3",
+        "file_size": 33729902,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "3dac-player-v3.8.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/3dac-player-v3.8.0"
+  },
+  "seerskin-studio": {
+    "source_repository": "MinakamiYuqi/SeerSkin-Studio",
+    "source_release_id": 491381989,
+    "source_tag": "v1.5.0",
+    "source_published_at": "2026-12-21T14:58:13Z",
+    "synced_at": "2026-12-21T20:59:25.184497+00:00",
+    "assets": [
+      {
+        "source_asset_id": 916441916,
+        "filename": "SeerSkinStudio-Android-v1.2.3.apk",
+        "original_filename": "SeerSkinStudio-Android-v1.2.3.apk",
+        "sha256": "5f7120bd1415a20de64b0a078cb2c41062b8466c676ed0b3ea13f8ddc95c3a6c",
+        "file_size": 24992678,
+        "architecture": "arm64-v8a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "seerskin-studio-v1.5.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/seerskin-studio-v1.5.0"
+  },
+  "magic-v2ray": {
+    "source_repository": "vincentng295/Magic_V2Ray",
+    "source_release_id": 490047247,
+    "source_tag": "v7.1.6",
+    "source_published_at": "2026-12-20T13:26:56Z",
+    "synced_at": "2026-12-21T20:59:47.560146+00:00",
+    "assets": [
+      {
+        "source_asset_id": 910794360,
+        "filename": "magic_v2ray-v7.1.6-arm64-v8a.apk",
+        "original_filename": "magic_v2ray-v7.1.6-arm64-v8a.apk",
+        "sha256": "7b9d23f0f54e2ef54ae196816560abb972fe533f13c76c7e2dfc4729f87e10a0",
+        "file_size": 22651119,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 910794369,
+        "filename": "magic_v2ray-v7.1.6-armeabi-v7a.apk",
+        "original_filename": "magic_v2ray-v7.1.6-armeabi-v7a.apk",
+        "sha256": "00416bdb8e6af1f945f7a32333c2e32fda64cf29a9548cc545d277b364c69be8",
+        "file_size": 22917017,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 910794362,
+        "filename": "magic_v2ray-v7.1.6-universal.apk",
+        "original_filename": "magic_v2ray-v7.1.6-universal.apk",
+        "sha256": "16029132a4ed438acccca791ca158f502b24c64b24adaf54d7fdda3b4f4589f4",
+        "file_size": 69136961,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      },
+      {
+        "source_asset_id": 910794361,
+        "filename": "magic_v2ray-v7.1.6-x86.apk",
+        "original_filename": "magic_v2ray-v7.1.6-x86.apk",
+        "sha256": "fa606a3dc163c4edd7ecc48260f8952d2de63a99023dd44d67210fb4b3e16e39",
+        "file_size": 24394717,
+        "architecture": "x86"
+      },
+      {
+        "source_asset_id": 910794359,
+        "filename": "magic_v2ray-v7.1.6-x86_64.apk",
+        "original_filename": "magic_v2ray-v7.1.6-x86_64.apk",
+        "sha256": "adcf8c966c4df72c620f9a6b4a59c4d1a608c49b9c95fc322195baac499a2a02",
+        "file_size": 23772560,
+        "architecture": "x86_64"
+      }
+    ],
+    "mirror_release_tag": "magic-v2ray-v7.1.6",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/magic-v2ray-v7.1.6"
+  },
+  "microtag": {
+    "source_repository": "11dot04/microtag",
+    "source_release_id": 490868440,
+    "source_tag": "v1.1.1",
+    "source_published_at": "2026-12-21T07:56:25Z",
+    "synced_at": "2026-12-21T20:59:51.941647+00:00",
+    "assets": [
+      {
+        "source_asset_id": 914681577,
+        "filename": "MicroTAG-v1.1.1.apk",
+        "original_filename": "MicroTAG-v1.1.1.apk",
+        "sha256": "ccca1882384671d16fc8673ecc6a8a2c77c5b19d8cfe4f34878df05fe99a1722",
+        "file_size": 5926575,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "microtag-v1.1.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/microtag-v1.1.1"
+  },
+  "netrust": {
+    "source_repository": "Mahamedg1424/NetRust",
+    "source_release_id": 487175558,
+    "source_tag": "v0.44.9",
+    "source_published_at": "2026-12-17T23:34:16Z",
+    "synced_at": "2026-12-21T21:00:13.522232+00:00",
+    "assets": [
+      {
+        "source_asset_id": 898382221,
+        "filename": "netrust-0.44.9-android-arm64.apk",
+        "original_filename": "netrust-0.44.9-android-arm64.apk",
+        "sha256": "169ae4bdf3a62c3f6d2afc1516d03c7dad2e6adca1cbe0ac58251048ed7fce0e",
+        "file_size": 50620499,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      },
+      {
+        "source_asset_id": 898382220,
+        "filename": "netrust-0.44.9-android-armv7.apk",
+        "original_filename": "netrust-0.44.9-android-armv7.apk",
+        "sha256": "169ae4bdf3a62c3f6d2afc1516d03c7dad2e6adca1cbe0ac58251048ed7fce0e",
+        "file_size": 50620499,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "netrust-v0.44.9",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/netrust-v0.44.9"
+  },
+  "mf-manager": {
+    "source_repository": "mimaghsoudi1386-gif/mf-manager",
+    "source_release_id": 491830207,
+    "source_tag": "v1.0.6",
+    "source_published_at": "2026-12-21T20:41:34Z",
+    "synced_at": "2026-12-21T21:00:20.639201+00:00",
+    "assets": [
+      {
+        "source_asset_id": 917793392,
+        "filename": "MF-Manager-1.0.6.apk",
+        "original_filename": "MF-Manager-1.0.6.apk",
+        "sha256": "a529c42b39e75a7b867c90fb0a28f891e4b3be70efe4903b12d730d49674beb3",
+        "file_size": 49455306,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "mf-manager-v1.0.6",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/mf-manager-v1.0.6"
+  },
+  "pixel-ims-next": {
+    "source_repository": "xin0aini/Pixel-IMS-Next",
+    "source_release_id": 491799947,
+    "source_tag": "v0.1.28",
+    "source_published_at": "2026-12-21T20:17:36Z",
+    "synced_at": "2026-12-21T21:00:24.949220+00:00",
+    "assets": [
+      {
+        "source_asset_id": 917703915,
+        "filename": "Pixel-IMS-Next-v0.1.28.apk",
+        "original_filename": "Pixel-IMS-Next-v0.1.28.apk",
+        "sha256": "f7a590c037e221f3e0c7f191579e14d95ca9e15832bbc2e5571dc574d7d261b5",
+        "file_size": 233172,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "pixel-ims-next-v0.1.28",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pixel-ims-next-v0.1.28"
+  },
+  "craft-anything-android": {
+    "source_repository": "Yhoanes/craft-anything-android",
+    "source_release_id": 491786614,
+    "source_tag": "v0.7.0-r6",
+    "source_published_at": "2026-12-21T20:11:33Z",
+    "synced_at": "2026-12-21T21:00:33.987254+00:00",
+    "assets": [
+      {
+        "source_asset_id": 917676349,
+        "filename": "CraftAnything-v0.7.0-r6.apk",
+        "original_filename": "CraftAnything-v0.7.0-r6.apk",
+        "sha256": "77124b1567132698181ea8c777f512f27389a51a9a114d1b576694f0f52b6df3",
+        "file_size": 88324994,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "craft-anything-android-v0.7.0-r6",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/craft-anything-android-v0.7.0-r6"
+  },
+  "vyperia-optimizer": {
+    "source_repository": "ltseverydayyou/vyperia-optimizer",
+    "source_release_id": 491624682,
+    "source_tag": "v1.1.1",
+    "source_published_at": "2026-12-21T18:04:16Z",
+    "synced_at": "2026-12-21T21:00:38.561927+00:00",
+    "assets": [
+      {
+        "source_asset_id": 917177772,
+        "filename": "Vyperia-Optimizer.apk",
+        "original_filename": "Vyperia-Optimizer.apk",
+        "sha256": "78b09db5543c8ab6a8b1f6614b268767a1325a7b22bf87e2f0ca21b7010cd372",
+        "file_size": 176957,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "vyperia-optimizer-v1.1.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/vyperia-optimizer-v1.1.1"
+  },
+  "test-frame-gen": {
+    "source_repository": "TheTrueOneAbove/Test-frame-gen",
+    "source_release_id": 463782651,
+    "source_tag": "1",
+    "source_published_at": "2026-11-30T18:34:48Z",
+    "synced_at": "2026-12-21T21:00:42.958366+00:00",
+    "assets": [
+      {
+        "source_asset_id": 813925386,
+        "filename": "FrameGen-v1.0.0.apk",
+        "original_filename": "FrameGen-v1.0.0.apk",
+        "sha256": "315c25427740b5f44664bd29cc8417eefbd754e4ff49e8200c609ac06ad12cd0",
+        "file_size": 3520140,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "test-frame-gen-1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/test-frame-gen-1"
+  },
+  "newera": {
+    "source_repository": "hp8crn9vmd-code/NewEra",
+    "source_release_id": 491714843,
+    "source_tag": "v0.0.30",
+    "source_published_at": "2026-12-21T19:18:19Z",
+    "synced_at": "2026-12-21T21:00:48.590244+00:00",
+    "assets": [
+      {
+        "source_asset_id": 917478202,
+        "filename": "NewEra-0.0.30-com.newera.app.apk",
+        "original_filename": "NewEra-0.0.30-com.newera.app.apk",
+        "sha256": "6ced28744c93572ac03f6616b2634b028c870df1312add66129c9e5c9bb7eabe",
+        "file_size": 22714138,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "newera-v0.0.30",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/newera-v0.0.30"
+  },
+  "echotide-music": {
+    "source_repository": "Evilgodxu/EchoTide-Music",
+    "source_release_id": 491138796,
+    "source_tag": "8.8.0",
+    "source_published_at": "2026-12-21T11:57:22Z",
+    "synced_at": "2026-12-21T21:00:56.162141+00:00",
+    "assets": [
+      {
+        "source_asset_id": 915629041,
+        "filename": "EchoTideMusic-8.8.0-arm64-v8a.apk",
+        "original_filename": "EchoTideMusic-8.8.0-arm64-v8a.apk",
+        "sha256": "62f75b3463b36cb2b72a2f4427c42b149e903f68af1cd5509d5ca62284703003",
+        "file_size": 2635898,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 915629045,
+        "filename": "EchoTideMusic-8.8.0-full-arm64-v8a.apk",
+        "original_filename": "EchoTideMusic-8.8.0-full-arm64-v8a.apk",
+        "sha256": "7d7f3ae51682b380cc4941b28baa7f6a2389da39d66c0a9417050acd8a1242ff",
+        "file_size": 3356794,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "echotide-music-8.8.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/echotide-music-8.8.0"
   }
 }
