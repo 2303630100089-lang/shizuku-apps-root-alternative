@@ -1036,22 +1036,22 @@
   },
   "enforcedoze": {
     "source_repository": "farfromrefug/EnforceDoze",
-    "source_release_id": 493217247,
-    "source_tag": "v1.10.6/90",
-    "source_published_at": "2026-12-22T17:04:41Z",
-    "synced_at": "2026-12-22T22:33:49.118343+00:00",
+    "source_release_id": 494250850,
+    "source_tag": "v1.10.7/91",
+    "source_published_at": "2026-12-23T08:31:47Z",
+    "synced_at": "2026-12-23T12:46:36.061937+00:00",
     "assets": [
       {
-        "source_asset_id": 922833627,
+        "source_asset_id": 926781744,
         "filename": "app-release.apk",
         "original_filename": "app-release.apk",
-        "sha256": "b4e0102045f12b1d6b9ce80207d9189b44e562e223e6a047899f39e99e039b43",
-        "file_size": 2910932,
+        "sha256": "1351cd8aef1c03d4039e468401c150e93b92ea4e78c872a9ae90181a88379b29",
+        "file_size": 2911134,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "enforcedoze-v1.10.6-90",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/enforcedoze-v1.10.6-90"
+    "mirror_release_tag": "enforcedoze-v1.10.7-91",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/enforcedoze-v1.10.7-91"
   },
   "de1984": {
     "source_repository": "dorumrr/de1984",
@@ -3668,22 +3668,22 @@
   },
   "nothing-modes": {
     "source_repository": "Dvorinka/Nothing_Modes",
-    "source_release_id": 493183242,
-    "source_tag": "v0.20.1",
-    "source_published_at": "2026-12-22T16:41:07Z",
-    "synced_at": "2026-12-22T22:34:46.184715+00:00",
+    "source_release_id": 494328941,
+    "source_tag": "v0.20.2",
+    "source_published_at": "2026-12-23T09:36:27Z",
+    "synced_at": "2026-12-23T12:46:53.351703+00:00",
     "assets": [
       {
-        "source_asset_id": 922717810,
-        "filename": "nothing-modes-v0.20.1.apk",
-        "original_filename": "nothing-modes-v0.20.1.apk",
-        "sha256": "4b457ff0d2f1c789e8d8e13482f4e963ae1e27bd2d7ab4e24db9c79441880321",
+        "source_asset_id": 927078383,
+        "filename": "nothing-modes-v0.20.2.apk",
+        "original_filename": "nothing-modes-v0.20.2.apk",
+        "sha256": "2b048389e3dc00bbd373a0f1572be720ae3cacffb26d1a2fe6313e3454844581",
         "file_size": 62047031,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "nothing-modes-v0.20.1",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nothing-modes-v0.20.1"
+    "mirror_release_tag": "nothing-modes-v0.20.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nothing-modes-v0.20.2"
   },
   "opentasker": {
     "source_repository": "SysAdminDoc/OpenTasker",
@@ -3714,46 +3714,46 @@
   },
   "service-keeper": {
     "source_repository": "shaunkleyn/Service-Keeper",
-    "source_release_id": 385597354,
-    "source_tag": "v1.0.5",
-    "source_published_at": "2026-09-09T14:38:00Z",
-    "synced_at": "2026-09-29T11:55:39.631495+00:00",
+    "source_release_id": 494228725,
+    "source_tag": "v1.1.0",
+    "source_published_at": "2026-12-23T08:15:02Z",
+    "synced_at": "2026-12-23T12:47:15.662940+00:00",
     "assets": [
       {
-        "source_asset_id": 552977803,
+        "source_asset_id": 926695632,
         "filename": "app-arm64-v8a-release.apk",
         "original_filename": "app-arm64-v8a-release.apk",
-        "sha256": "e6802c63cb71037c0d562c491d4ca0796afc443942ae3f4bebf8431187a1a37d",
-        "file_size": 20793164,
+        "sha256": "b889ddb3a9f816b040604d22d711d65e5a8600539776646b375b9803bd860a10",
+        "file_size": 21613055,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 552977808,
+        "source_asset_id": 926695640,
         "filename": "app-armeabi-v7a-release.apk",
         "original_filename": "app-armeabi-v7a-release.apk",
-        "sha256": "7a22b675ad6b10acbdc07b1c1065ef95b3f5750236bb9ededdea922c34a2beca",
-        "file_size": 18166314,
+        "sha256": "16b556d387b589372ff9fa435ea0b4e26dd72df8d5a8593faeacde75ae63dad1",
+        "file_size": 19404333,
         "architecture": "armeabi-v7a"
       },
       {
-        "source_asset_id": 552977802,
+        "source_asset_id": 926695636,
         "filename": "app-release.apk",
         "original_filename": "app-release.apk",
-        "sha256": "4d706d6ba666943dd3841df7c937189f4adf7e723324152b55718ee1153515fc",
-        "file_size": 54438229,
-        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+        "sha256": "5e869cdbe4598aa82da49854249b608ea36f490f62c696dd73239d683cd0a22f",
+        "file_size": 57158164,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
       },
       {
-        "source_asset_id": 552977809,
+        "source_asset_id": 926695634,
         "filename": "app-x86_64-release.apk",
         "original_filename": "app-x86_64-release.apk",
-        "sha256": "1b71c31d95eb35ad3b83caea0f5f9bb93e6540eb89873b597cffa5a1c31c4184",
-        "file_size": 21964587,
+        "sha256": "38eb3e84a8a9773d467982be1c726efd52bc0634cb6ab214bbd0825a4bcc0009",
+        "file_size": 23046206,
         "architecture": "x86_64"
       }
     ],
-    "mirror_release_tag": "service-keeper-v1.0.5",
-    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/service-keeper-v1.0.5"
+    "mirror_release_tag": "service-keeper-v1.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/service-keeper-v1.1.0"
   },
   "vflow": {
     "source_repository": "ChaoMixian/vFlow",
@@ -3884,94 +3884,94 @@
   },
   "sing-box": {
     "source_repository": "SagerNet/sing-box",
-    "source_release_id": 487521788,
-    "source_tag": "v1.14.10",
-    "source_published_at": "2026-12-18T08:28:58Z",
-    "synced_at": "2026-12-18T11:42:46.225779+00:00",
+    "source_release_id": 494310460,
+    "source_tag": "v1.14.11",
+    "source_published_at": "2026-12-23T10:07:38Z",
+    "synced_at": "2026-12-23T12:48:49.705874+00:00",
     "assets": [
       {
-        "source_asset_id": 899870656,
-        "filename": "SFA-1.14.10-arm64-v8a.apk",
-        "original_filename": "SFA-1.14.10-arm64-v8a.apk",
-        "sha256": "d417996b3f57d32e9424c6668f947208661e52c2eab08974f063458e3e49710d",
-        "file_size": 37204362,
+        "source_asset_id": 927005842,
+        "filename": "SFA-1.14.11-arm64-v8a.apk",
+        "original_filename": "SFA-1.14.11-arm64-v8a.apk",
+        "sha256": "9248136b684d3093a7dc7fa0791ac596382f09751a8c8216a5696e9ae07cb8ca",
+        "file_size": 37727920,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 899874655,
-        "filename": "SFA-1.14.10-armeabi-v7a.apk",
-        "original_filename": "SFA-1.14.10-armeabi-v7a.apk",
-        "sha256": "391d78032a7191ce6aa6b1a89196ee5cfc6c2e3f33c31eaef53f5c14c2977543",
-        "file_size": 37050480,
+        "source_asset_id": 927005835,
+        "filename": "SFA-1.14.11-armeabi-v7a.apk",
+        "original_filename": "SFA-1.14.11-armeabi-v7a.apk",
+        "sha256": "1a43e64d3cc73fa73f73921bb0b035350d98f801b4ea4dd3a8d299f99d3b22ae",
+        "file_size": 37615958,
         "architecture": "armeabi-v7a"
       },
       {
-        "source_asset_id": 899870662,
-        "filename": "SFA-1.14.10-legacy-android-5-arm64-v8a.apk",
-        "original_filename": "SFA-1.14.10-legacy-android-5-arm64-v8a.apk",
-        "sha256": "c2a39431ba8985c054ae8df9cf9f406b0c94b6d9a00645b0b70dd7d3d4b52258",
-        "file_size": 31635922,
+        "source_asset_id": 927005837,
+        "filename": "SFA-1.14.11-legacy-android-5-arm64-v8a.apk",
+        "original_filename": "SFA-1.14.11-legacy-android-5-arm64-v8a.apk",
+        "sha256": "c5d6888c76bb91f5946ae7050e5dacc997d47ae8aef1a0b5fc7bfecc054a50ce",
+        "file_size": 32223094,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 899873563,
-        "filename": "SFA-1.14.10-legacy-android-5-armeabi-v7a.apk",
-        "original_filename": "SFA-1.14.10-legacy-android-5-armeabi-v7a.apk",
-        "sha256": "2aa3e3d98779500b9066099560729e81201dcaecbc31c1cd4b2cb9339b96821f",
-        "file_size": 32164183,
+        "source_asset_id": 927006013,
+        "filename": "SFA-1.14.11-legacy-android-5-armeabi-v7a.apk",
+        "original_filename": "SFA-1.14.11-legacy-android-5-armeabi-v7a.apk",
+        "sha256": "388c1aeca5d5003efb3469230d2cf5b2485fba7e00770c651699a0e96ca8767c",
+        "file_size": 32787340,
         "architecture": "armeabi-v7a"
       },
       {
-        "source_asset_id": 899873574,
-        "filename": "SFA-1.14.10-legacy-android-5-universal.apk",
-        "original_filename": "SFA-1.14.10-legacy-android-5-universal.apk",
-        "sha256": "56c3e794492267625d17914fbb26c7b9ef9b4f65e02b6fab3b2488a1dba095ca",
-        "file_size": 107951152,
+        "source_asset_id": 927006023,
+        "filename": "SFA-1.14.11-legacy-android-5-universal.apk",
+        "original_filename": "SFA-1.14.11-legacy-android-5-universal.apk",
+        "sha256": "f7c8484e05a6b393dbd60f93ef2044b754d3dd0ca247701f5a2ffd41d7776dad",
+        "file_size": 109496477,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       },
       {
-        "source_asset_id": 899870664,
-        "filename": "SFA-1.14.10-legacy-android-5-x86.apk",
-        "original_filename": "SFA-1.14.10-legacy-android-5-x86.apk",
-        "sha256": "9be4716e444f288bbaf2a88c1bdf2ba2cd81d461d74e21dadaee321fe5ae0c6c",
-        "file_size": 34176526,
+        "source_asset_id": 927006058,
+        "filename": "SFA-1.14.11-legacy-android-5-x86.apk",
+        "original_filename": "SFA-1.14.11-legacy-android-5-x86.apk",
+        "sha256": "d46651b45f60c1e5b050e7cf3c10681b65ac823578b7599770a32536d272e4a8",
+        "file_size": 34767385,
         "architecture": "x86"
       },
       {
-        "source_asset_id": 899870796,
-        "filename": "SFA-1.14.10-legacy-android-5-x86_64.apk",
-        "original_filename": "SFA-1.14.10-legacy-android-5-x86_64.apk",
-        "sha256": "fad34c7b9c7cfc91aafa71c0eea26c2a434c84db6721c0049594122efff75de3",
-        "file_size": 33399789,
+        "source_asset_id": 927006090,
+        "filename": "SFA-1.14.11-legacy-android-5-x86_64.apk",
+        "original_filename": "SFA-1.14.11-legacy-android-5-x86_64.apk",
+        "sha256": "f465d0eb98aec945f27fddf35eef57548982d17379ec74c6861f9bef67ce63b0",
+        "file_size": 34072798,
         "architecture": "x86_64"
       },
       {
-        "source_asset_id": 899870804,
-        "filename": "SFA-1.14.10-universal.apk",
-        "original_filename": "SFA-1.14.10-universal.apk",
-        "sha256": "5690280f293a7bec5e715cd7d8043aec35da34f6a3a899c016438a1ea351226d",
-        "file_size": 129077971,
+        "source_asset_id": 927006098,
+        "filename": "SFA-1.14.11-universal.apk",
+        "original_filename": "SFA-1.14.11-universal.apk",
+        "sha256": "e1941799fbb81df54fb20f4feb625997032c6bed3355753c9666d35278efb3a2",
+        "file_size": 130553253,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       },
       {
-        "source_asset_id": 899870817,
-        "filename": "SFA-1.14.10-x86.apk",
-        "original_filename": "SFA-1.14.10-x86.apk",
-        "sha256": "58422627316f8ee295e2b1fea2eebe7e09fd30a9bcebdbb1b357d2abbeb689fc",
-        "file_size": 40190988,
+        "source_asset_id": 927006273,
+        "filename": "SFA-1.14.11-x86.apk",
+        "original_filename": "SFA-1.14.11-x86.apk",
+        "sha256": "340edba80a72d070924ab2d0ae05eb3f6b7668a2a91cc11049cd12719063ef5c",
+        "file_size": 40726658,
         "architecture": "x86"
       },
       {
-        "source_asset_id": 899870857,
-        "filename": "SFA-1.14.10-x86_64.apk",
-        "original_filename": "SFA-1.14.10-x86_64.apk",
-        "sha256": "6a8a67072bf39a2e5e2648a5344723de937d1f92fb110afb1cc951d78f9f7091",
-        "file_size": 39137141,
+        "source_asset_id": 927006319,
+        "filename": "SFA-1.14.11-x86_64.apk",
+        "original_filename": "SFA-1.14.11-x86_64.apk",
+        "sha256": "421dc1b23d7dbe671a1d02a34631a2760e956e5c3708c37ac7728b749589235d",
+        "file_size": 39744155,
         "architecture": "x86_64"
       }
     ],
-    "mirror_release_tag": "sing-box-v1.14.10",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/sing-box-v1.14.10"
+    "mirror_release_tag": "sing-box-v1.14.11",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/sing-box-v1.14.11"
   },
   "tachiyomisy": {
     "source_repository": "jobobby04/TachiyomiSY",
@@ -4498,22 +4498,22 @@
   },
   "cloud-u-android": {
     "source_repository": "diegonmarcos/cloud-u-android",
-    "source_release_id": 493911833,
-    "source_tag": "cloud-comms-mail-20261223.020205",
-    "source_published_at": "2026-12-23T02:31:48Z",
-    "synced_at": "2026-12-23T03:46:10.640244+00:00",
+    "source_release_id": 494199569,
+    "source_tag": "cloud-comms-matrix-20261223.070444",
+    "source_published_at": "2026-12-23T07:45:09Z",
+    "synced_at": "2026-12-23T12:49:09.961610+00:00",
     "assets": [
       {
-        "source_asset_id": 925282944,
-        "filename": "cloud-comms-mail.apk",
-        "original_filename": "cloud-comms-mail.apk",
-        "sha256": "b1a276f62cda02092ac105efd14894f1fdf2d9202173ffdaca0827c4f7b108ce",
-        "file_size": 14943651,
-        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+        "source_asset_id": 926577105,
+        "filename": "cloud-comms-matrix.apk",
+        "original_filename": "cloud-comms-matrix.apk",
+        "sha256": "344f3d6ecd9d698c79939aacea8e6f896039879c5e9477bf242a0b62f7bbf99f",
+        "file_size": 111670543,
+        "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "cloud-u-android-cloud-comms-mail-20261223.020205",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cloud-u-android-cloud-comms-mail-20261223.020205"
+    "mirror_release_tag": "cloud-u-android-cloud-comms-matrix-20261223.070444",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cloud-u-android-cloud-comms-matrix-20261223.070444"
   },
   "xgesture": {
     "source_repository": "qpst4/XGesture",
@@ -6885,22 +6885,22 @@
   },
   "shiroikuma-jiyusagyoban": {
     "source_repository": "ShiroiKuma0/shiroikuma-jiyusagyoban",
-    "source_release_id": 493359324,
-    "source_tag": "1.5.0+003",
-    "source_published_at": "2026-12-22T18:51:29Z",
-    "synced_at": "2026-12-23T03:47:14.421525+00:00",
+    "source_release_id": 494176405,
+    "source_tag": "1.5.0+004",
+    "source_published_at": "2026-12-23T07:22:29Z",
+    "synced_at": "2026-12-23T12:50:28.814314+00:00",
     "assets": [
       {
-        "source_asset_id": 923339317,
-        "filename": "shiroikuma-jiyusagyoban_1.5.0-003_arm64-v8a.apk",
-        "original_filename": "shiroikuma-jiyusagyoban_1.5.0+003_arm64-v8a.apk",
-        "sha256": "f57fb7439c1b963cd25c970e317db81f72b47d7b91c52b571fe77f46e628b3cb",
-        "file_size": 17728744,
+        "source_asset_id": 926475880,
+        "filename": "shiroikuma-jiyusagyoban_1.5.0-004_arm64-v8a.apk",
+        "original_filename": "shiroikuma-jiyusagyoban_1.5.0+004_arm64-v8a.apk",
+        "sha256": "12be466e711abe92684458423e995b61310db423af56559e4d951c0fa9ed02e2",
+        "file_size": 17729856,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "shiroikuma-jiyusagyoban-1.5.0-003",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shiroikuma-jiyusagyoban-1.5.0-003"
+    "mirror_release_tag": "shiroikuma-jiyusagyoban-1.5.0-004",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shiroikuma-jiyusagyoban-1.5.0-004"
   },
   "pulse-battery": {
     "source_repository": "kreza6173-pixel/pulse-battery",
@@ -8193,22 +8193,22 @@
   },
   "adb-cloner": {
     "source_repository": "udmodz0/adb-cloner",
-    "source_release_id": 402388863,
-    "source_tag": "v1.0.0",
-    "source_published_at": "2026-10-03T07:38:07Z",
-    "synced_at": "2026-10-06T04:22:45.870242+00:00",
+    "source_release_id": 494138013,
+    "source_tag": "v2.0.0",
+    "source_published_at": "2026-12-23T06:47:19Z",
+    "synced_at": "2026-12-23T12:51:22.062798+00:00",
     "assets": [
       {
-        "source_asset_id": 607377050,
-        "filename": "CloneSpace-v1.0.0.apk",
-        "original_filename": "CloneSpace-v1.0.0.apk",
-        "sha256": "cfae4eda9496c9c24d129d00c9ca8b4be35c04a3d3f1cbb5885d66660741f9d7",
-        "file_size": 17128500,
+        "source_asset_id": 926322952,
+        "filename": "CloneSpace-v2.0.0.apk",
+        "original_filename": "CloneSpace-v2.0.0.apk",
+        "sha256": "38b769e7bc7fb50c727b34739e6f3d7789c36bbed09b5fa27a961c2a28bcd0af",
+        "file_size": 17309055,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "adb-cloner-v1.0.0",
-    "mirror_release_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/tag/adb-cloner-v1.0.0"
+    "mirror_release_tag": "adb-cloner-v2.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/adb-cloner-v2.0.0"
   },
   "shitu-android": {
     "source_repository": "Landslide3154/shitu-android",
@@ -9714,22 +9714,22 @@
   },
   "jemrec": {
     "source_repository": "jemcik/JemRec",
-    "source_release_id": 493362607,
-    "source_tag": "1.23",
-    "source_published_at": "2026-12-22T18:53:46Z",
-    "synced_at": "2026-12-22T22:39:08.864518+00:00",
+    "source_release_id": 494514211,
+    "source_tag": "1.24",
+    "source_published_at": "2026-12-23T12:00:37Z",
+    "synced_at": "2026-12-23T12:51:52.891748+00:00",
     "assets": [
       {
-        "source_asset_id": 923349966,
-        "filename": "jemrec-1.23.apk",
-        "original_filename": "jemrec-1.23.apk",
-        "sha256": "0a2fd9b40ba663c4814d255aa0d293038fec194ceb81d8363a119bfcd7a7bb26",
-        "file_size": 11858995,
+        "source_asset_id": 927777882,
+        "filename": "jemrec-1.24.apk",
+        "original_filename": "jemrec-1.24.apk",
+        "sha256": "290d0c95127edc11d1a5c95de235a2c993efdb89748aaca41b7148b6a3021525",
+        "file_size": 11859383,
         "architecture": "arm64-v8a, armeabi-v7a"
       }
     ],
-    "mirror_release_tag": "jemrec-1.23",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/jemrec-1.23"
+    "mirror_release_tag": "jemrec-1.24",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/jemrec-1.24"
   },
   "shizuposed": {
     "source_repository": "Sharif-bot-cmd/ShizuPosed",
@@ -10664,22 +10664,22 @@
   },
   "shizuku-sam": {
     "source_repository": "WEIHEWU/shizuku-sam",
-    "source_release_id": 479326205,
-    "source_tag": "v14.0.45-next",
-    "source_published_at": "2026-12-12T09:09:26Z",
-    "synced_at": "2026-12-12T12:44:33.744633+00:00",
+    "source_release_id": 494068003,
+    "source_tag": "v14.0.46-next",
+    "source_published_at": "2026-12-23T05:37:01Z",
+    "synced_at": "2026-12-23T12:52:13.779239+00:00",
     "assets": [
       {
-        "source_asset_id": 869378522,
-        "filename": "Shizuku-Sam-v14.0.45-next.apk",
-        "original_filename": "Shizuku-Sam-v14.0.45-next.apk",
-        "sha256": "e71530ae80c88acff328ea1f08efb029a326283309e440f481baf2a7bba78294",
-        "file_size": 3816182,
+        "source_asset_id": 926025550,
+        "filename": "Shizuku-Sam-v14.0.46-next.apk",
+        "original_filename": "Shizuku-Sam-v14.0.46-next.apk",
+        "sha256": "0b1c9e779babc8527237341ef4917230810ee3c1a4eda60975aa32694759fbc9",
+        "file_size": 3840722,
         "architecture": "arm64-v8a, armeabi-v7a"
       }
     ],
-    "mirror_release_tag": "shizuku-sam-v14.0.45-next",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shizuku-sam-v14.0.45-next"
+    "mirror_release_tag": "shizuku-sam-v14.0.46-next",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shizuku-sam-v14.0.46-next"
   },
   "android-voice-sip-agent": {
     "source_repository": "sparkcyf/android-voice-sip-agent",
@@ -11191,38 +11191,38 @@
   },
   "sunshine": {
     "source_repository": "nanaoniiiii/sunshine",
-    "source_release_id": 487167824,
-    "source_tag": "v2026.12.18.1",
-    "source_published_at": "2026-12-17T23:26:17Z",
-    "synced_at": "2026-12-18T02:55:49.471485+00:00",
+    "source_release_id": 494414478,
+    "source_tag": "v2026.12.23.1",
+    "source_published_at": "2026-12-23T10:41:52Z",
+    "synced_at": "2026-12-23T12:52:31.622284+00:00",
     "assets": [
       {
-        "source_asset_id": 898351752,
-        "filename": "Sunshine-v2026.12.18.1-universal.apk",
-        "original_filename": "Sunshine-v2026.12.18.1-universal.apk",
-        "sha256": "502b82cca478ad54260eaedf19074b7d8fd4e5408dada3f06ddaa45a572fc523",
-        "file_size": 10872257,
+        "source_asset_id": 927390795,
+        "filename": "Sunshine-v2026.12.23.1-universal.apk",
+        "original_filename": "Sunshine-v2026.12.23.1-universal.apk",
+        "sha256": "a9d84a1a90fb3e33341b3abae7c176fee0ca878bc1250f8d7ec2cbb173e7fb0a",
+        "file_size": 10902741,
         "architecture": "arm64-v8a, armeabi-v7a"
       },
       {
-        "source_asset_id": 898351753,
-        "filename": "Sunshine-v2026.12.18.1-armeabi-v7a.apk",
-        "original_filename": "Sunshine-v2026.12.18.1-armeabi-v7a.apk",
-        "sha256": "386890dd081f2a45416046f891544d361ed1945aaa49d355ddb39efa402f60d5",
-        "file_size": 6532501,
+        "source_asset_id": 927390928,
+        "filename": "Sunshine-v2026.12.23.1-armeabi-v7a.apk",
+        "original_filename": "Sunshine-v2026.12.23.1-armeabi-v7a.apk",
+        "sha256": "49062bd0eed744c94282d263bbda2a708d8920c1ce5287a8e6bfd54db7b4e1ef",
+        "file_size": 6559729,
         "architecture": "armeabi-v7a"
       },
       {
-        "source_asset_id": 898351767,
-        "filename": "Sunshine-v2026.12.18.1-arm64-v8a.apk",
-        "original_filename": "Sunshine-v2026.12.18.1-arm64-v8a.apk",
-        "sha256": "4fc455c9d3a27488242e454225867d734d2f5f32b7ac0b9349b582850f6e2251",
-        "file_size": 7489709,
+        "source_asset_id": 927390930,
+        "filename": "Sunshine-v2026.12.23.1-arm64-v8a.apk",
+        "original_filename": "Sunshine-v2026.12.23.1-arm64-v8a.apk",
+        "sha256": "691f383c51461dbbe00b7d4f363730a432b15a0d71f38e3a056e963bd0aba9b2",
+        "file_size": 7517197,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "sunshine-v2026.12.18.1",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/sunshine-v2026.12.18.1"
+    "mirror_release_tag": "sunshine-v2026.12.23.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/sunshine-v2026.12.23.1"
   },
   "opencode-pocket": {
     "source_repository": "evilqin/opencode-pocket",
@@ -11348,46 +11348,46 @@
   },
   "pulse": {
     "source_repository": "xUmutKx/Pulse",
-    "source_release_id": 493822317,
-    "source_tag": "v2.8.30",
-    "source_published_at": "2026-12-23T00:55:57Z",
-    "synced_at": "2026-12-23T03:49:21.208296+00:00",
+    "source_release_id": 494380240,
+    "source_tag": "v2.8.31",
+    "source_published_at": "2026-12-23T10:15:16Z",
+    "synced_at": "2026-12-23T12:52:58.281123+00:00",
     "assets": [
       {
-        "source_asset_id": 924892670,
-        "filename": "Pulse-2.8.30-32bit.apk",
-        "original_filename": "Pulse-2.8.30-32bit.apk",
-        "sha256": "bff573207d3e16c2adf6e1c89d6e7517f2d85379eaab94326a0cc1decdcaf911",
-        "file_size": 50693476,
+        "source_asset_id": 927265125,
+        "filename": "Pulse-2.8.31-32bit.apk",
+        "original_filename": "Pulse-2.8.31-32bit.apk",
+        "sha256": "30f13195b73c70d65e3594b0bb48da6712e47d06daaddadb515cb460a1c97eb2",
+        "file_size": 50379910,
         "architecture": "armeabi-v7a"
       },
       {
-        "source_asset_id": 924892669,
-        "filename": "Pulse-2.8.30-lite.apk",
-        "original_filename": "Pulse-2.8.30-lite.apk",
-        "sha256": "d3930d75c7b50043349783188c70a5a8d7ce5dba7a53b05044b5f02d4a598759",
-        "file_size": 47860917,
+        "source_asset_id": 927265127,
+        "filename": "Pulse-2.8.31-lite.apk",
+        "original_filename": "Pulse-2.8.31-lite.apk",
+        "sha256": "06fb8c8d693dd38dfd9f3cabcf729d51c3e1b48fd926cea17626d4097088456f",
+        "file_size": 47544193,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 924892661,
-        "filename": "Pulse-2.8.30-mini.apk",
-        "original_filename": "Pulse-2.8.30-mini.apk",
-        "sha256": "076f5fcec024a05703e727187066a5b650347aa2e62d5f6ffd8f56def9950151",
-        "file_size": 46333450,
+        "source_asset_id": 927265128,
+        "filename": "Pulse-2.8.31-mini.apk",
+        "original_filename": "Pulse-2.8.31-mini.apk",
+        "sha256": "aab084316be6763a49a93a650144ea69ff8d5656a5cf918c9fd13cd71d324ba2",
+        "file_size": 46550555,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 924892664,
-        "filename": "Pulse-2.8.30.apk",
-        "original_filename": "Pulse-2.8.30.apk",
-        "sha256": "2432d11b4b208c0c504b39d9c658380664683d0983d3de42c26dfb70a86e5f6e",
-        "file_size": 58428887,
+        "source_asset_id": 927265123,
+        "filename": "Pulse-2.8.31.apk",
+        "original_filename": "Pulse-2.8.31.apk",
+        "sha256": "343544739778260c3ba118234278392bb1b46f07b6cd863ae773e63593eb8bd6",
+        "file_size": 58193007,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "pulse-v2.8.30",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pulse-v2.8.30"
+    "mirror_release_tag": "pulse-v2.8.31",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pulse-v2.8.31"
   },
   "eva": {
     "source_repository": "colonelpanic8/eva",
@@ -11437,22 +11437,22 @@
   },
   "screenonauto-releases": {
     "source_repository": "slzn/ScreenOnAuto-releases",
-    "source_release_id": 492319782,
-    "source_tag": "v1.12.0",
-    "source_published_at": "2026-12-22T05:49:40Z",
-    "synced_at": "2026-12-22T13:09:20.828888+00:00",
+    "source_release_id": 494190534,
+    "source_tag": "v1.12.3",
+    "source_published_at": "2026-12-23T07:36:09Z",
+    "synced_at": "2026-12-23T12:53:02.984318+00:00",
     "assets": [
       {
-        "source_asset_id": 919831088,
-        "filename": "ScreenOnAuto-V1.12.0.apk",
-        "original_filename": "ScreenOnAuto-V1.12.0.apk",
-        "sha256": "6708dde8519af4986984882830942dcdc57697a287679127592f3a5cc914941a",
-        "file_size": 2782730,
+        "source_asset_id": 926539225,
+        "filename": "ScreenOnAuto-V1.12.3.apk",
+        "original_filename": "ScreenOnAuto-V1.12.3.apk",
+        "sha256": "93b395b6724d49a1e0e082204713bc94765c50ff069947940970d1d8a6d14762",
+        "file_size": 2808750,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "screenonauto-releases-v1.12.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/screenonauto-releases-v1.12.0"
+    "mirror_release_tag": "screenonauto-releases-v1.12.3",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/screenonauto-releases-v1.12.3"
   },
   "tool-hubs": {
     "source_repository": "firefly-sylestia/Tool-Hubs",
@@ -12355,22 +12355,22 @@
   },
   "root-my-galaxy-ultra": {
     "source_repository": "xorpix/Root-My-Galaxy-Ultra",
-    "source_release_id": 492338475,
-    "source_tag": "1.5.5",
-    "source_published_at": "2026-12-22T06:11:24Z",
-    "synced_at": "2026-12-22T13:02:45.552280+00:00",
+    "source_release_id": 494040684,
+    "source_tag": "1.5.6",
+    "source_published_at": "2026-12-23T05:05:40Z",
+    "synced_at": "2026-12-23T12:49:32.502154+00:00",
     "assets": [
       {
-        "source_asset_id": 919911309,
-        "filename": "RootMyGalaxyUltra-1.5.5.apk",
-        "original_filename": "RootMyGalaxyUltra-1.5.5.apk",
-        "sha256": "2dba5e34708318d3dad808958e3a97850f0e2faa3a94d40b92ac0e464911a322",
-        "file_size": 93899466,
+        "source_asset_id": 925897293,
+        "filename": "RootMyGalaxyUltra-1.5.6.apk",
+        "original_filename": "RootMyGalaxyUltra-1.5.6.apk",
+        "sha256": "41ec915c619859b2e595ec1ec8a97cd910e3187c4c069fc178b94de7ae30f99d",
+        "file_size": 93989762,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "root-my-galaxy-ultra-1.5.5",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/root-my-galaxy-ultra-1.5.5"
+    "mirror_release_tag": "root-my-galaxy-ultra-1.5.6",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/root-my-galaxy-ultra-1.5.6"
   },
   "terminalappplus": {
     "source_repository": "KawaiiHachimi/TerminalAppPlus",
@@ -12393,30 +12393,30 @@
   },
   "bloo": {
     "source_repository": "ServerReset/Bloo",
-    "source_release_id": 493953067,
-    "source_tag": "build-5881",
-    "source_published_at": "2026-12-23T03:21:02Z",
-    "synced_at": "2026-12-23T03:46:50.774009+00:00",
+    "source_release_id": 494542576,
+    "source_tag": "build-5916",
+    "source_published_at": "2026-12-23T12:24:21Z",
+    "synced_at": "2026-12-23T12:50:06.969042+00:00",
     "assets": [
       {
-        "source_asset_id": 925474383,
+        "source_asset_id": 927884065,
         "filename": "Bloo-watch.apk",
         "original_filename": "Bloo-watch.apk",
-        "sha256": "08fbd83dca9ea77dcc2bc67702cc1939fc16dafe197dd991c7884682a5d9d9bb",
-        "file_size": 7311456,
+        "sha256": "f03c86beb883cf28738dff337413a09c4e9c114c34f6709431ba5c4589553c49",
+        "file_size": 7311520,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       },
       {
-        "source_asset_id": 925474385,
+        "source_asset_id": 927884061,
         "filename": "Bloo.apk",
         "original_filename": "Bloo.apk",
-        "sha256": "b3e8be49f60326042a4bc71a265a0ea7a7c0f24cd9767aa7a90d88aa33c10d46",
-        "file_size": 152750967,
+        "sha256": "3a718af48a3bae7e9b83453aa2adbfe40a53c4d9a3327bf73470bb9105924020",
+        "file_size": 152784827,
         "architecture": "arm64-v8a, x86_64"
       }
     ],
-    "mirror_release_tag": "bloo-build-5881",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/bloo-build-5881"
+    "mirror_release_tag": "bloo-build-5916",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/bloo-build-5916"
   },
   "continuum-explorer-memories": {
     "source_repository": "johakovi/Continuum-Explorer-Memories",
@@ -12439,22 +12439,22 @@
   },
   "piperostool-android": {
     "source_repository": "Phi574/PiperOSTool-Android",
-    "source_release_id": 488003599,
-    "source_tag": "v4.0.4",
-    "source_published_at": "2026-12-18T14:20:12Z",
-    "synced_at": "2026-12-18T17:01:22.632160+00:00",
+    "source_release_id": 494166022,
+    "source_tag": "v4.0.5",
+    "source_published_at": "2026-12-23T07:13:49Z",
+    "synced_at": "2026-12-23T12:51:11.646164+00:00",
     "assets": [
       {
-        "source_asset_id": 901539575,
-        "filename": "PiperOS-Tool-4.0.4-130.apk",
-        "original_filename": "PiperOS-Tool-4.0.4-130.apk",
-        "sha256": "4b0564a680f261f72696945f77798693516a51ea4bb34036bb81e96b50b75929",
-        "file_size": 99187575,
+        "source_asset_id": 926435180,
+        "filename": "PiperOS-Tool-4.0.5-131.apk",
+        "original_filename": "PiperOS-Tool-4.0.5-131.apk",
+        "sha256": "72c11a38c4b2077c27008232a452baae422f5682f0e18094d94f7f9f3e650f2a",
+        "file_size": 100563943,
         "architecture": "arm64-v8a, armeabi-v7a, x86_64"
       }
     ],
-    "mirror_release_tag": "piperostool-android-v4.0.4",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/piperostool-android-v4.0.4"
+    "mirror_release_tag": "piperostool-android-v4.0.5",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/piperostool-android-v4.0.5"
   },
   "game-boost": {
     "source_repository": "bkrohit940-hub/game-boost",
@@ -15072,22 +15072,22 @@
   },
   "hypercar": {
     "source_repository": "fw867/hypercar",
-    "source_release_id": 493222042,
-    "source_tag": "v0.1.0.716",
-    "source_published_at": "2026-12-22T17:08:09Z",
-    "synced_at": "2026-12-22T22:42:06.944761+00:00",
+    "source_release_id": 494323666,
+    "source_tag": "v0.1.0.717",
+    "source_published_at": "2026-12-23T09:31:50Z",
+    "synced_at": "2026-12-23T12:54:04.796201+00:00",
     "assets": [
       {
-        "source_asset_id": 922849643,
-        "filename": "HyperCar-0.1.0.716-release.apk",
-        "original_filename": "HyperCar-0.1.0.716-release.apk",
-        "sha256": "ca000705efb148b3396d9837b4d9475b1b1a7090f99cf28efb3a0d983c7c5b36",
-        "file_size": 15623908,
+        "source_asset_id": 927058674,
+        "filename": "HyperCar-0.1.0.717-release.apk",
+        "original_filename": "HyperCar-0.1.0.717-release.apk",
+        "sha256": "f08343c036d720339ee7342b0b18de7bab41e5f8166bc37a610bb21719fff151",
+        "file_size": 15681068,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "hypercar-v0.1.0.716",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hypercar-v0.1.0.716"
+    "mirror_release_tag": "hypercar-v0.1.0.717",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hypercar-v0.1.0.717"
   },
   "carjack": {
     "source_repository": "cfraz89/carjack",
@@ -15148,30 +15148,30 @@
   },
   "tsuyu": {
     "source_repository": "Sygix/Tsuyu",
-    "source_release_id": 491699460,
-    "source_tag": "v0.8.0",
-    "source_published_at": "2026-12-21T19:04:51Z",
-    "synced_at": "2026-12-22T00:00:18.919303+00:00",
+    "source_release_id": 494498204,
+    "source_tag": "v0.8.1",
+    "source_published_at": "2026-12-23T11:47:57Z",
+    "synced_at": "2026-12-23T12:54:12.602915+00:00",
     "assets": [
       {
-        "source_asset_id": 917424817,
-        "filename": "tsuyu-0.8.0-standalone.apk",
-        "original_filename": "tsuyu-0.8.0-standalone.apk",
-        "sha256": "d7adf8a1ffddd8304e96973e33bdbe2974eed9412275673b2ea71f3d2e35f399",
-        "file_size": 4169315,
+        "source_asset_id": 927715469,
+        "filename": "tsuyu-0.8.1-standalone.apk",
+        "original_filename": "tsuyu-0.8.1-standalone.apk",
+        "sha256": "1a0066fa033f893379bce0dfd2fa64eb8411f344a2f5b6648e3f106e491e482b",
+        "file_size": 4250930,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       },
       {
-        "source_asset_id": 917424814,
-        "filename": "tsuyu-0.8.0-store.apk",
-        "original_filename": "tsuyu-0.8.0-store.apk",
-        "sha256": "dcf3a8ead415008d25f8fe61dba7798123427c14f4b6c69cd90d6c5fba861b43",
-        "file_size": 4038551,
+        "source_asset_id": 927715466,
+        "filename": "tsuyu-0.8.1-store.apk",
+        "original_filename": "tsuyu-0.8.1-store.apk",
+        "sha256": "257139b11cfa93db5f68ad45edfdde5538b9377e435e1640fcf5fffdddc94bcc",
+        "file_size": 4054634,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "tsuyu-v0.8.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tsuyu-v0.8.0"
+    "mirror_release_tag": "tsuyu-v0.8.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tsuyu-v0.8.1"
   },
   "volume-power": {
     "source_repository": "Uxzaam/Volume-Power",
@@ -16711,30 +16711,30 @@
   },
   "aharou": {
     "source_repository": "520huxiangli/Aharou",
-    "source_release_id": 493016764,
-    "source_tag": "v2.91.0",
-    "source_published_at": "2026-12-22T14:51:01Z",
-    "synced_at": "2026-12-22T22:43:52.085726+00:00",
+    "source_release_id": 494571291,
+    "source_tag": "v2.91.1",
+    "source_published_at": "2026-12-23T12:45:00Z",
+    "synced_at": "2026-12-23T12:55:23.541125+00:00",
     "assets": [
       {
-        "source_asset_id": 922188749,
-        "filename": "Aharou-arm64-v2.91.0.apk",
-        "original_filename": "Aharou-arm64-v2.91.0.apk",
-        "sha256": "ff39ea6be1cb71af39a58c0bd2e2e45a637e72a11ca033a854622ec2fdf04393",
-        "file_size": 129062269,
+        "source_asset_id": 927987961,
+        "filename": "Aharou-arm64-v2.91.1.apk",
+        "original_filename": "Aharou-arm64-v2.91.1.apk",
+        "sha256": "a7c22ae94f9abea2b1c1361fcd02587c2d1fed2380f18ac5f0d5f4e6ffcc6a48",
+        "file_size": 129126887,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 922188752,
-        "filename": "Aharou-x86_64-v2.91.0.apk",
-        "original_filename": "Aharou-x86_64-v2.91.0.apk",
-        "sha256": "dc1d0d1a27a2b531c6e5a607c97a598ebf5fc5571aed0a27f265ec4cec324bfb",
-        "file_size": 132885436,
+        "source_asset_id": 927987960,
+        "filename": "Aharou-x86_64-v2.91.1.apk",
+        "original_filename": "Aharou-x86_64-v2.91.1.apk",
+        "sha256": "43de885116b9a84339228486141b7bdfbfe3def477bb6b31b22be3f6958915d8",
+        "file_size": 132950030,
         "architecture": "x86_64"
       }
     ],
-    "mirror_release_tag": "aharou-v2.91.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/aharou-v2.91.0"
+    "mirror_release_tag": "aharou-v2.91.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/aharou-v2.91.1"
   },
   "chronics": {
     "source_repository": "HmnDev-Tech/chronics",
@@ -17069,22 +17069,22 @@
   },
   "cloudy-u-android": {
     "source_repository": "diegonmarcos/cloudy-u-android",
-    "source_release_id": 493911833,
-    "source_tag": "cloud-comms-mail-20261223.020205",
-    "source_published_at": "2026-12-23T02:31:48Z",
-    "synced_at": "2026-12-23T03:51:45.540360+00:00",
+    "source_release_id": 494199569,
+    "source_tag": "cloud-comms-matrix-20261223.070444",
+    "source_published_at": "2026-12-23T07:45:09Z",
+    "synced_at": "2026-12-23T12:55:39.483720+00:00",
     "assets": [
       {
-        "source_asset_id": 925282944,
-        "filename": "cloud-comms-mail.apk",
-        "original_filename": "cloud-comms-mail.apk",
-        "sha256": "b1a276f62cda02092ac105efd14894f1fdf2d9202173ffdaca0827c4f7b108ce",
-        "file_size": 14943651,
-        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+        "source_asset_id": 926577105,
+        "filename": "cloud-comms-matrix.apk",
+        "original_filename": "cloud-comms-matrix.apk",
+        "sha256": "344f3d6ecd9d698c79939aacea8e6f896039879c5e9477bf242a0b62f7bbf99f",
+        "file_size": 111670543,
+        "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "cloudy-u-android-cloud-comms-mail-20261223.020205",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cloudy-u-android-cloud-comms-mail-20261223.020205"
+    "mirror_release_tag": "cloudy-u-android-cloud-comms-matrix-20261223.070444",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cloudy-u-android-cloud-comms-matrix-20261223.070444"
   },
   "netmodeswitch": {
     "source_repository": "lenox108/NetModeSwitch",
@@ -19541,38 +19541,38 @@
   },
   "zyraxon-mobile-ai": {
     "source_repository": "onelpawarai-X/zyraxon-mobile-ai",
-    "source_release_id": 470261858,
-    "source_tag": "v6.25.13",
-    "source_published_at": "2026-12-05T11:28:01Z",
-    "synced_at": "2026-12-05T14:56:49.203047+00:00",
+    "source_release_id": 494217105,
+    "source_tag": "v6.25.14",
+    "source_published_at": "2026-12-23T08:03:11Z",
+    "synced_at": "2026-12-23T12:57:52.580031+00:00",
     "assets": [
       {
-        "source_asset_id": 836442363,
-        "filename": "ZYRAXON-v6.25.13-arm32.apk",
-        "original_filename": "ZYRAXON-v6.25.13-arm32.apk",
-        "sha256": "82c2e65a7b3af29c1dfc1c68595bcb61ea191248f0eaf096d369ed6fb5b6fd96",
-        "file_size": 220898734,
+        "source_asset_id": 926648069,
+        "filename": "ZYRAXON-v6.25.14-arm32.apk",
+        "original_filename": "ZYRAXON-v6.25.14-arm32.apk",
+        "sha256": "f3d2a2d6eef497ff9d25f06cfa511a21449d62083b57230af6e375967f22077e",
+        "file_size": 220208952,
         "architecture": "armeabi-v7a"
       },
       {
-        "source_asset_id": 836442366,
-        "filename": "ZYRAXON-v6.25.13-arm64.apk",
-        "original_filename": "ZYRAXON-v6.25.13-arm64.apk",
-        "sha256": "f9d2752c62c4f3b658fe3182f00d00a71b648f57f81c6fb72d50b69ea110d884",
-        "file_size": 241225664,
+        "source_asset_id": 926648065,
+        "filename": "ZYRAXON-v6.25.14-arm64.apk",
+        "original_filename": "ZYRAXON-v6.25.14-arm64.apk",
+        "sha256": "a54ee50b16e7fe823d8bf7be76934c29a7065d4316927c5db3ee9ce1798c0936",
+        "file_size": 240535888,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 836442364,
-        "filename": "ZYRAXON-v6.25.13-universal.apk",
-        "original_filename": "ZYRAXON-v6.25.13-universal.apk",
-        "sha256": "c09f50fbe3890b3b489065ebce35a6d3cfbb93865c1747d6bc93d98ab9c19069",
-        "file_size": 424444559,
+        "source_asset_id": 926648068,
+        "filename": "ZYRAXON-v6.25.14-universal.apk",
+        "original_filename": "ZYRAXON-v6.25.14-universal.apk",
+        "sha256": "de6381344997202e10a9ddaf8ea467d2c3224b006c2ee84b51ecf05d1a0edd37",
+        "file_size": 423754823,
         "architecture": "arm64-v8a, armeabi-v7a"
       }
     ],
-    "mirror_release_tag": "zyraxon-mobile-ai-v6.25.13",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/zyraxon-mobile-ai-v6.25.13"
+    "mirror_release_tag": "zyraxon-mobile-ai-v6.25.14",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/zyraxon-mobile-ai-v6.25.14"
   },
   "nothing-icongen": {
     "source_repository": "linuxct/nothing-icongen",
@@ -19717,22 +19717,22 @@
   },
   "pocket-xr": {
     "source_repository": "pocket-xr/pocket-xr",
-    "source_release_id": 492160646,
-    "source_tag": "v1.7.8",
-    "source_published_at": "2026-12-22T02:33:59Z",
-    "synced_at": "2026-12-22T04:36:30.286362+00:00",
+    "source_release_id": 494135158,
+    "source_tag": "v1.8.0",
+    "source_published_at": "2026-12-23T06:44:18Z",
+    "synced_at": "2026-12-23T12:58:03.326268+00:00",
     "assets": [
       {
-        "source_asset_id": 919112490,
-        "filename": "pocketxr-1.7.8-348.apk",
-        "original_filename": "pocketxr-1.7.8-348.apk",
-        "sha256": "e53ef4e1378d0f2f5ac1c43879ed7331825361e21d0baf5c05466c4a4016755b",
-        "file_size": 80693573,
+        "source_asset_id": 926310755,
+        "filename": "pocketxr-1.8.0-350.apk",
+        "original_filename": "pocketxr-1.8.0-350.apk",
+        "sha256": "889534eab41b1b4d650619d10de107e8966f514ef1a73aed7a063a517232a22b",
+        "file_size": 81025737,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "pocket-xr-v1.7.8",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocket-xr-v1.7.8"
+    "mirror_release_tag": "pocket-xr-v1.8.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocket-xr-v1.8.0"
   },
   "vela": {
     "source_repository": "parth5012/Vela",
@@ -21253,22 +21253,22 @@
   },
   "rftv-launcher": {
     "source_repository": "gonscharovd/rftv-launcher",
-    "source_release_id": 492424981,
-    "source_tag": "v0.9.28",
-    "source_published_at": "2026-12-22T07:40:26Z",
-    "synced_at": "2026-12-22T13:13:57.689550+00:00",
+    "source_release_id": 494556612,
+    "source_tag": "v0.9.35",
+    "source_published_at": "2026-12-23T12:34:02Z",
+    "synced_at": "2026-12-23T12:58:33.988653+00:00",
     "assets": [
       {
-        "source_asset_id": 920263926,
+        "source_asset_id": 927935441,
         "filename": "app-release.apk",
         "original_filename": "app-release.apk",
-        "sha256": "997295de4d7c9921566b0a342449da0b183844e8bf9d61e6fad1ae4847514f58",
-        "file_size": 12292610,
+        "sha256": "168133fd76ff564e6e7d53b043511c8954c39d5d3d481df354b003c09e78383a",
+        "file_size": 12308322,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "rftv-launcher-v0.9.28",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/rftv-launcher-v0.9.28"
+    "mirror_release_tag": "rftv-launcher-v0.9.35",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/rftv-launcher-v0.9.35"
   },
   "sapu": {
     "source_repository": "laidudum/sapu",
@@ -23034,22 +23034,22 @@
   },
   "paperplay-compose": {
     "source_repository": "maxcodl/PaperPlay-compose",
-    "source_release_id": 492870009,
-    "source_tag": "v1.30.0",
-    "source_published_at": "2026-12-22T13:14:50Z",
-    "synced_at": "2026-12-22T13:15:05.066156+00:00",
+    "source_release_id": 494423336,
+    "source_tag": "v1.30.1",
+    "source_published_at": "2026-12-23T10:47:59Z",
+    "synced_at": "2026-12-23T12:59:07.642094+00:00",
     "assets": [
       {
-        "source_asset_id": 921721001,
-        "filename": "PaperPlay-1.30.0-android-release.apk",
-        "original_filename": "PaperPlay-1.30.0-android-release.apk",
-        "sha256": "b826f150da90473083e3f5f4c59d17fcd00f09da8b0f904e9f7f529b88ca86c5",
-        "file_size": 15076687,
+        "source_asset_id": 927426077,
+        "filename": "PaperPlay-1.30.1-android-release.apk",
+        "original_filename": "PaperPlay-1.30.1-android-release.apk",
+        "sha256": "69930f405e237c6ff88ea0758a326e0aa3f6b1d2aa45e6da2ee961857aa62022",
+        "file_size": 15080915,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "paperplay-compose-v1.30.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/paperplay-compose-v1.30.0"
+    "mirror_release_tag": "paperplay-compose-v1.30.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/paperplay-compose-v1.30.1"
   },
   "key-sync-enhanced": {
     "source_repository": "xyblue135/key-sync-enhanced",
@@ -24634,22 +24634,22 @@
   },
   "paperplay": {
     "source_repository": "maxcodl/PaperPlay",
-    "source_release_id": 492870009,
-    "source_tag": "v1.30.0",
-    "source_published_at": "2026-12-22T13:14:50Z",
-    "synced_at": "2026-12-22T13:15:53.243767+00:00",
+    "source_release_id": 494423336,
+    "source_tag": "v1.30.1",
+    "source_published_at": "2026-12-23T10:47:59Z",
+    "synced_at": "2026-12-23T12:59:48.263367+00:00",
     "assets": [
       {
-        "source_asset_id": 921721001,
-        "filename": "PaperPlay-1.30.0-android-release.apk",
-        "original_filename": "PaperPlay-1.30.0-android-release.apk",
-        "sha256": "b826f150da90473083e3f5f4c59d17fcd00f09da8b0f904e9f7f529b88ca86c5",
-        "file_size": 15076687,
+        "source_asset_id": 927426077,
+        "filename": "PaperPlay-1.30.1-android-release.apk",
+        "original_filename": "PaperPlay-1.30.1-android-release.apk",
+        "sha256": "69930f405e237c6ff88ea0758a326e0aa3f6b1d2aa45e6da2ee961857aa62022",
+        "file_size": 15080915,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "paperplay-v1.30.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/paperplay-v1.30.0"
+    "mirror_release_tag": "paperplay-v1.30.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/paperplay-v1.30.1"
   },
   "rawanide": {
     "source_repository": "elhizazi1/RawanIDE",
@@ -26766,22 +26766,22 @@
   },
   "radon-player": {
     "source_repository": "Radon999/radon-player",
-    "source_release_id": 493723394,
-    "source_tag": "v8.4.41",
-    "source_published_at": "2026-12-22T23:29:22Z",
-    "synced_at": "2026-12-23T03:55:16.063223+00:00",
+    "source_release_id": 494379927,
+    "source_tag": "v8.4.43",
+    "source_published_at": "2026-12-23T10:14:56Z",
+    "synced_at": "2026-12-23T13:00:38.951711+00:00",
     "assets": [
       {
-        "source_asset_id": 924544430,
+        "source_asset_id": 927264068,
         "filename": "RadonPlayer-Next.apk",
         "original_filename": "RadonPlayer-Next.apk",
-        "sha256": "5d19865b836bdf54f7d2e2860ec11b6ccd175d4cbeca5e95365cea781aeed8ee",
-        "file_size": 95183472,
+        "sha256": "357439ef6851fed8f1832b8bbf4578150722ab22633ddef42b93c826f78accb2",
+        "file_size": 95199856,
         "architecture": "arm64-v8a, armeabi-v7a"
       }
     ],
-    "mirror_release_tag": "radon-player-v8.4.41",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/radon-player-v8.4.41"
+    "mirror_release_tag": "radon-player-v8.4.43",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/radon-player-v8.4.43"
   },
   "fluxtv": {
     "source_repository": "oaatiq/FluxTV",
@@ -26926,22 +26926,22 @@
   },
   "grovelauncher": {
     "source_repository": "aimanharith19-oss/GroveLauncher",
-    "source_release_id": 491291214,
-    "source_tag": "v1.84.0",
-    "source_published_at": "2026-12-21T13:53:18Z",
-    "synced_at": "2026-12-22T00:06:31.296589+00:00",
+    "source_release_id": 494556756,
+    "source_tag": "v1.84.1",
+    "source_published_at": "2026-12-23T12:34:05Z",
+    "synced_at": "2026-12-23T13:00:47.290036+00:00",
     "assets": [
       {
-        "source_asset_id": 916098394,
-        "filename": "GroveLauncher-1.84.0.apk",
-        "original_filename": "GroveLauncher-1.84.0.apk",
-        "sha256": "fbc7c11d7f6e5936f3afced3f3f4d2b5c4892b1f47d6f3e664609916d9072d28",
-        "file_size": 836136,
+        "source_asset_id": 927935778,
+        "filename": "GroveLauncher-1.84.1.apk",
+        "original_filename": "GroveLauncher-1.84.1.apk",
+        "sha256": "55b0e225ae96b993fce2548d112308b9c9df4aa3914c33714b3d099724ce51d0",
+        "file_size": 837636,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "grovelauncher-v1.84.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/grovelauncher-v1.84.0"
+    "mirror_release_tag": "grovelauncher-v1.84.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/grovelauncher-v1.84.1"
   },
   "alien-booster-auto-claim": {
     "source_repository": "caiyuxinghai/alien-booster-auto-claim",
@@ -28418,7 +28418,7 @@
     "source_release_id": 460163967,
     "source_tag": "files",
     "source_published_at": "2026-11-27T04:22:46Z",
-    "synced_at": "2026-12-23T03:55:51.033563+00:00",
+    "synced_at": "2026-12-23T13:01:13.254523+00:00",
     "assets": [
       {
         "source_asset_id": 798944797,
@@ -28683,22 +28683,22 @@
   },
   "march7thassistant": {
     "source_repository": "moesnow/March7thAssistant",
-    "source_release_id": 488795167,
-    "source_tag": "v2026.12.20",
-    "source_published_at": "2026-12-19T05:08:04Z",
-    "synced_at": "2026-12-19T11:17:38.340714+00:00",
+    "source_release_id": 494365003,
+    "source_tag": "v2026.12.23",
+    "source_published_at": "2026-12-23T10:05:28Z",
+    "synced_at": "2026-12-23T13:01:32.262227+00:00",
     "assets": [
       {
-        "source_asset_id": 904503321,
+        "source_asset_id": 927215934,
         "filename": "March7thAssistant_full_android.apk",
         "original_filename": "March7thAssistant_full_android.apk",
-        "sha256": "89a940c7056c9a64894345cb1e90f259d0c864d3f8e77b68081506d42e4d74bc",
-        "file_size": 177174276,
+        "sha256": "ce898fd509a517c68ee05edea262bb6f648f7d3d4d75a311910298d540cf7e22",
+        "file_size": 177256196,
         "architecture": "arm64-v8a, x86_64"
       }
     ],
-    "mirror_release_tag": "march7thassistant-v2026.12.20",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/march7thassistant-v2026.12.20"
+    "mirror_release_tag": "march7thassistant-v2026.12.23",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/march7thassistant-v2026.12.23"
   },
   "dsh-gocket": {
     "source_repository": "Mrsirlila/dsh-gocket",
@@ -29301,22 +29301,22 @@
   },
   "pocket-nuts": {
     "source_repository": "BruhMeh/pocket-nuts",
-    "source_release_id": 493515081,
-    "source_tag": "v0.9.12",
-    "source_published_at": "2026-12-22T20:49:19Z",
-    "synced_at": "2026-12-22T22:50:20.791815+00:00",
+    "source_release_id": 494237781,
+    "source_tag": "v0.9.13",
+    "source_published_at": "2026-12-23T08:21:10Z",
+    "synced_at": "2026-12-23T13:01:46.715757+00:00",
     "assets": [
       {
-        "source_asset_id": 923868693,
-        "filename": "PocketNuts-0.9.12-release.apk",
-        "original_filename": "PocketNuts-0.9.12-release.apk",
-        "sha256": "019c778786b0f12b91f589ff527788b9094f5cf692dda4c9d8d03c5c59fdf7ce",
-        "file_size": 3956910,
+        "source_asset_id": 926732810,
+        "filename": "PocketNuts-0.9.13-release.apk",
+        "original_filename": "PocketNuts-0.9.13-release.apk",
+        "sha256": "af1ee5a221897f0944dafce58f92403753071b5c47bcabdcc638985e6fbd3eb9",
+        "file_size": 3990726,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "pocket-nuts-v0.9.12",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocket-nuts-v0.9.12"
+    "mirror_release_tag": "pocket-nuts-v0.9.13",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocket-nuts-v0.9.13"
   },
   "ai-call-assistant-offline": {
     "source_repository": "TheCoder30ec4/AI_Call_Assistant_Offline",
@@ -29385,38 +29385,38 @@
   },
   "intelli": {
     "source_repository": "spidertox/Intelli",
-    "source_release_id": 489034837,
-    "source_tag": "v2.0.12",
-    "source_published_at": "2026-12-19T11:38:21Z",
-    "synced_at": "2026-12-19T16:19:07.482232+00:00",
+    "source_release_id": 494591481,
+    "source_tag": "v2.0.14",
+    "source_published_at": "2026-12-23T13:00:24Z",
+    "synced_at": "2026-12-23T13:02:03.438101+00:00",
     "assets": [
       {
-        "source_asset_id": 905723203,
-        "filename": "Intelli-v2.0.12-chroot.apk",
-        "original_filename": "Intelli-v2.0.12-chroot.apk",
-        "sha256": "733cab6adabdba8fdf7d952726f4b934d8270a36b152a05a2b7bc662f276bb8d",
-        "file_size": 25760374,
+        "source_asset_id": 928062051,
+        "filename": "Intelli-v2.0.14-chroot.apk",
+        "original_filename": "Intelli-v2.0.14-chroot.apk",
+        "sha256": "89dfcf21eb50497b57074b24df2ace097f31f72bbd8485d8949872f27ab6202a",
+        "file_size": 29762434,
         "architecture": "arm64-v8a, armeabi-v7a"
       },
       {
-        "source_asset_id": 905723197,
-        "filename": "Intelli-v2.0.12-x86_64.apk",
-        "original_filename": "Intelli-v2.0.12-x86_64.apk",
-        "sha256": "924a907ab0568c2bfe21c73686d1964c1318c624204a6dd0348f2cfd1539391e",
-        "file_size": 27094066,
+        "source_asset_id": 928062048,
+        "filename": "Intelli-v2.0.14-x86_64.apk",
+        "original_filename": "Intelli-v2.0.14-x86_64.apk",
+        "sha256": "5c54bd6f566fbf33f2269c05956ce79254285d72db503ad405baf0044499adef",
+        "file_size": 31254054,
         "architecture": "x86_64"
       },
       {
-        "source_asset_id": 905723199,
-        "filename": "Intelli-v2.0.12.apk",
-        "original_filename": "Intelli-v2.0.12.apk",
-        "sha256": "3a19f39118cf6b909873bcf2bb0188bce62bd1cc9a1b678968283acef7372c07",
-        "file_size": 21545450,
+        "source_asset_id": 928062046,
+        "filename": "Intelli-v2.0.14.apk",
+        "original_filename": "Intelli-v2.0.14.apk",
+        "sha256": "850d6f486725c93789bab7b3cbde919020de1e30b60a0532b8405b2f22889c97",
+        "file_size": 25199178,
         "architecture": "arm64-v8a, armeabi-v7a"
       }
     ],
-    "mirror_release_tag": "intelli-v2.0.12",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/intelli-v2.0.12"
+    "mirror_release_tag": "intelli-v2.0.14",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/intelli-v2.0.14"
   },
   "pixeldocksearch": {
     "source_repository": "dx9901mk5/PixelDockSearch",
@@ -30184,22 +30184,22 @@
   },
   "shizutalk": {
     "source_repository": "yogevx/ShizuTalk",
-    "source_release_id": 490070639,
-    "source_tag": "v2.6",
-    "source_published_at": "2026-12-20T13:56:56Z",
-    "synced_at": "2026-12-20T16:34:06.144662+00:00",
+    "source_release_id": 494583709,
+    "source_tag": "v2.8",
+    "source_published_at": "2026-12-23T12:54:38Z",
+    "synced_at": "2026-12-23T13:02:21.201497+00:00",
     "assets": [
       {
-        "source_asset_id": 910914627,
-        "filename": "ShizuTalk-2.6.apk",
-        "original_filename": "ShizuTalk-2.6.apk",
-        "sha256": "99b66a18965d6695acbca56aede0cbf96e3071ee49760e80d2f6995bfc95353c",
-        "file_size": 46142813,
+        "source_asset_id": 928034510,
+        "filename": "ShizuTalk-2.8.apk",
+        "original_filename": "ShizuTalk-2.8.apk",
+        "sha256": "50ff5b3dcd558d962a23531b46f61f3dff9a6f4c38811dd668cceafa642bc2f1",
+        "file_size": 46274157,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "shizutalk-v2.6",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shizutalk-v2.6"
+    "mirror_release_tag": "shizutalk-v2.8",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shizutalk-v2.8"
   },
   "dalal": {
     "source_repository": "ganeshgfx/Dalal",
@@ -31230,22 +31230,22 @@
   },
   "cradle": {
     "source_repository": "Fokiiiiiii/Cradle",
-    "source_release_id": 493170152,
-    "source_tag": "android-v1.8.4",
-    "source_published_at": "2026-12-22T16:31:44Z",
-    "synced_at": "2026-12-22T22:50:58.255084+00:00",
+    "source_release_id": 494140833,
+    "source_tag": "android-v1.8.5",
+    "source_published_at": "2026-12-23T06:50:37Z",
+    "synced_at": "2026-12-23T13:02:42.969196+00:00",
     "assets": [
       {
-        "source_asset_id": 922673894,
+        "source_asset_id": 926335453,
         "filename": "Infinite-Loop.apk",
         "original_filename": "Infinite-Loop.apk",
-        "sha256": "5674822e1cdf25336d69017a0f24ae12ba8a6b10d0cced82e2b7a918d8a6167e",
-        "file_size": 5316059,
+        "sha256": "27072559959e700b6f853fa982a90941e42bf6e0615dceb1a19352571c2817d0",
+        "file_size": 5317419,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "cradle-android-v1.8.4",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cradle-android-v1.8.4"
+    "mirror_release_tag": "cradle-android-v1.8.5",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cradle-android-v1.8.5"
   },
   "minis-agent": {
     "source_repository": "ezuoju2-maker/Minis-Agent",
@@ -31306,22 +31306,22 @@
   },
   "filesctrl": {
     "source_repository": "VoidedKN0X/FilesCtrl",
-    "source_release_id": 493712121,
-    "source_tag": "v1.21.4",
-    "source_published_at": "2026-12-22T23:19:35Z",
-    "synced_at": "2026-12-23T03:57:16.902123+00:00",
+    "source_release_id": 494190928,
+    "source_tag": "v1.21.5",
+    "source_published_at": "2026-12-23T07:36:35Z",
+    "synced_at": "2026-12-23T13:02:49.030170+00:00",
     "assets": [
       {
-        "source_asset_id": 924506203,
-        "filename": "FilesCtrl-v1.21.4.apk",
-        "original_filename": "FilesCtrl-v1.21.4.apk",
-        "sha256": "ed51205254a7f287b4ea2583c13c15129395cfdc33222513dc13cb91d27db48c",
+        "source_asset_id": 926541352,
+        "filename": "FilesCtrl-v1.21.5.apk",
+        "original_filename": "FilesCtrl-v1.21.5.apk",
+        "sha256": "41086e7412b190f9c0644c6cec3b745ef111528bf02708b41cba6d2e6aacbd50",
         "file_size": 14816169,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "filesctrl-v1.21.4",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/filesctrl-v1.21.4"
+    "mirror_release_tag": "filesctrl-v1.21.5",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/filesctrl-v1.21.5"
   },
   "covey": {
     "source_repository": "afzlwtu-2/covey",
@@ -31870,22 +31870,22 @@
   },
   "dexadvanced": {
     "source_repository": "bjendaik/DexAdvanced",
-    "source_release_id": 486423139,
-    "source_tag": "0.4.34",
-    "source_published_at": "2026-12-17T13:33:41Z",
-    "synced_at": "2026-12-17T17:48:13.522530+00:00",
+    "source_release_id": 494005586,
+    "source_tag": "0.4.35",
+    "source_published_at": "2026-12-23T04:23:17Z",
+    "synced_at": "2026-12-23T13:03:04.488638+00:00",
     "assets": [
       {
-        "source_asset_id": 895988821,
-        "filename": "DeX-Advanced-0.4.34.apk",
-        "original_filename": "DeX-Advanced-0.4.34.apk",
-        "sha256": "a409aa12c7f9b803f61649f61c8583e7f9da4febfa2797977cee6fb22c9c62c8",
-        "file_size": 19516214,
+        "source_asset_id": 925733537,
+        "filename": "DeX-Advanced-0.4.35.apk",
+        "original_filename": "DeX-Advanced-0.4.35.apk",
+        "sha256": "704be9e41757391c5469201d29ba2a43bcca6b261ae404f26a8956c6eaac8077",
+        "file_size": 19581750,
         "architecture": "arm64-v8a, x86_64"
       }
     ],
-    "mirror_release_tag": "dexadvanced-0.4.34",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/dexadvanced-0.4.34"
+    "mirror_release_tag": "dexadvanced-0.4.35",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/dexadvanced-0.4.35"
   },
   "pluck": {
     "source_repository": "TheBuildShelf/pluck",
@@ -31927,22 +31927,22 @@
   },
   "s23-ultimate": {
     "source_repository": "FoxxoOwO/s23-ultimate",
-    "source_release_id": 492402808,
-    "source_tag": "v4.8.1",
-    "source_published_at": "2026-12-22T07:18:51Z",
-    "synced_at": "2026-12-22T13:19:08.363869+00:00",
+    "source_release_id": 494455414,
+    "source_tag": "v4.9",
+    "source_published_at": "2026-12-23T11:13:02Z",
+    "synced_at": "2026-12-23T13:03:11.849977+00:00",
     "assets": [
       {
-        "source_asset_id": 920174726,
+        "source_asset_id": 927552541,
         "filename": "S23_LSPosed_Enhancer.apk",
         "original_filename": "S23_LSPosed_Enhancer.apk",
-        "sha256": "f29753e2e4bd903cc8420a374104be447b49f9f54915fed97d3bb858567e43f6",
-        "file_size": 20925294,
+        "sha256": "c98c907e21e162ff7f14bfa92b76efecbc28c6ea6c09243079ae83411fc174d5",
+        "file_size": 21055138,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "s23-ultimate-v4.8.1",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/s23-ultimate-v4.8.1"
+    "mirror_release_tag": "s23-ultimate-v4.9",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/s23-ultimate-v4.9"
   },
   "fps-meter": {
     "source_repository": "1-aftab/fps-meter",
@@ -31965,22 +31965,22 @@
   },
   "ertyu": {
     "source_repository": "y3881811-oss/ertyu",
-    "source_release_id": 492724039,
-    "source_tag": "v2026.12.22-1936",
-    "source_published_at": "2026-12-22T11:38:51Z",
-    "synced_at": "2026-12-22T13:19:13.387582+00:00",
+    "source_release_id": 494308750,
+    "source_tag": "v2026.12.23-1716",
+    "source_published_at": "2026-12-23T09:19:33Z",
+    "synced_at": "2026-12-23T13:03:17.214125+00:00",
     "assets": [
       {
-        "source_asset_id": 921284550,
-        "filename": "EYU-FileManager-v2026.12.22-1936.apk",
-        "original_filename": "EYU-FileManager-v2026.12.22-1936.apk",
-        "sha256": "b46ec5ae0a7c401784bdbc1bc3a10f09cf8af8f16777788721aee0c72ba80f6d",
-        "file_size": 19926610,
+        "source_asset_id": 926998908,
+        "filename": "EYU-FileManager-v2026.12.23-1716.apk",
+        "original_filename": "EYU-FileManager-v2026.12.23-1716.apk",
+        "sha256": "d59948c41b35dc6e530996f7da97d7402226eb66830e560331df27f4a4ff3a2a",
+        "file_size": 19945922,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "ertyu-v2026.12.22-1936",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/ertyu-v2026.12.22-1936"
+    "mirror_release_tag": "ertyu-v2026.12.23-1716",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/ertyu-v2026.12.23-1716"
   },
   "virtual-gamepad": {
     "source_repository": "kolonganku-lgtm/virtual-Gamepad",
@@ -32220,22 +32220,22 @@
   },
   "atom": {
     "source_repository": "namanwtf/atom",
-    "source_release_id": 493934470,
-    "source_tag": "v4.0.37",
-    "source_published_at": "2026-12-23T02:58:28Z",
-    "synced_at": "2026-12-23T03:57:44.958856+00:00",
+    "source_release_id": 494118202,
+    "source_tag": "v4.0.38",
+    "source_published_at": "2026-12-23T06:27:33Z",
+    "synced_at": "2026-12-23T13:03:26.530306+00:00",
     "assets": [
       {
-        "source_asset_id": 925390516,
-        "filename": "atom-4.0.37.apk",
-        "original_filename": "atom-4.0.37.apk",
-        "sha256": "5ce8e1ec37cca105c912fcbc0c26f5d2cd5bde9da89fa7f9ea3f655d8af9811a",
+        "source_asset_id": 926236938,
+        "filename": "atom-4.0.38.apk",
+        "original_filename": "atom-4.0.38.apk",
+        "sha256": "27ff09f9f1cbd8a4441a9d51cb47831db64b634fbae1af36fe660514478036b1",
         "file_size": 8454410,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "atom-v4.0.37",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/atom-v4.0.37"
+    "mirror_release_tag": "atom-v4.0.38",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/atom-v4.0.38"
   },
   "appndroid-store": {
     "source_repository": "IQ200Y/Appndroid-Store",
@@ -32597,22 +32597,22 @@
   },
   "manga-manhwa": {
     "source_repository": "Ragnarok1771/Manga-Manhwa",
-    "source_release_id": 493906103,
-    "source_tag": "v1.0.229",
-    "source_published_at": "2026-12-23T02:26:34Z",
-    "synced_at": "2026-12-23T03:57:55.607057+00:00",
+    "source_release_id": 494022678,
+    "source_tag": "v1.0.231",
+    "source_published_at": "2026-12-23T04:44:07Z",
+    "synced_at": "2026-12-23T13:03:37.868072+00:00",
     "assets": [
       {
-        "source_asset_id": 925258657,
-        "filename": "Shiori-v1.0.229.apk",
-        "original_filename": "Shiori-v1.0.229.apk",
-        "sha256": "3f1e0326f6ac3edefad40d87cb119027b465602fbb459b6bffa62e54e6cfa148",
-        "file_size": 10631768,
+        "source_asset_id": 925811830,
+        "filename": "Shiori-v1.0.231.apk",
+        "original_filename": "Shiori-v1.0.231.apk",
+        "sha256": "6fbb77b514b440381f6d327d181270188d5286a465b57a377c43f6dcd601778d",
+        "file_size": 10809253,
         "architecture": "arm64-v8a, armeabi-v7a"
       }
     ],
-    "mirror_release_tag": "manga-manhwa-v1.0.229",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/manga-manhwa-v1.0.229"
+    "mirror_release_tag": "manga-manhwa-v1.0.231",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/manga-manhwa-v1.0.231"
   },
   "xm-expense-tracker": {
     "source_repository": "xm0710/XM-Expense-Tracker",
@@ -32757,62 +32757,62 @@
   },
   "restoid": {
     "source_repository": "hddq/restoid",
-    "source_release_id": 488814271,
-    "source_tag": "v1.3.0",
-    "source_published_at": "2026-12-19T05:42:58Z",
-    "synced_at": "2026-12-19T11:19:42.051205+00:00",
+    "source_release_id": 494228839,
+    "source_tag": "v1.4.1",
+    "source_published_at": "2026-12-23T08:13:15Z",
+    "synced_at": "2026-12-23T13:04:30.115732+00:00",
     "assets": [
       {
-        "source_asset_id": 904600527,
+        "source_asset_id": 926696264,
         "filename": "app-standalone-arm64-v8a-release.apk",
         "original_filename": "app-standalone-arm64-v8a-release.apk",
-        "sha256": "e1f3ecb611b251f4f3a761ab1f0c934ce9cb734c6a49b7b06ba406d5f75b9f14",
-        "file_size": 50515511,
+        "sha256": "3c28837d42cdac05683de52ba1474ba7fdc68c10062ec453048e0afe0555216f",
+        "file_size": 50816127,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 904600528,
+        "source_asset_id": 926696271,
         "filename": "app-standalone-universal-release.apk",
         "original_filename": "app-standalone-universal-release.apk",
-        "sha256": "a18e1963ef17d457624de6a73efb56c682c98cd4c5cb689a39b4e82014bcef65",
-        "file_size": 105291104,
+        "sha256": "573461e5c4fa8fe34eba958e4f79d1195b223acbc3afacf315da8db2274e7b9f",
+        "file_size": 105591720,
         "architecture": "arm64-v8a, x86_64"
       },
       {
-        "source_asset_id": 904600529,
+        "source_asset_id": 926696269,
         "filename": "app-standalone-x86_64-release.apk",
         "original_filename": "app-standalone-x86_64-release.apk",
-        "sha256": "f7d3eba20d6695b57c66474b62a42b3a38272fc6883a1877a3bacd8e8caeecb0",
-        "file_size": 62876191,
+        "sha256": "4016a73f54af68783b13bb247f47cefac57c6676daf77e5c1eea0d286d3b6838",
+        "file_size": 63176807,
         "architecture": "x86_64"
       },
       {
-        "source_asset_id": 904600530,
+        "source_asset_id": 926696265,
         "filename": "app-standard-arm64-v8a-release.apk",
         "original_filename": "app-standard-arm64-v8a-release.apk",
-        "sha256": "0fda71a67fd8ac23039f98c0406c22abd759aa2f9b9c6caaa2b9b34277fb3b75",
-        "file_size": 50474887,
+        "sha256": "8e2d0ffff0d0c47df7095d1044de72d0cf9d04f0c4f0ab2c1c6f3fa4f6384d6c",
+        "file_size": 50774091,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 904600536,
+        "source_asset_id": 926696274,
         "filename": "app-standard-universal-release.apk",
         "original_filename": "app-standard-universal-release.apk",
-        "sha256": "4eafdcf1676886d8b5742174ad8344c23a15c1c0f51b0881fbebbc33a1c0e9cc",
-        "file_size": 105250480,
+        "sha256": "aaaae5c7073cf92530135524dec2d0acccae8f2438a195426162cf3648bae14a",
+        "file_size": 105549684,
         "architecture": "arm64-v8a, x86_64"
       },
       {
-        "source_asset_id": 904600537,
+        "source_asset_id": 926696272,
         "filename": "app-standard-x86_64-release.apk",
         "original_filename": "app-standard-x86_64-release.apk",
-        "sha256": "54f4229896073925defa21198b78600762f1e27fbbfe0aa0d96d3b74c5dc46f7",
-        "file_size": 62835567,
+        "sha256": "8badda55fbb122fe2d366929d0f59c579e2d7929bab2c0ad79545348b1ea0258",
+        "file_size": 63134775,
         "architecture": "x86_64"
       }
     ],
-    "mirror_release_tag": "restoid-v1.3.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/restoid-v1.3.0"
+    "mirror_release_tag": "restoid-v1.4.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/restoid-v1.4.1"
   },
   "triguard-vscreen": {
     "source_repository": "mahirushinna/TriGuard-VScreen",
@@ -32946,22 +32946,22 @@
   },
   "cve-2026-98260-vivo-x200-ultra-temproot": {
     "source_repository": "aoxzh/cve-2026-98260-vivo-x200-ultra-temproot",
-    "source_release_id": 473356278,
-    "source_tag": "v3.6.2",
-    "source_published_at": "2026-12-08T07:10:23Z",
-    "synced_at": "2026-12-08T17:33:02.350925+00:00",
+    "source_release_id": 494437495,
+    "source_tag": "v3.7.0",
+    "source_published_at": "2026-12-23T10:58:50Z",
+    "synced_at": "2026-12-23T12:59:30.244135+00:00",
     "assets": [
       {
-        "source_asset_id": 849234101,
-        "filename": "VivoRoot-v3.6.2-release.apk",
-        "original_filename": "VivoRoot-v3.6.2-release.apk",
-        "sha256": "9a112d93b24faa7d34984c7e06bd458b84d025bad8b48aa1ebd6a891a9775ed3",
-        "file_size": 8723143,
+        "source_asset_id": 927481740,
+        "filename": "VivoRoot-v3.7.0-release.apk",
+        "original_filename": "VivoRoot-v3.7.0-release.apk",
+        "sha256": "8d78721483c1676b66bdccefbd1405bd27e10ce62e8575dc246bcd4a80d42754",
+        "file_size": 9668057,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "cve-2026-98260-vivo-x200-ultra-temproot-v3.6.2",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cve-2026-98260-vivo-x200-ultra-temproot-v3.6.2"
+    "mirror_release_tag": "cve-2026-98260-vivo-x200-ultra-temproot-v3.7.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cve-2026-98260-vivo-x200-ultra-temproot-v3.7.0"
   },
   "droidpath": {
     "source_repository": "V0val0x/DroidPath",
@@ -33049,22 +33049,22 @@
   },
   "edgeswitch": {
     "source_repository": "tbzmike/edgeswitch",
-    "source_release_id": 493332007,
-    "source_tag": "v1.0.55",
-    "source_published_at": "2026-12-22T18:30:07Z",
-    "synced_at": "2026-12-22T22:52:06.541099+00:00",
+    "source_release_id": 494574532,
+    "source_tag": "v1.0.60",
+    "source_published_at": "2026-12-23T12:47:28Z",
+    "synced_at": "2026-12-23T13:04:38.162613+00:00",
     "assets": [
       {
-        "source_asset_id": 923242313,
-        "filename": "EdgeSwitch-1.0.55.apk",
-        "original_filename": "EdgeSwitch-1.0.55.apk",
-        "sha256": "8d33f0b5772ddfba382af3f75615e42c69e84a16af12d0f022cab28a5e1095cf",
-        "file_size": 2209614,
+        "source_asset_id": 928000083,
+        "filename": "EdgeSwitch-1.0.60.apk",
+        "original_filename": "EdgeSwitch-1.0.60.apk",
+        "sha256": "af6b12150887fe7626b8197f7518e842093e72cff43aedf6bb3457ae9c0999b0",
+        "file_size": 2234264,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "edgeswitch-v1.0.55",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/edgeswitch-v1.0.55"
+    "mirror_release_tag": "edgeswitch-v1.0.60",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/edgeswitch-v1.0.60"
   },
   "phone-server": {
     "source_repository": "mecheri-abdellatif-dz/phone-server",
@@ -33734,30 +33734,30 @@
   },
   "nova": {
     "source_repository": "aibro-ctrl/Nova",
-    "source_release_id": 489804413,
-    "source_tag": "v4.1.0",
-    "source_published_at": "2026-12-20T07:37:59Z",
-    "synced_at": "2026-12-20T11:29:38.041442+00:00",
+    "source_release_id": 494459890,
+    "source_tag": "v4.2.0",
+    "source_published_at": "2026-12-23T11:16:46Z",
+    "synced_at": "2026-12-23T13:05:07.796440+00:00",
     "assets": [
       {
-        "source_asset_id": 909570588,
-        "filename": "nova-4.1.0-release.apk",
-        "original_filename": "nova-4.1.0-release.apk",
-        "sha256": "2c8e0ff11c7dac2c7bff17f7bac95a6ded70c08a8ea271912299af0d3d74e7ab",
-        "file_size": 97014957,
+        "source_asset_id": 927569236,
+        "filename": "nova-4.2.0-release.apk",
+        "original_filename": "nova-4.2.0-release.apk",
+        "sha256": "3e1991c82192e38e0894196b3d72548015abb1534f65c083b83ec20bf7ed23b7",
+        "file_size": 97015813,
         "architecture": "arm64-v8a, armeabi-v7a"
       },
       {
-        "source_asset_id": 909570591,
-        "filename": "nova-4.1.0-wear.apk",
-        "original_filename": "nova-4.1.0-wear.apk",
-        "sha256": "82caab77823377301ea79b6c6f0922aa2555d9e300047728219426cf1f397982",
-        "file_size": 12776779,
+        "source_asset_id": 927569241,
+        "filename": "nova-4.2.0-wear.apk",
+        "original_filename": "nova-4.2.0-wear.apk",
+        "sha256": "4e8e319973618172123de573cc64955fead7bfac708cd9b36357971e93538e1c",
+        "file_size": 12793159,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "nova-v4.1.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nova-v4.1.0"
+    "mirror_release_tag": "nova-v4.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nova-v4.2.0"
   },
   "dsh-go-root": {
     "source_repository": "thousand-winds/dsh-go-root",
@@ -33799,22 +33799,22 @@
   },
   "headlink": {
     "source_repository": "headlink-app/headlink",
-    "source_release_id": 490354790,
-    "source_tag": "v0.5.0",
-    "source_published_at": "2026-12-20T19:55:58Z",
-    "synced_at": "2026-12-20T21:01:26.158077+00:00",
+    "source_release_id": 494010733,
+    "source_tag": "v0.6.0",
+    "source_published_at": "2026-12-23T04:29:44Z",
+    "synced_at": "2026-12-23T13:05:13.175654+00:00",
     "assets": [
       {
-        "source_asset_id": 912311209,
-        "filename": "headlink-0.5.0.apk",
-        "original_filename": "headlink-0.5.0.apk",
-        "sha256": "0b25436b1859d91ec35afaa9503a9d9ef96ddc2a73dd0a0d4b7d0746a4405091",
-        "file_size": 1836998,
+        "source_asset_id": 925757321,
+        "filename": "headlink-0.6.0.apk",
+        "original_filename": "headlink-0.6.0.apk",
+        "sha256": "3bb76af67bb961150308fe75903ee489efbf7db90abf35aa0bb45701066fe202",
+        "file_size": 5002698,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "headlink-v0.5.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/headlink-v0.5.0"
+    "mirror_release_tag": "headlink-v0.6.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/headlink-v0.6.0"
   },
   "aurora-float": {
     "source_repository": "michinini/aurora-float",
@@ -34163,22 +34163,22 @@
   },
   "pocket-bolts": {
     "source_repository": "BruhMeh/pocket-bolts",
-    "source_release_id": 493879461,
-    "source_tag": "v0.9.6",
-    "source_published_at": "2026-12-23T01:57:05Z",
-    "synced_at": "2026-12-23T03:58:33.653055+00:00",
+    "source_release_id": 494530178,
+    "source_tag": "v0.9.8",
+    "source_published_at": "2026-12-23T12:13:36Z",
+    "synced_at": "2026-12-23T13:05:21.808949+00:00",
     "assets": [
       {
-        "source_asset_id": 925140228,
-        "filename": "PocketBolts-0.9.6.apk",
-        "original_filename": "PocketBolts-0.9.6.apk",
-        "sha256": "e750a36d593c8fc4e192ddbd3ba92c054c789c11e22ca7fb031d9112c2546f3e",
-        "file_size": 5803686,
+        "source_asset_id": 927838937,
+        "filename": "PocketBolts-0.9.8.apk",
+        "original_filename": "PocketBolts-0.9.8.apk",
+        "sha256": "deeec90d4b6a759d5b41f8aee3ba802e184e8867e13a9e5620c08c1a949c1886",
+        "file_size": 5803158,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "pocket-bolts-v0.9.6",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocket-bolts-v0.9.6"
+    "mirror_release_tag": "pocket-bolts-v0.9.8",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocket-bolts-v0.9.8"
   },
   "d5rg-musicplayer": {
     "source_repository": "Snowsonata/d5rg_musicPlayer",
@@ -34691,22 +34691,22 @@
   },
   "nyral": {
     "source_repository": "aixtin/nyral",
-    "source_release_id": 493386500,
-    "source_tag": "v2.22.2",
-    "source_published_at": "2026-12-22T19:14:40Z",
-    "synced_at": "2026-12-22T22:54:01.425234+00:00",
+    "source_release_id": 494172950,
+    "source_tag": "v2.22.3",
+    "source_published_at": "2026-12-23T07:20:09Z",
+    "synced_at": "2026-12-23T13:05:36.396673+00:00",
     "assets": [
       {
-        "source_asset_id": 923433001,
-        "filename": "nyral-v2.22.2.apk",
-        "original_filename": "nyral-v2.22.2.apk",
-        "sha256": "16b1824a027fc25cadc680b6194729fdd5627df15f0ed4e8711ad592a5436ed8",
-        "file_size": 31086126,
+        "source_asset_id": 926462106,
+        "filename": "nyral-v2.22.3.apk",
+        "original_filename": "nyral-v2.22.3.apk",
+        "sha256": "49077be552fa4347709e6dc1b89f89319d629c1b83439cea09642d6059c7178e",
+        "file_size": 31090982,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "nyral-v2.22.2",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nyral-v2.22.2"
+    "mirror_release_tag": "nyral-v2.22.3",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nyral-v2.22.3"
   },
   "kotor-mod-companion": {
     "source_repository": "atchiada000-cloud/kotor-mod-companion",
@@ -34929,30 +34929,30 @@
   },
   "a11ymcp": {
     "source_repository": "djjproject/a11ymcp",
-    "source_release_id": 493932146,
-    "source_tag": "v2026.12.23-05",
-    "source_published_at": "2026-12-23T02:55:56Z",
-    "synced_at": "2026-12-23T03:59:28.949406+00:00",
+    "source_release_id": 494206552,
+    "source_tag": "v2026.12.23-12",
+    "source_published_at": "2026-12-23T07:51:54Z",
+    "synced_at": "2026-12-23T13:05:49.669963+00:00",
     "assets": [
       {
-        "source_asset_id": 925380537,
+        "source_asset_id": 926606214,
         "filename": "a11ymcp-full.apk",
         "original_filename": "a11ymcp-full.apk",
-        "sha256": "0ba077c6f24e739955ffd3c21132e0be1cb56d753ead771ff85fb3858493225f",
-        "file_size": 19955884,
+        "sha256": "7d75f504fd94a4ff25f4bebae1889983b5aa2b77aaacd76dfabb799c94c586c5",
+        "file_size": 19995283,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 925380538,
+        "source_asset_id": 926606209,
         "filename": "a11ymcp-lite.apk",
         "original_filename": "a11ymcp-lite.apk",
-        "sha256": "9780889a104f1e5b5c79bc0db66d26f76e09f81766243c7cf245f411232ab818",
-        "file_size": 19955884,
+        "sha256": "1a91756a382cbe5ae8b211bce8d52adfea82def9a808c975acd9eda3468f907d",
+        "file_size": 19991187,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "a11ymcp-v2026.12.23-05",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/a11ymcp-v2026.12.23-05"
+    "mirror_release_tag": "a11ymcp-v2026.12.23-12",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/a11ymcp-v2026.12.23-12"
   },
   "phantomvoice": {
     "source_repository": "dafeiyu-ya/PhantomVoice",
@@ -35108,30 +35108,30 @@
   },
   "hachineo": {
     "source_repository": "chenshi723/hachineo",
-    "source_release_id": 493930811,
-    "source_tag": "v0.3.9",
-    "source_published_at": "2026-12-23T02:54:23Z",
-    "synced_at": "2026-12-23T03:59:44.596305+00:00",
+    "source_release_id": 494036884,
+    "source_tag": "v0.4.0",
+    "source_published_at": "2026-12-23T05:01:14Z",
+    "synced_at": "2026-12-23T13:06:02.335075+00:00",
     "assets": [
       {
-        "source_asset_id": 925374672,
+        "source_asset_id": 925880297,
         "filename": "hachineo-36.apk",
         "original_filename": "hachineo-36.apk",
-        "sha256": "fb1b1e1b0f5059ad024c2c5e821df48cc6ee7f9b308ed41cd17fc94beebc5689",
-        "file_size": 26784146,
+        "sha256": "793266363a6bf0b0c943005efa28f8b0593cebbf599cd349edfac8c90ca9f31b",
+        "file_size": 26817665,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 925373833,
+        "source_asset_id": 925879143,
         "filename": "hachineo.apk",
         "original_filename": "hachineo.apk",
-        "sha256": "1d89af30d03c38431d4c9e52d5292a3e1eb1e2f815b70ee8181e088bd580b6c8",
-        "file_size": 26784150,
+        "sha256": "f427d6aac5ca3ceee63859458190388aafc497f82a0e194ded1793056026e175",
+        "file_size": 26817659,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "hachineo-v0.3.9",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hachineo-v0.3.9"
+    "mirror_release_tag": "hachineo-v0.4.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hachineo-v0.4.0"
   },
   "zs-profil": {
     "source_repository": "szsolt76/zs-profil",
@@ -35449,30 +35449,30 @@
   },
   "android-1shots": {
     "source_repository": "Hatdagger/Android-1shots",
-    "source_release_id": 489842621,
-    "source_tag": "rocksync-v1.7",
-    "source_published_at": "2026-12-20T08:40:51Z",
-    "synced_at": "2026-12-20T11:30:50.641300+00:00",
+    "source_release_id": 494169704,
+    "source_tag": "rocksync-v1.9",
+    "source_published_at": "2026-12-23T07:16:01Z",
+    "synced_at": "2026-12-23T13:06:24.564248+00:00",
     "assets": [
       {
-        "source_asset_id": 909767296,
+        "source_asset_id": 926448445,
         "filename": "RockSync-arm32.apk",
         "original_filename": "RockSync-arm32.apk",
-        "sha256": "61b26d728f2b7e6e39274b81c7764ebca9aef4569f1943e9348251697408f485",
-        "file_size": 50369031,
+        "sha256": "da935f5a01470562cee4bca7087809643251cae96ad55a90ff156beb63d930ae",
+        "file_size": 50368995,
         "architecture": "armeabi-v7a"
       },
       {
-        "source_asset_id": 909767298,
+        "source_asset_id": 926448438,
         "filename": "RockSync-arm64.apk",
         "original_filename": "RockSync-arm64.apk",
-        "sha256": "a658d6b98efd5977002fea44a42a6a503f634b7f2a3dd49364e6df28d02942b7",
-        "file_size": 57039831,
+        "sha256": "4454523374c8a1ee1b686db78d2d39ea0b79c776e4b6e2e1a4566d05a69b2935",
+        "file_size": 57039795,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "android-1shots-rocksync-v1.7",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/android-1shots-rocksync-v1.7"
+    "mirror_release_tag": "android-1shots-rocksync-v1.9",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/android-1shots-rocksync-v1.9"
   },
   "auraos-tweaks-updates": {
     "source_repository": "pingkubro/auraos-tweaks-updates",
@@ -35568,22 +35568,22 @@
   },
   "omadesk": {
     "source_repository": "towgenik/omadesk",
-    "source_release_id": 482871125,
-    "source_tag": "v0.1.0",
-    "source_published_at": "2026-12-15T08:13:09Z",
-    "synced_at": "2026-12-15T09:58:03.756938+00:00",
+    "source_release_id": 494134070,
+    "source_tag": "v0.2.0",
+    "source_published_at": "2026-12-23T06:42:57Z",
+    "synced_at": "2026-12-23T13:06:31.320604+00:00",
     "assets": [
       {
-        "source_asset_id": 884052333,
-        "filename": "omadesk-0.1.0.apk",
-        "original_filename": "omadesk-0.1.0.apk",
-        "sha256": "a052c267edb68019f9415720e672c45fc4629c7aacf57d59a8c150ad94a2830c",
-        "file_size": 12232519,
+        "source_asset_id": 926306089,
+        "filename": "omadesk-0.2.0.apk",
+        "original_filename": "omadesk-0.2.0.apk",
+        "sha256": "53419164ef32f413df47892e6acad1a28b620566a36f970b4d2254fc8478d103",
+        "file_size": 12413627,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "omadesk-v0.1.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/omadesk-v0.1.0"
+    "mirror_release_tag": "omadesk-v0.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/omadesk-v0.2.0"
   },
   "linuxhub": {
     "source_repository": "xishanp/Linuxhub",
@@ -35994,7 +35994,7 @@
     "source_release_id": 491647589,
     "source_tag": "v4.0",
     "source_published_at": "2026-12-21T18:20:48Z",
-    "synced_at": "2026-12-22T00:16:04.479417+00:00",
+    "synced_at": "2026-12-23T13:06:41.596038+00:00",
     "assets": [
       {
         "source_asset_id": 917253814,
@@ -36002,6 +36002,14 @@
         "original_filename": "DhizukuToolbox-v4.0.apk",
         "sha256": "2339d3e514c415516b83c1486f93bea417c1ef5fcd547e5c703e71f9f1fcb699",
         "file_size": 11502871,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 925748844,
+        "filename": "DhizukuToolbox-v4.0-vc69.apk",
+        "original_filename": "DhizukuToolbox-v4.0-vc69.apk",
+        "sha256": "6c5d4d56b6bfc22cc568c347e191f525757c89068cdaf0e1070a5fcc658d12a2",
+        "file_size": 6964430,
         "architecture": "unknown"
       }
     ],
@@ -36197,22 +36205,22 @@
   },
   "lamsa": {
     "source_repository": "atr7a/Lamsa",
-    "source_release_id": 488656321,
-    "source_tag": "v0.2.8",
-    "source_published_at": "2026-12-19T01:01:01Z",
-    "synced_at": "2026-12-19T03:00:52.933076+00:00",
+    "source_release_id": 494154665,
+    "source_tag": "v0.2.9",
+    "source_published_at": "2026-12-23T07:04:39Z",
+    "synced_at": "2026-12-23T13:06:58.687238+00:00",
     "assets": [
       {
-        "source_asset_id": 903808279,
+        "source_asset_id": 926399940,
         "filename": "Lamsa.apk",
         "original_filename": "Lamsa.apk",
-        "sha256": "ceb12a9a11eedb28d38d51936ce6cb83988448d5a15296f7c7e63a02e0102095",
-        "file_size": 62417520,
+        "sha256": "a7d105d4a0bc40f9dffe331c9773b7aadf6783542f82301c4b5e413ab62422a1",
+        "file_size": 71692891,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "lamsa-v0.2.8",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/lamsa-v0.2.8"
+    "mirror_release_tag": "lamsa-v0.2.9",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/lamsa-v0.2.9"
   },
   "toolbox-mobile": {
     "source_repository": "haaharden/toolbox-mobile",
@@ -36525,22 +36533,22 @@
   },
   "opencode-android-build": {
     "source_repository": "hunterklewan/opencode-android-build",
-    "source_release_id": 493983128,
-    "source_tag": "tools-51241199207",
-    "source_published_at": "2026-12-23T03:56:09Z",
-    "synced_at": "2026-12-23T04:00:53.771997+00:00",
+    "source_release_id": 494047637,
+    "source_tag": "tools-51253147619",
+    "source_published_at": "2026-12-23T05:13:39Z",
+    "synced_at": "2026-12-23T13:07:27.780101+00:00",
     "assets": [
       {
-        "source_asset_id": 925622142,
+        "source_asset_id": 925932031,
         "filename": "OpenCode-Infinite-Tools-arm64.apk",
         "original_filename": "OpenCode-Infinite-Tools-arm64.apk",
-        "sha256": "8cf3ec147b5e670d43df8e2debdc3cb9fdf051cd90cc6668a97ff74fb1ccc0d3",
+        "sha256": "1aa8e1e78f9d96fddcfcb08d8dea9465d1b825bf0dbf6e1f75c4744729612e45",
         "file_size": 187815363,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "opencode-android-build-tools-51241199207",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/opencode-android-build-tools-51241199207"
+    "mirror_release_tag": "opencode-android-build-tools-51253147619",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/opencode-android-build-tools-51253147619"
   },
   "betterauto": {
     "source_repository": "simoneluconi/BetterAuto",
@@ -36674,22 +36682,22 @@
   },
   "huapu-root": {
     "source_repository": "qwz385/huapu-root",
-    "source_release_id": 490693987,
-    "source_tag": "v10.34",
-    "source_published_at": "2026-12-21T04:15:51Z",
-    "synced_at": "2026-12-21T13:59:21.154596+00:00",
+    "source_release_id": 494528538,
+    "source_tag": "v10.40",
+    "source_published_at": "2026-12-23T12:12:30Z",
+    "synced_at": "2026-12-23T13:07:34.990432+00:00",
     "assets": [
       {
-        "source_asset_id": 913947488,
-        "filename": "HuaPu-gongju_v10.34.apk",
-        "original_filename": "HuaPu-gongju_v10.34.apk",
-        "sha256": "42078414577c972353dfd1a5a377e0ab767d85eb6889ebd119cb6715d95c2f6b",
-        "file_size": 12694391,
+        "source_asset_id": 927832296,
+        "filename": "HuaPu-gongju_v10.40.apk",
+        "original_filename": "HuaPu-gongju_v10.40.apk",
+        "sha256": "216c99dea9a5d1ec9a62e72e8e32d2d887900703b406bc52953f82282d79902f",
+        "file_size": 13018055,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "huapu-root-v10.34",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/huapu-root-v10.34"
+    "mirror_release_tag": "huapu-root-v10.40",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/huapu-root-v10.40"
   },
   "snaprelay": {
     "source_repository": "NishantKhatri1983/SnapRelay",
@@ -37357,30 +37365,30 @@
   },
   "phone-environment": {
     "source_repository": "LandenHeine17/phone-environment",
-    "source_release_id": 493940526,
-    "source_tag": "v0.1.82",
-    "source_published_at": "2026-12-23T03:05:32Z",
-    "synced_at": "2026-12-23T04:01:18.321251+00:00",
+    "source_release_id": 494545525,
+    "source_tag": "v0.1.106",
+    "source_published_at": "2026-12-23T12:25:55Z",
+    "synced_at": "2026-12-23T13:07:58.037990+00:00",
     "assets": [
       {
-        "source_asset_id": 925418068,
-        "filename": "phone-env-82.apk",
-        "original_filename": "phone-env-82.apk",
-        "sha256": "b845cdf61f3dc2b3c9045837c987dddf93e93a55a251e4734e291c2ac99b41dc",
-        "file_size": 28189469,
+        "source_asset_id": 927894241,
+        "filename": "phone-env-106.apk",
+        "original_filename": "phone-env-106.apk",
+        "sha256": "e6622498e2ede4d4c8d0a30ed842853e8c1e9c3ad4bfe74cc9a5e33ccfbc492c",
+        "file_size": 28435753,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 925418067,
-        "filename": "phone-env-dev-82.apk",
-        "original_filename": "phone-env-dev-82.apk",
-        "sha256": "6c1caa0d30eed6d0236cc0afb388cd1ee18c9b4ad125fd79396d7f951c705951",
-        "file_size": 64434472,
+        "source_asset_id": 927894238,
+        "filename": "phone-env-dev-106.apk",
+        "original_filename": "phone-env-dev-106.apk",
+        "sha256": "091c34b6f30646da273dec5b6d3aba6e9dd97bc5edae128d426347d04f8d4f52",
+        "file_size": 65139564,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "phone-environment-v0.1.82",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/phone-environment-v0.1.82"
+    "mirror_release_tag": "phone-environment-v0.1.106",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/phone-environment-v0.1.106"
   },
   "pure-clicker": {
     "source_repository": "jccckk/pure-clicker",
@@ -37517,41 +37525,41 @@
   },
   "rpdlshot": {
     "source_repository": "maxwall-0125/RPDLShot",
-    "source_release_id": 492652232,
-    "source_tag": "v1.6.10",
-    "source_published_at": "2026-12-22T10:46:19Z",
-    "synced_at": "2026-12-22T13:23:37.758714+00:00",
+    "source_release_id": 494131471,
+    "source_tag": "v1.7.1",
+    "source_published_at": "2026-12-23T06:40:20Z",
+    "synced_at": "2026-12-23T13:08:11.698629+00:00",
     "assets": [
       {
-        "source_asset_id": 921058879,
-        "filename": "RPDLShot-v1.6.10-release.apk",
-        "original_filename": "RPDLShot-v1.6.10-release.apk",
-        "sha256": "eff2aea5dedf0991396eb6436ac87f4b5284295fc531aee8408afc5630d2f46c",
-        "file_size": 7526140,
+        "source_asset_id": 926295040,
+        "filename": "RPDLShot-v1.7.1-release.apk",
+        "original_filename": "RPDLShot-v1.7.1-release.apk",
+        "sha256": "ee52be0e085ab5684cfb5f2ee9f748ec33eb316bb3045125340d5144fe92eecc",
+        "file_size": 7638061,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "rpdlshot-v1.6.10",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/rpdlshot-v1.6.10"
+    "mirror_release_tag": "rpdlshot-v1.7.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/rpdlshot-v1.7.1"
   },
   "courtyardcompanion": {
     "source_repository": "zyfcjtc/CourtyardCompanion",
-    "source_release_id": 493234127,
-    "source_tag": "v0.4.3",
-    "source_published_at": "2026-12-22T17:17:42Z",
-    "synced_at": "2026-12-22T22:56:27.170481+00:00",
+    "source_release_id": 494042143,
+    "source_tag": "v0.4.4",
+    "source_published_at": "2026-12-23T05:09:00Z",
+    "synced_at": "2026-12-23T13:08:17.623270+00:00",
     "assets": [
       {
-        "source_asset_id": 922892034,
+        "source_asset_id": 925904890,
         "filename": "CourtyardCompanion-full.apk",
         "original_filename": "CourtyardCompanion-full.apk",
-        "sha256": "a6b778befe6aa9e08a0e98f95b7c8d8c70af07bb961dc417efed31f99f368a95",
+        "sha256": "9fc1cb7eff62608d6b2504515d78fe8317c2d348420a36679c2a9bd37cd5e215",
         "file_size": 34821000,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "courtyardcompanion-v0.4.3",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/courtyardcompanion-v0.4.3"
+    "mirror_release_tag": "courtyardcompanion-v0.4.4",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/courtyardcompanion-v0.4.4"
   },
   "hkio-agent": {
     "source_repository": "Verity118/hkio-agent",
@@ -37574,22 +37582,22 @@
   },
   "pocket-hinge": {
     "source_repository": "BruhMeh/pocket-hinge",
-    "source_release_id": 493604461,
-    "source_tag": "v0.9.6",
-    "source_published_at": "2026-12-22T22:05:36Z",
-    "synced_at": "2026-12-22T22:56:32.146029+00:00",
+    "source_release_id": 494238003,
+    "source_tag": "v0.9.7",
+    "source_published_at": "2026-12-23T08:21:21Z",
+    "synced_at": "2026-12-23T13:08:22.355779+00:00",
     "assets": [
       {
-        "source_asset_id": 924187871,
-        "filename": "PocketHinge-0.9.6-release.apk",
-        "original_filename": "PocketHinge-0.9.6-release.apk",
-        "sha256": "0dadc1eed883b55101e399fd126c56405ae68421a79bf227fc2a89cf67cbbee9",
-        "file_size": 3816233,
+        "source_asset_id": 926733647,
+        "filename": "PocketHinge-0.9.7-release.apk",
+        "original_filename": "PocketHinge-0.9.7-release.apk",
+        "sha256": "6ad12391fc14d49278468d69449ee415cde4eb83f98b246c4069ab981aedc494",
+        "file_size": 3833405,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "pocket-hinge-v0.9.6",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocket-hinge-v0.9.6"
+    "mirror_release_tag": "pocket-hinge-v0.9.7",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pocket-hinge-v0.9.7"
   },
   "antigravity-healthmotog30": {
     "source_repository": "williamdevide/antigravity.healthMotoG30",
@@ -37612,22 +37620,22 @@
   },
   "tappilotx": {
     "source_repository": "walidhosaain/tappilotx",
-    "source_release_id": 491142580,
-    "source_tag": "v3.33",
-    "source_published_at": "2026-12-21T12:00:31Z",
-    "synced_at": "2026-12-21T14:00:28.460857+00:00",
+    "source_release_id": 494515555,
+    "source_tag": "v3.42",
+    "source_published_at": "2026-12-23T12:01:43Z",
+    "synced_at": "2026-12-23T13:08:26.675787+00:00",
     "assets": [
       {
-        "source_asset_id": 915642856,
-        "filename": "TapPilotX.v3.33.apk",
-        "original_filename": "TapPilotX.v3.33.apk",
-        "sha256": "74ea3489131405576d4a9b8859b05b71eccac6eddae0ad285fba3e46bb009c09",
-        "file_size": 1582390,
+        "source_asset_id": 927782760,
+        "filename": "TapPilotX.v3.42.apk",
+        "original_filename": "TapPilotX.v3.42.apk",
+        "sha256": "3c5adb38d42790870ee09c289a724f7fde7ba0cf14f8f62c6573aedfa2107249",
+        "file_size": 1606966,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "tappilotx-v3.33",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tappilotx-v3.33"
+    "mirror_release_tag": "tappilotx-v3.42",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tappilotx-v3.42"
   },
   "duogestures": {
     "source_repository": "sicmomo/DuoGestures",
@@ -37741,22 +37749,22 @@
   },
   "root-my-galaxy-s25": {
     "source_repository": "shunyungwang/Root-My-Galaxy-S25",
-    "source_release_id": 489721923,
-    "source_tag": "v2.0.0",
-    "source_published_at": "2026-12-20T05:02:02Z",
-    "synced_at": "2026-12-20T11:32:35.146313+00:00",
+    "source_release_id": 494530687,
+    "source_tag": "v2.1.0",
+    "source_published_at": "2026-12-23T12:14:04Z",
+    "synced_at": "2026-12-23T13:08:31.811177+00:00",
     "assets": [
       {
-        "source_asset_id": 909121393,
-        "filename": "RootMyGalaxy-S25-v2.0.0.apk",
-        "original_filename": "RootMyGalaxy-S25-v2.0.0.apk",
-        "sha256": "afcc45c9b9904a79d7bfa792b94a966611ab159e08b1429358d6df51bdf46d0b",
-        "file_size": 14809576,
+        "source_asset_id": 927840846,
+        "filename": "RootMyGalaxy-S25-v2.1.0.apk",
+        "original_filename": "RootMyGalaxy-S25-v2.1.0.apk",
+        "sha256": "6f75ac592ee7cf2cc3769948af1c5571fcd4863887a0d4a196321adad257489e",
+        "file_size": 11782399,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "root-my-galaxy-s25-v2.0.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/root-my-galaxy-s25-v2.0.0"
+    "mirror_release_tag": "root-my-galaxy-s25-v2.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/root-my-galaxy-s25-v2.1.0"
   },
   "androidctl": {
     "source_repository": "Azure99/androidctl",
@@ -38072,22 +38080,22 @@
   },
   "filex": {
     "source_repository": "abdulw2840/filex",
-    "source_release_id": 493745627,
-    "source_tag": "v0.1.184",
-    "source_published_at": "2026-12-22T23:47:46Z",
-    "synced_at": "2026-12-23T04:01:44.821278+00:00",
+    "source_release_id": 494572591,
+    "source_tag": "v0.1.196",
+    "source_published_at": "2026-12-23T12:46:09Z",
+    "synced_at": "2026-12-23T13:08:46.149316+00:00",
     "assets": [
       {
-        "source_asset_id": 924618193,
-        "filename": "filex-v0.1.184.apk",
-        "original_filename": "filex-v0.1.184.apk",
-        "sha256": "4f7a3dfc44f223799c11461b9f39ab4bee6018143c417197eb963cd26bb83e7f",
-        "file_size": 67644794,
+        "source_asset_id": 927992771,
+        "filename": "filex-v0.1.196.apk",
+        "original_filename": "filex-v0.1.196.apk",
+        "sha256": "3a5d4b982911aa2b056a6b00aa033fd1ee8708d0f8f7a5a026c4bc39a50acbb0",
+        "file_size": 67745350,
         "architecture": "arm64-v8a, armeabi-v7a"
       }
     ],
-    "mirror_release_tag": "filex-v0.1.184",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/filex-v0.1.184"
+    "mirror_release_tag": "filex-v0.1.196",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/filex-v0.1.196"
   },
   "better-sjtu-network": {
     "source_repository": "huanyuqingming/better-sjtu-network",
@@ -38213,22 +38221,22 @@
   },
   "nexttools": {
     "source_repository": "sthanfv/NextTools",
-    "source_release_id": 493957258,
-    "source_tag": "v3.1.7",
-    "source_published_at": "2026-12-23T03:25:03Z",
-    "synced_at": "2026-12-23T04:01:51.399368+00:00",
+    "source_release_id": 494518486,
+    "source_tag": "v3.1.10",
+    "source_published_at": "2026-12-23T12:04:08Z",
+    "synced_at": "2026-12-23T13:08:52.844247+00:00",
     "assets": [
       {
-        "source_asset_id": 925493383,
-        "filename": "NextTools-v3.1.7-R8-instalable.apk",
-        "original_filename": "NextTools-v3.1.7-R8-instalable.apk",
-        "sha256": "be1835dd9d46f4edba795a1e1ea404dc2bfacceb50d14ff56f2418dfeddb070f",
-        "file_size": 3153683,
+        "source_asset_id": 927793853,
+        "filename": "NextTools-v3.1.10-R8-instalable.apk",
+        "original_filename": "NextTools-v3.1.10-R8-instalable.apk",
+        "sha256": "f378083f3ccde1de89c5fb51682ccc436eb6def311e1826059ff20870ed7b9d1",
+        "file_size": 3170059,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "nexttools-v3.1.7",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nexttools-v3.1.7"
+    "mirror_release_tag": "nexttools-v3.1.10",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nexttools-v3.1.10"
   },
   "ghostlock-pipa": {
     "source_repository": "emflekw/ghostlock-pipa",
@@ -38498,22 +38506,22 @@
   },
   "sorted-android": {
     "source_repository": "Shigarui/sorted-android",
-    "source_release_id": 493977184,
-    "source_tag": "v1.0.45",
-    "source_published_at": "2026-12-23T03:48:49Z",
-    "synced_at": "2026-12-23T04:02:01.131291+00:00",
+    "source_release_id": 494045691,
+    "source_tag": "v1.0.47",
+    "source_published_at": "2026-12-23T05:11:22Z",
+    "synced_at": "2026-12-23T13:09:02.783031+00:00",
     "assets": [
       {
-        "source_asset_id": 925591640,
-        "filename": "Sorted-1.0.45.apk",
-        "original_filename": "Sorted-1.0.45.apk",
-        "sha256": "79198cd12d63218744918454508209a815b0725427908aa0f53ff72d37d62c30",
+        "source_asset_id": 925923683,
+        "filename": "Sorted-1.0.47.apk",
+        "original_filename": "Sorted-1.0.47.apk",
+        "sha256": "32ceaa1c32b221a39d711f89163d0e4606696685096378079098b018f92ce747",
         "file_size": 27161299,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "sorted-android-v1.0.45",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/sorted-android-v1.0.45"
+    "mirror_release_tag": "sorted-android-v1.0.47",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/sorted-android-v1.0.47"
   },
   "neuron-ai-app": {
     "source_repository": "MythroniX24/neuron-ai-app",
@@ -38555,22 +38563,22 @@
   },
   "aionlink-open-x": {
     "source_repository": "bunthoeurndim/aionlink-open-x",
-    "source_release_id": 493950188,
-    "source_tag": "v0.42.0.148-research",
-    "source_published_at": "2026-12-23T03:16:43Z",
-    "synced_at": "2026-12-23T04:02:08.693344+00:00",
+    "source_release_id": 494168680,
+    "source_tag": "v0.42.0.153-research",
+    "source_published_at": "2026-12-23T07:14:57Z",
+    "synced_at": "2026-12-23T13:09:15.861341+00:00",
     "assets": [
       {
-        "source_asset_id": 925461081,
-        "filename": "aionlink-open-x-0.42.0.148-research.apk",
-        "original_filename": "aionlink-open-x-0.42.0.148-research.apk",
-        "sha256": "fea03cfb9311826c6bf9000c9c3fb0019acb6890c53c851ac375c5e8ac241fb0",
-        "file_size": 56309670,
+        "source_asset_id": 926443898,
+        "filename": "aionlink-open-x-0.42.0.153-research.apk",
+        "original_filename": "aionlink-open-x-0.42.0.153-research.apk",
+        "sha256": "919c79b1e17efebfcee0cddc5ce25dd05b28c839578c2cf508d3c056d7ee7e9a",
+        "file_size": 56343718,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "aionlink-open-x-v0.42.0.148-research",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/aionlink-open-x-v0.42.0.148-research"
+    "mirror_release_tag": "aionlink-open-x-v0.42.0.153-research",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/aionlink-open-x-v0.42.0.153-research"
   },
   "mackdex": {
     "source_repository": "mayank-sarathe/MackDex",
@@ -38620,68 +38628,68 @@
   },
   "soulmindx": {
     "source_repository": "soul-technologies/SoulMindX",
-    "source_release_id": 493457347,
-    "source_tag": "v1.4.3",
-    "source_published_at": "2026-12-22T20:04:44Z",
-    "synced_at": "2026-12-22T22:57:19.893999+00:00",
+    "source_release_id": 494400433,
+    "source_tag": "v1.4.5",
+    "source_published_at": "2026-12-23T10:30:07Z",
+    "synced_at": "2026-12-23T13:09:21.811311+00:00",
     "assets": [
       {
-        "source_asset_id": 923665995,
-        "filename": "SoulMind-v1.4.3.apk",
-        "original_filename": "SoulMind-v1.4.3.apk",
-        "sha256": "666bce10d46f89c2c7db0a64fd2dda8655db1c5767d68ea25a1175123a957247",
-        "file_size": 16926687,
+        "source_asset_id": 927338149,
+        "filename": "SoulMind-v1.4.5.apk",
+        "original_filename": "SoulMind-v1.4.5.apk",
+        "sha256": "a0b98dc48fe2c321a8a8de0bb95a7f74011cd47c24e9e0551cb478cf0e52a8ed",
+        "file_size": 16947167,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "soulmindx-v1.4.3",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/soulmindx-v1.4.3"
+    "mirror_release_tag": "soulmindx-v1.4.5",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/soulmindx-v1.4.5"
   },
   "gamz": {
     "source_repository": "HM-dev3/Gamz",
-    "source_release_id": 493618574,
-    "source_tag": "v1.0.0-beta.40",
-    "source_published_at": "2026-12-22T22:17:53Z",
-    "synced_at": "2026-12-22T22:57:24.443908+00:00",
+    "source_release_id": 494494942,
+    "source_tag": "v1.0.0-beta.41",
+    "source_published_at": "2026-12-23T11:45:14Z",
+    "synced_at": "2026-12-23T13:09:26.232563+00:00",
     "assets": [
       {
-        "source_asset_id": 924241287,
-        "filename": "GameZ-v1.0.0-beta.40.apk",
-        "original_filename": "GameZ-v1.0.0-beta.40.apk",
-        "sha256": "8b75892000936ab1a933b0e0d34ad6253de22cf95d166b6887c627dd7b95f71f",
-        "file_size": 6268325,
+        "source_asset_id": 927702297,
+        "filename": "GameZ-v1.0.0-beta.41.apk",
+        "original_filename": "GameZ-v1.0.0-beta.41.apk",
+        "sha256": "957600541c1c515b56c6dcb7810707bd5652d9c56e2b21df5a721f62e4202157",
+        "file_size": 6277581,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "gamz-v1.0.0-beta.40",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/gamz-v1.0.0-beta.40"
+    "mirror_release_tag": "gamz-v1.0.0-beta.41",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/gamz-v1.0.0-beta.41"
   },
   "k-share": {
     "source_repository": "kazikate/K-Share",
-    "source_release_id": 493572691,
-    "source_tag": "v2.5.0",
-    "source_published_at": "2026-12-22T21:36:30Z",
-    "synced_at": "2026-12-22T22:57:31.558905+00:00",
+    "source_release_id": 494600981,
+    "source_tag": "v2.6.0",
+    "source_published_at": "2026-12-23T13:07:18Z",
+    "synced_at": "2026-12-23T13:09:33.994848+00:00",
     "assets": [
       {
-        "source_asset_id": 924068380,
-        "filename": "K-Share-phone-2.5.0.apk",
-        "original_filename": "K-Share-phone-2.5.0.apk",
-        "sha256": "5b6585624ebe885ac56dff49462fd32a071ffb266c6e27c3f4d176fd9303260d",
-        "file_size": 6544736,
+        "source_asset_id": 928094281,
+        "filename": "K-Share-phone-2.6.0.apk",
+        "original_filename": "K-Share-phone-2.6.0.apk",
+        "sha256": "57e975081ed890bbf06faf73a4a70650d5184004c09e28ab939064f61bbcd568",
+        "file_size": 6561608,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       },
       {
-        "source_asset_id": 924068377,
-        "filename": "K-Share-watch-2.5.0.apk",
-        "original_filename": "K-Share-watch-2.5.0.apk",
-        "sha256": "d08a5d2b1785b76fdd8e0e9854416a9f7b3cf7d7cef29e0dcd005c300fb879ff",
-        "file_size": 6269506,
+        "source_asset_id": 928094280,
+        "filename": "K-Share-watch-2.6.0.apk",
+        "original_filename": "K-Share-watch-2.6.0.apk",
+        "sha256": "2bccc54fb3384fd84d7c01d61f607abbbf9368afc832d496209ec5c3824a64aa",
+        "file_size": 6269910,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "k-share-v2.5.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/k-share-v2.5.0"
+    "mirror_release_tag": "k-share-v2.6.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/k-share-v2.6.0"
   },
   "wishghost": {
     "source_repository": "wonceylan-cmd/WishGhost",
@@ -38761,22 +38769,22 @@
   },
   "mi-preinstall-cleaner": {
     "source_repository": "ahdsx/mi-preinstall-cleaner",
-    "source_release_id": 493123884,
-    "source_tag": "v3.3.1",
-    "source_published_at": "2026-12-22T16:00:01Z",
-    "synced_at": "2026-12-22T22:57:36.962786+00:00",
+    "source_release_id": 494582957,
+    "source_tag": "v3.5",
+    "source_published_at": "2026-12-23T12:54:05Z",
+    "synced_at": "2026-12-23T13:09:39.986131+00:00",
     "assets": [
       {
-        "source_asset_id": 922520719,
-        "filename": "mi-preinstall-cleaner-v3.3.1.apk",
-        "original_filename": "mi-preinstall-cleaner-v3.3.1.apk",
-        "sha256": "57b233efa96821e1f66b5664696653556bb6571c9258a734dc3ec55cade28a0c",
-        "file_size": 7052971,
+        "source_asset_id": 928031574,
+        "filename": "mi-preinstall-cleaner-v3.5.apk",
+        "original_filename": "mi-preinstall-cleaner-v3.5.apk",
+        "sha256": "d0d0452220b778008c6165e71ab7df61fb4915cbdd5e666750f8b491de716b5a",
+        "file_size": 7216811,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "mi-preinstall-cleaner-v3.3.1",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/mi-preinstall-cleaner-v3.3.1"
+    "mirror_release_tag": "mi-preinstall-cleaner-v3.5",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/mi-preinstall-cleaner-v3.5"
   },
   "file-explorer": {
     "source_repository": "chenchenmu5-svg/File-Explorer",
@@ -38799,22 +38807,22 @@
   },
   "super-flasher-advanced": {
     "source_repository": "shivrajtode/Super-Flasher-Advanced",
-    "source_release_id": 490718609,
-    "source_tag": "v1.0.1-beta",
-    "source_published_at": "2026-12-21T04:51:14Z",
-    "synced_at": "2026-12-21T05:02:37.828391+00:00",
+    "source_release_id": 494036762,
+    "source_tag": "v1.0.4-beta",
+    "source_published_at": "2026-12-23T05:01:12Z",
+    "synced_at": "2026-12-23T13:09:46.233215+00:00",
     "assets": [
       {
-        "source_asset_id": 914053158,
-        "filename": "SuperFlasherAdvanced-v1.0.1-beta.apk",
-        "original_filename": "SuperFlasherAdvanced-v1.0.1-beta.apk",
-        "sha256": "bc356a50152cd0be3e93314c163644f11fce58ff6d2dbcc476160d8547f85e15",
-        "file_size": 29796514,
+        "source_asset_id": 925878453,
+        "filename": "SuperFlasherAdvanced-v1.0.4-beta.apk",
+        "original_filename": "SuperFlasherAdvanced-v1.0.4-beta.apk",
+        "sha256": "ea1edb65f55a87fc3a85c1199f95ada821f044d6e718bbb674080ea86ed47931",
+        "file_size": 22377658,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "super-flasher-advanced-v1.0.1-beta",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/super-flasher-advanced-v1.0.1-beta"
+    "mirror_release_tag": "super-flasher-advanced-v1.0.4-beta",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/super-flasher-advanced-v1.0.4-beta"
   },
   "android-side-tab": {
     "source_repository": "vlad8110/android-side-tab",
@@ -38856,49 +38864,49 @@
   },
   "nekorecord": {
     "source_repository": "swtneko/NekoRecord",
-    "source_release_id": 492621924,
-    "source_tag": "v1.0.79",
-    "source_published_at": "2026-12-22T10:23:20Z",
-    "synced_at": "2026-12-22T13:25:13.713230+00:00",
+    "source_release_id": 494443604,
+    "source_tag": "v1.0.93",
+    "source_published_at": "2026-12-23T11:03:32Z",
+    "synced_at": "2026-12-23T13:10:25.629986+00:00",
     "assets": [
       {
-        "source_asset_id": 920952734,
+        "source_asset_id": 927506099,
         "filename": "app-release.apk",
         "original_filename": "app-release.apk",
-        "sha256": "bb127622270678c51584e73a81e6b944437958082f857e7449f6054db66eceef",
-        "file_size": 61746398,
+        "sha256": "187efda51098073ede9c872fb261b2d1866db71fbc7d3ee2ec296fa05ca695ff",
+        "file_size": 62080978,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "nekorecord-v1.0.79",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nekorecord-v1.0.79"
+    "mirror_release_tag": "nekorecord-v1.0.93",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/nekorecord-v1.0.93"
   },
   "secondphone": {
     "source_repository": "sweetheart-dev/secondphone",
-    "source_release_id": 492808355,
-    "source_tag": "v0.4.11",
-    "source_published_at": "2026-12-22T12:31:21Z",
-    "synced_at": "2026-12-22T13:25:22.231074+00:00",
+    "source_release_id": 494308292,
+    "source_tag": "v0.4.13",
+    "source_published_at": "2026-12-23T09:19:09Z",
+    "synced_at": "2026-12-23T13:10:34.587368+00:00",
     "assets": [
       {
-        "source_asset_id": 921516665,
-        "filename": "secondphone-v0.4.11.apk",
-        "original_filename": "secondphone-v0.4.11.apk",
-        "sha256": "4f1bbbb61e72bb23fc229a5d939a4fdca428cd9816d40d39b83918326988d3b1",
-        "file_size": 21839550,
+        "source_asset_id": 926997148,
+        "filename": "secondphone-v0.4.13.apk",
+        "original_filename": "secondphone-v0.4.13.apk",
+        "sha256": "48441148b13e562603d4fee9d9ffa9ec9a3de655c9e928bf5715955ab2aecbd0",
+        "file_size": 21610174,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 921516651,
+        "source_asset_id": 926997160,
         "filename": "secondphone.apk",
         "original_filename": "secondphone.apk",
-        "sha256": "4f1bbbb61e72bb23fc229a5d939a4fdca428cd9816d40d39b83918326988d3b1",
-        "file_size": 21839550,
+        "sha256": "48441148b13e562603d4fee9d9ffa9ec9a3de655c9e928bf5715955ab2aecbd0",
+        "file_size": 21610174,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "secondphone-v0.4.11",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/secondphone-v0.4.11"
+    "mirror_release_tag": "secondphone-v0.4.13",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/secondphone-v0.4.13"
   },
   "lunaexplorer": {
     "source_repository": "LunaFOSS/lunaexplorer",
@@ -38940,22 +38948,22 @@
   },
   "3dac-player": {
     "source_repository": "Jack4B/3DAC-Player",
-    "source_release_id": 493520107,
-    "source_tag": "v3.8.12",
-    "source_published_at": "2026-12-22T20:53:52Z",
-    "synced_at": "2026-12-22T22:57:51.919594+00:00",
+    "source_release_id": 494294332,
+    "source_tag": "v3.8.15",
+    "source_published_at": "2026-12-23T09:08:10Z",
+    "synced_at": "2026-12-23T13:10:41.171385+00:00",
     "assets": [
       {
-        "source_asset_id": 923887805,
+        "source_asset_id": 926945816,
         "filename": "3DAC.Player.apk",
         "original_filename": "3DAC.Player.apk",
-        "sha256": "4d8dceb3ecef6ff85162144efbf7bbfeac74708cc4b69cda6afcfda6e7c03d4e",
-        "file_size": 35260063,
+        "sha256": "acaed8244eab4b1c27bd9c825f13ac67d747fdb2ab26ee7715000fdf4bad7e1a",
+        "file_size": 35374783,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "3dac-player-v3.8.12",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/3dac-player-v3.8.12"
+    "mirror_release_tag": "3dac-player-v3.8.15",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/3dac-player-v3.8.15"
   },
   "seerskin-studio": {
     "source_repository": "MinakamiYuqi/SeerSkin-Studio",
@@ -39094,22 +39102,22 @@
   },
   "pixel-ims-next": {
     "source_repository": "xin0aini/Pixel-IMS-Next",
-    "source_release_id": 491799947,
-    "source_tag": "v0.1.28",
-    "source_published_at": "2026-12-21T20:17:36Z",
-    "synced_at": "2026-12-21T21:00:24.949220+00:00",
+    "source_release_id": 494217290,
+    "source_tag": "v0.1.30",
+    "source_published_at": "2026-12-23T08:02:24Z",
+    "synced_at": "2026-12-23T13:10:47.213645+00:00",
     "assets": [
       {
-        "source_asset_id": 917703915,
-        "filename": "Pixel-IMS-Next-v0.1.28.apk",
-        "original_filename": "Pixel-IMS-Next-v0.1.28.apk",
-        "sha256": "f7a590c037e221f3e0c7f191579e14d95ca9e15832bbc2e5571dc574d7d261b5",
-        "file_size": 233172,
+        "source_asset_id": 926652928,
+        "filename": "Pixel-IMS-Next-v0.1.30.apk",
+        "original_filename": "Pixel-IMS-Next-v0.1.30.apk",
+        "sha256": "853d4301301fb24e039d713a62363f3ce0c25a485cf898c0d319240468424b95",
+        "file_size": 233168,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "pixel-ims-next-v0.1.28",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pixel-ims-next-v0.1.28"
+    "mirror_release_tag": "pixel-ims-next-v0.1.30",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pixel-ims-next-v0.1.30"
   },
   "craft-anything-android": {
     "source_repository": "Yhoanes/craft-anything-android",
@@ -39189,49 +39197,49 @@
   },
   "echotide-music": {
     "source_repository": "Evilgodxu/EchoTide-Music",
-    "source_release_id": 493898488,
-    "source_tag": "9.1.0",
-    "source_published_at": "2026-12-23T02:18:09Z",
-    "synced_at": "2026-12-23T04:02:29.702028+00:00",
+    "source_release_id": 494177302,
+    "source_tag": "9.2.0",
+    "source_published_at": "2026-12-23T07:23:24Z",
+    "synced_at": "2026-12-23T13:10:55.317673+00:00",
     "assets": [
       {
-        "source_asset_id": 925224870,
-        "filename": "EchoTideMusic-9.1.0-arm64-v8a.apk",
-        "original_filename": "EchoTideMusic-9.1.0-arm64-v8a.apk",
-        "sha256": "3be1cf5066a9fae34f2e72d49af868d172b1c488e8207991de69ebfdf77702a7",
-        "file_size": 2701866,
+        "source_asset_id": 926479882,
+        "filename": "EchoTideMusic-9.2.0-arm64-v8a.apk",
+        "original_filename": "EchoTideMusic-9.2.0-arm64-v8a.apk",
+        "sha256": "de7a28a704704b04f0b1839a261650bde856b3aa2c8e84c0501bdd696898ae02",
+        "file_size": 2702166,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 925224877,
-        "filename": "EchoTideMusic-9.1.0-full-arm64-v8a.apk",
-        "original_filename": "EchoTideMusic-9.1.0-full-arm64-v8a.apk",
-        "sha256": "38c7bfed40b190ec6e338cb3c40dc839ffbcd4846e9cc91fec0ed9c5a30d802f",
-        "file_size": 3406378,
+        "source_asset_id": 926479880,
+        "filename": "EchoTideMusic-9.2.0-full-arm64-v8a.apk",
+        "original_filename": "EchoTideMusic-9.2.0-full-arm64-v8a.apk",
+        "sha256": "8b2abcb9fc2ec5ad278da43a84770bdc06de376ed996b331bbe2fb06a71bf017",
+        "file_size": 3406678,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "echotide-music-9.1.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/echotide-music-9.1.0"
+    "mirror_release_tag": "echotide-music-9.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/echotide-music-9.2.0"
   },
   "c11cartool": {
     "source_repository": "Mariobolo/C11CarTool",
-    "source_release_id": 493793513,
-    "source_tag": "car-adb-assistant-v4.8",
-    "source_published_at": "2026-12-23T00:32:41Z",
-    "synced_at": "2026-12-23T04:01:26.313599+00:00",
+    "source_release_id": 494437597,
+    "source_tag": "car-adb-assistant-v5.2",
+    "source_published_at": "2026-12-23T11:01:42Z",
+    "synced_at": "2026-12-23T13:08:06.881196+00:00",
     "assets": [
       {
-        "source_asset_id": 924782021,
+        "source_asset_id": 927482077,
         "filename": "car-adb-assistant.apk",
         "original_filename": "car-adb-assistant.apk",
-        "sha256": "0fb343e5daf0f90fc23d03077b6fd6a57b8947a6ecf118b8c9052afd2e440f6b",
-        "file_size": 21916207,
+        "sha256": "0f577b413f7bb22d66668e51ba96eb2373d414c12a873355a965782435c7e658",
+        "file_size": 21924399,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "c11cartool-car-adb-assistant-v4.8",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/c11cartool-car-adb-assistant-v4.8"
+    "mirror_release_tag": "c11cartool-car-adb-assistant-v5.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/c11cartool-car-adb-assistant-v5.2"
   },
   "gnarly-board-releases": {
     "source_repository": "ma13ro/gnarly-board-releases",
@@ -39254,41 +39262,41 @@
   },
   "rapleify": {
     "source_repository": "duxtami/Rapleify",
-    "source_release_id": 492920137,
-    "source_tag": "v1.0.8",
-    "source_published_at": "2026-12-22T13:48:36Z",
-    "synced_at": "2026-12-22T22:58:11.850843+00:00",
+    "source_release_id": 494454817,
+    "source_tag": "v1.0.9",
+    "source_published_at": "2026-12-23T11:12:29Z",
+    "synced_at": "2026-12-23T13:11:01.303781+00:00",
     "assets": [
       {
-        "source_asset_id": 921879109,
-        "filename": "Rapleify-v1.0.8-release.apk",
-        "original_filename": "Rapleify-v1.0.8-release.apk",
-        "sha256": "8ac949f146de93cd1914690f4e43044025d98a5f89fda47053e27dc995057255",
-        "file_size": 3237147,
+        "source_asset_id": 927550499,
+        "filename": "Rapleify-v1.0.9-release.apk",
+        "original_filename": "Rapleify-v1.0.9-release.apk",
+        "sha256": "ee7b75eefa4046edbce4c003886e1cea6b7bfd75ab9f119e0955f367d9731322",
+        "file_size": 3417371,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "rapleify-v1.0.8",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/rapleify-v1.0.8"
+    "mirror_release_tag": "rapleify-v1.0.9",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/rapleify-v1.0.9"
   },
   "pinohub": {
     "source_repository": "3pino/pinohub",
-    "source_release_id": 490878347,
-    "source_tag": "v0.3.14",
-    "source_published_at": "2026-12-21T08:17:03Z",
-    "synced_at": "2026-12-22T06:22:10.968742+00:00",
+    "source_release_id": 494052160,
+    "source_tag": "v0.3.15",
+    "source_published_at": "2026-12-23T05:28:37Z",
+    "synced_at": "2026-12-23T13:11:07.762072+00:00",
     "assets": [
       {
-        "source_asset_id": 914741064,
-        "filename": "pinohub_0.3.14_android-arm64.apk",
-        "original_filename": "pinohub_0.3.14_android-arm64.apk",
-        "sha256": "0335ab5d86a2f3faae5bccd544a4a76117f0a1193e81e695a781d76b401c19fb",
-        "file_size": 34206764,
+        "source_asset_id": 925973175,
+        "filename": "pinohub_0.3.15_android-arm64.apk",
+        "original_filename": "pinohub_0.3.15_android-arm64.apk",
+        "sha256": "b4cd0c027d3411cd6fe6ce65274e709582d05b0e7882249a152060a712e2e7b4",
+        "file_size": 34219596,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "pinohub-v0.3.14",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pinohub-v0.3.14"
+    "mirror_release_tag": "pinohub-v0.3.15",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pinohub-v0.3.15"
   },
   "shizukubridge": {
     "source_repository": "redz-hong/ShizukuBridge",
@@ -39338,41 +39346,41 @@
   },
   "pulsebridge-audio": {
     "source_repository": "kumawat007/PulseBridge-Audio",
-    "source_release_id": 492822310,
-    "source_tag": "v3.0.0",
-    "source_published_at": "2026-12-22T12:40:46Z",
-    "synced_at": "2026-12-22T13:26:00.519945+00:00",
+    "source_release_id": 494064031,
+    "source_tag": "v3.0.1",
+    "source_published_at": "2026-12-23T05:32:29Z",
+    "synced_at": "2026-12-23T13:11:12.545261+00:00",
     "assets": [
       {
-        "source_asset_id": 921561802,
+        "source_asset_id": 926008067,
         "filename": "PulseBridge-Android.apk",
         "original_filename": "PulseBridge-Android.apk",
-        "sha256": "bdebfd9a09660d8295a3f7bb042f2b31ff92b620d4af8afbe6704ea36fb0b42b",
-        "file_size": 4126900,
+        "sha256": "f84476e05d8433dd0ad9575082308e61d19406b4f72c2dfe0129ea3a06d311aa",
+        "file_size": 4126916,
         "architecture": "arm64-v8a, armeabi-v7a"
       }
     ],
-    "mirror_release_tag": "pulsebridge-audio-v3.0.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pulsebridge-audio-v3.0.0"
+    "mirror_release_tag": "pulsebridge-audio-v3.0.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pulsebridge-audio-v3.0.1"
   },
   "metron": {
     "source_repository": "Weegee/metron",
-    "source_release_id": 493656792,
-    "source_tag": "v0.1.3",
-    "source_published_at": "2026-12-22T22:43:34Z",
-    "synced_at": "2026-12-23T04:02:44.608199+00:00",
+    "source_release_id": 494224393,
+    "source_tag": "v0.2.0",
+    "source_published_at": "2026-12-23T08:09:01Z",
+    "synced_at": "2026-12-23T13:11:16.907652+00:00",
     "assets": [
       {
-        "source_asset_id": 924427067,
-        "filename": "metron-0.1.3.apk",
-        "original_filename": "metron-0.1.3.apk",
-        "sha256": "e19c35760156cdf11fc877c196a2fd69a2e1a075b29443fc241397dd13a4ec11",
-        "file_size": 3405503,
+        "source_asset_id": 926709025,
+        "filename": "metron-0.2.0.apk",
+        "original_filename": "metron-0.2.0.apk",
+        "sha256": "0bc969090bd8171dac7ba78214aa33fe198d1705cc9048ac83ede90adab31c2a",
+        "file_size": 3545482,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "metron-v0.1.3",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/metron-v0.1.3"
+    "mirror_release_tag": "metron-v0.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/metron-v0.2.0"
   },
   "qqmusic-clone-mixer": {
     "source_repository": "STFQ/QQMusic-Clone-Mixer",
@@ -39528,22 +39536,22 @@
   },
   "openboxauto": {
     "source_repository": "jeko1975/OpenBoxAuto",
-    "source_release_id": 492911676,
-    "source_tag": "v0.20.0",
-    "source_published_at": "2026-12-22T13:42:53Z",
-    "synced_at": "2026-12-22T19:04:15.226407+00:00",
+    "source_release_id": 494440028,
+    "source_tag": "v0.23.0",
+    "source_published_at": "2026-12-23T11:00:42Z",
+    "synced_at": "2026-12-23T13:11:24.299912+00:00",
     "assets": [
       {
-        "source_asset_id": 921851936,
-        "filename": "OpenBoxAuto-0.20.0.apk",
-        "original_filename": "OpenBoxAuto-0.20.0.apk",
-        "sha256": "2a7c0419a70153b8973ed3153de8b67e502d89d0bfd253c9c5b4fbbc37553a02",
-        "file_size": 9261167,
+        "source_asset_id": 927490976,
+        "filename": "OpenBoxAuto-0.23.0.apk",
+        "original_filename": "OpenBoxAuto-0.23.0.apk",
+        "sha256": "236cf73b14114674de0760a9b4b97c2c2833a5a5be933c90e39df768d6a2b401",
+        "file_size": 10661531,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "openboxauto-v0.20.0",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/openboxauto-v0.20.0"
+    "mirror_release_tag": "openboxauto-v0.23.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/openboxauto-v0.23.0"
   },
   "cleanvm": {
     "source_repository": "ddamasceno785-cloud/CleanVM",
@@ -39585,22 +39593,22 @@
   },
   "padmap": {
     "source_repository": "jayjaycani/Padmap",
-    "source_release_id": 493878820,
-    "source_tag": "build-72",
-    "source_published_at": "2026-12-23T01:56:18Z",
-    "synced_at": "2026-12-23T04:03:01.910846+00:00",
+    "source_release_id": 494038157,
+    "source_tag": "build-73",
+    "source_published_at": "2026-12-23T05:02:47Z",
+    "synced_at": "2026-12-23T13:11:30.643363+00:00",
     "assets": [
       {
-        "source_asset_id": 925137386,
+        "source_asset_id": 925885872,
         "filename": "PadMap.apk",
         "original_filename": "PadMap.apk",
-        "sha256": "b16e263a575bb3af71ab617d4ef140ce0010470c85c899d2ea3c00c19d45ea2b",
-        "file_size": 19797662,
+        "sha256": "f3be099c702b9fc66f857701b4a39599d8017644e6a5b0641412aefba1a11dac",
+        "file_size": 19988939,
         "architecture": "arm64-v8a, armeabi-v7a"
       }
     ],
-    "mirror_release_tag": "padmap-build-72",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/padmap-build-72"
+    "mirror_release_tag": "padmap-build-73",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/padmap-build-73"
   },
   "kalidroid": {
     "source_repository": "saif01jo/kalidroid-",
@@ -39731,49 +39739,49 @@
   },
   "rayneo-dex-3dof": {
     "source_repository": "rikyroky91-commits/rayneo-dex-3dof",
-    "source_release_id": 493454896,
-    "source_tag": "v0.1.114",
-    "source_published_at": "2026-12-22T20:02:46Z",
-    "synced_at": "2026-12-22T22:58:51.977054+00:00",
+    "source_release_id": 494238443,
+    "source_tag": "v0.1.128",
+    "source_published_at": "2026-12-23T08:21:45Z",
+    "synced_at": "2026-12-23T13:11:42.252849+00:00",
     "assets": [
       {
-        "source_asset_id": 923656973,
+        "source_asset_id": 926735389,
         "filename": "RayNeoDesk.apk",
         "original_filename": "RayNeoDesk.apk",
-        "sha256": "d1892af8f34d248ead0347d09308dd9941c541e74da99121e0dbca90420b8849",
-        "file_size": 113259365,
+        "sha256": "f5ef44627981aac1028f4c3d45c7519ab2c9d82f24e4a091c46be8959c69e3e8",
+        "file_size": 114030127,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "rayneo-dex-3dof-v0.1.114",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/rayneo-dex-3dof-v0.1.114"
+    "mirror_release_tag": "rayneo-dex-3dof-v0.1.128",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/rayneo-dex-3dof-v0.1.128"
   },
   "cronos-manager": {
     "source_repository": "gamingwithrevals-arch/Cronos-Manager-",
-    "source_release_id": 493377329,
-    "source_tag": "v1.1.6",
-    "source_published_at": "2026-12-22T19:05:00Z",
-    "synced_at": "2026-12-22T19:06:02.846142+00:00",
+    "source_release_id": 494328372,
+    "source_tag": "v1.2.0",
+    "source_published_at": "2026-12-23T09:35:35Z",
+    "synced_at": "2026-12-23T13:11:50.001253+00:00",
     "assets": [
       {
-        "source_asset_id": 923402072,
-        "filename": "CronosManager-v1.1.6-arm64-v8a.apk",
-        "original_filename": "CronosManager-v1.1.6-arm64-v8a.apk",
-        "sha256": "44ea40048cc2c1236ec637c157a8bb953667f0a4da25af71df97e82d32948984",
-        "file_size": 11101258,
+        "source_asset_id": 927076053,
+        "filename": "CronosManager-v1.2.0-arm64-v8a.apk",
+        "original_filename": "CronosManager-v1.2.0-arm64-v8a.apk",
+        "sha256": "7a0c01b557685365e535bdbb2b11623c7245f14643085627049f2bf04c5794e4",
+        "file_size": 11300674,
         "architecture": "arm64-v8a"
       },
       {
-        "source_asset_id": 923402080,
-        "filename": "CronosManager-v1.1.6-armeabi-v7a.apk",
-        "original_filename": "CronosManager-v1.1.6-armeabi-v7a.apk",
-        "sha256": "5016f4984050c710082fa91b30900c7415093928c630a1770b9541dd2f5eb2e4",
-        "file_size": 9237586,
+        "source_asset_id": 927076043,
+        "filename": "CronosManager-v1.2.0-armeabi-v7a.apk",
+        "original_filename": "CronosManager-v1.2.0-armeabi-v7a.apk",
+        "sha256": "6aa3101c88255192b1d9ace2cc9be9a221f3f34f4d45b6a17b375b2f5ecba97f",
+        "file_size": 9338698,
         "architecture": "armeabi-v7a"
       }
     ],
-    "mirror_release_tag": "cronos-manager-v1.1.6",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cronos-manager-v1.1.6"
+    "mirror_release_tag": "cronos-manager-v1.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cronos-manager-v1.2.0"
   },
   "esphome-android": {
     "source_repository": "Bluscream/esphome-android",
@@ -39796,22 +39804,22 @@
   },
   "shizuku-next-enhanced": {
     "source_repository": "devprateekagrawal/shizuku-next-enhanced",
-    "source_release_id": 493996893,
-    "source_tag": "v14.1.0-next-enhanced",
-    "source_published_at": "2026-12-23T04:13:27Z",
-    "synced_at": "2026-12-23T05:41:31.470439+00:00",
+    "source_release_id": 494195741,
+    "source_tag": "v14.1.4-next-enhanced",
+    "source_published_at": "2026-12-23T07:42:15Z",
+    "synced_at": "2026-12-23T13:11:55.187852+00:00",
     "assets": [
       {
-        "source_asset_id": 925692541,
-        "filename": "shizuku-next-enhanced-v14.1.0-release.apk",
-        "original_filename": "shizuku-next-enhanced-v14.1.0-release.apk",
-        "sha256": "cb27c8afbef8aab126795ef444db3d557bd1b03e61960f0c35159c576220c14f",
-        "file_size": 8025815,
+        "source_asset_id": 926560859,
+        "filename": "shizuku-next-enhanced-v14.1.4-release.apk",
+        "original_filename": "shizuku-next-enhanced-v14.1.4-release.apk",
+        "sha256": "7c62e2cd1212aa974e7892d6d00f908f2a0adedd84f9d662f0a3370f8c935b31",
+        "file_size": 7576662,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "shizuku-next-enhanced-v14.1.0-next-enhanced",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shizuku-next-enhanced-v14.1.0-next-enhanced"
+    "mirror_release_tag": "shizuku-next-enhanced-v14.1.4-next-enhanced",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shizuku-next-enhanced-v14.1.4-next-enhanced"
   },
   "waypoint": {
     "source_repository": "the-geeky-couldron/waypoint",
@@ -39853,22 +39861,22 @@
   },
   "droiddeck-thor-helper": {
     "source_repository": "goob472/droiddeck-thor-helper",
-    "source_release_id": 479743663,
-    "source_tag": "v1.0.36",
-    "source_published_at": "2026-12-12T18:56:08Z",
-    "synced_at": "2026-12-23T05:41:47.945115+00:00",
+    "source_release_id": 494151782,
+    "source_tag": "v1.0.39",
+    "source_published_at": "2026-12-23T07:01:43Z",
+    "synced_at": "2026-12-23T13:12:25.874322+00:00",
     "assets": [
       {
-        "source_asset_id": 871372793,
-        "filename": "DDThorHelper-v1.0.36.apk",
-        "original_filename": "DDThorHelper-v1.0.36.apk",
-        "sha256": "aeea70c8ab31a0e75819a08b680594eac194c977c2ea8b1a0fc9367bb1e6946e",
-        "file_size": 11021308,
+        "source_asset_id": 926387282,
+        "filename": "DDThorHelper-v1.0.39.apk",
+        "original_filename": "DDThorHelper-v1.0.39.apk",
+        "sha256": "9d51790369deaf4ef0fda8ae44afbaab77abe9028ef0d3e9a5cc88eba48f69b9",
+        "file_size": 11226566,
         "architecture": "unknown"
       }
     ],
-    "mirror_release_tag": "droiddeck-thor-helper-v1.0.36",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/droiddeck-thor-helper-v1.0.36"
+    "mirror_release_tag": "droiddeck-thor-helper-v1.0.39",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/droiddeck-thor-helper-v1.0.39"
   },
   "kitewifi": {
     "source_repository": "halfkite/kitewifi",
@@ -39891,30 +39899,22 @@
   },
   "paragrav": {
     "source_repository": "Comzvy/Paragrav",
-    "source_release_id": 491100384,
-    "source_tag": "v1.1.3",
-    "source_published_at": "2026-12-21T11:24:26Z",
-    "synced_at": "2026-12-23T05:42:08.062304+00:00",
+    "source_release_id": 494080666,
+    "source_tag": "v1.1.4",
+    "source_published_at": "2026-12-23T05:51:38Z",
+    "synced_at": "2026-12-23T13:12:45.325027+00:00",
     "assets": [
       {
-        "source_asset_id": 915500200,
-        "filename": "Paragrav-slim-v1.1.3-arm64.apk",
-        "original_filename": "Paragrav-slim-v1.1.3-arm64.apk",
-        "sha256": "14a351e773cd39e7fa8dd6cfcd90623e5b29f38dbb1a17d60fe9199519665fd6",
-        "file_size": 59702694,
-        "architecture": "arm64-v8a"
-      },
-      {
-        "source_asset_id": 915500212,
-        "filename": "Paragrav-v1.1.3-arm64.apk",
-        "original_filename": "Paragrav-v1.1.3-arm64.apk",
-        "sha256": "6ecdac62f3c6363613672c757e41241dedf0543ea0502ea2b350ff6321abe969",
-        "file_size": 182048015,
+        "source_asset_id": 926080229,
+        "filename": "Paragrav-v1.1.4-arm64.apk",
+        "original_filename": "Paragrav-v1.1.4-arm64.apk",
+        "sha256": "e59350e439d8f1e295d56d41cffddfc4e48ea077c049a9f2fe88677658eeb829",
+        "file_size": 184088513,
         "architecture": "arm64-v8a"
       }
     ],
-    "mirror_release_tag": "paragrav-v1.1.3",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/paragrav-v1.1.3"
+    "mirror_release_tag": "paragrav-v1.1.4",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/paragrav-v1.1.4"
   },
   "strata-file-manager": {
     "source_repository": "anshuly315/strata-file-manager",
@@ -39975,21 +39975,40 @@
   },
   "com-vadhod-apkextractor": {
     "source_repository": "pgxor/com.vadhod.apkextractor",
-    "source_release_id": 376893036,
-    "source_tag": "v1.0.2",
-    "source_published_at": "2026-08-26T05:09:00Z",
-    "synced_at": "2026-12-23T05:42:25.641191+00:00",
+    "source_release_id": 494294230,
+    "source_tag": "v1.1.0",
+    "source_published_at": "2026-12-23T09:07:52Z",
+    "synced_at": "2026-12-23T13:12:51.122217+00:00",
     "assets": [
       {
-        "source_asset_id": 530299021,
-        "filename": "vadhod-apk-extractor-v1.0.2.apk",
-        "original_filename": "vadhod-apk-extractor-v1.0.2.apk",
-        "sha256": "5cd3211e0c0ba57a329bd89cfbfc5b1351eeda7300cd22b59661b131647ddf55",
-        "file_size": 3174012,
+        "source_asset_id": 926945302,
+        "filename": "vadhod-apk-extractor-v1.1.0.apk",
+        "original_filename": "vadhod-apk-extractor-v1.1.0.apk",
+        "sha256": "25f7465d75f3f340ce7780aacd9b307304b2e4588cc3959d9739d3435b081523",
+        "file_size": 3195112,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "com-vadhod-apkextractor-v1.0.2",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/com-vadhod-apkextractor-v1.0.2"
+    "mirror_release_tag": "com-vadhod-apkextractor-v1.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/com-vadhod-apkextractor-v1.1.0"
+  },
+  "adeona": {
+    "source_repository": "kaixuanjun/ADeona",
+    "source_release_id": 494557328,
+    "source_tag": "client-v1.5.3",
+    "source_published_at": "2026-12-23T12:34:35Z",
+    "synced_at": "2026-12-23T13:12:20.583772+00:00",
+    "assets": [
+      {
+        "source_asset_id": 927938002,
+        "filename": "ADeona-v1.5.3.apk",
+        "original_filename": "ADeona-v1.5.3.apk",
+        "sha256": "8b18da1724d041974a93b90f73e7bbc64b34c59d2bce420123d8527537fad256",
+        "file_size": 63864637,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "adeona-client-v1.5.3",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/adeona-client-v1.5.3"
   }
 }
