@@ -40399,5 +40399,352 @@
     ],
     "mirror_release_tag": "mordecai-ai-android-Mordecai_Engineering-latest",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/mordecai-ai-android-Mordecai_Engineering-latest"
+  },
+  "noxarterm": {
+    "source_repository": "XyrionMD/noxarterm",
+    "source_release_id": 495642771,
+    "source_tag": "v1.2.1",
+    "source_published_at": "2026-12-24T04:59:25Z",
+    "synced_at": "2026-12-24T05:45:01.218530+00:00",
+    "assets": [
+      {
+        "source_asset_id": 932436017,
+        "filename": "NoxarTerm-Remastered-v1.2.1.apk",
+        "original_filename": "NoxarTerm-Remastered-v1.2.1.apk",
+        "sha256": "26deae8c1d183418bb674e929c049dd80db2cbfb6e08b23591171db588cb7018",
+        "file_size": 34853105,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "noxarterm-v1.2.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/noxarterm-v1.2.1"
+  },
+  "vdex": {
+    "source_repository": "varifocal/Vdex",
+    "source_release_id": 493401349,
+    "source_tag": "v1.0-public",
+    "source_published_at": "2026-12-22T19:23:49Z",
+    "synced_at": "2026-12-24T05:45:10.909599+00:00",
+    "assets": [
+      {
+        "source_asset_id": 932280488,
+        "filename": "Vdex-arm64-release.apk",
+        "original_filename": "Vdex-arm64-release.apk",
+        "sha256": "fb004b1d35be643fdf7e71c1f03c15fca69ddc02474b450e07451a23c8c992fb",
+        "file_size": 36336872,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 927924888,
+        "filename": "VdexDisplay-universal-release.apk",
+        "original_filename": "VdexDisplay-universal-release.apk",
+        "sha256": "9875909b99f9cd45b10b5e2e9731c2a042016c316465254c4ce95492ca0b788f",
+        "file_size": 16410272,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "vdex-v1.0-public",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/vdex-v1.0-public"
+  },
+  "mesa": {
+    "source_repository": "Thamirakkurd/Mesa",
+    "source_release_id": 495270512,
+    "source_tag": "v8.4",
+    "source_published_at": "2026-12-23T21:41:20Z",
+    "synced_at": "2026-12-24T05:45:18.213187+00:00",
+    "assets": [
+      {
+        "source_asset_id": 930632775,
+        "filename": "mesa-arm64.apk",
+        "original_filename": "mesa-arm64.apk",
+        "sha256": "2f4c15c474b4a49b2732199ddeb027357bd311e549887660c80ef2fc0febe27d",
+        "file_size": 42844234,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "mesa-v8.4",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/mesa-v8.4"
+  },
+  "segap": {
+    "source_repository": "oshri-almog/SegAP",
+    "source_release_id": 495636626,
+    "source_tag": "v1.5",
+    "source_published_at": "2026-12-24T04:50:39Z",
+    "synced_at": "2026-12-24T05:45:22.832343+00:00",
+    "assets": [
+      {
+        "source_asset_id": 932405657,
+        "filename": "SegAP-1.5.apk",
+        "original_filename": "SegAP-1.5.apk",
+        "sha256": "340de8bbe39d866214ecd6795506a469d19ac442358fbbf2624066fc2ee9dfda",
+        "file_size": 3591158,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "segap-v1.5",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/segap-v1.5"
+  },
+  "chalaiden": {
+    "source_repository": "inj-src/chalaiden",
+    "source_release_id": 478223418,
+    "source_tag": "v0.3.3",
+    "source_published_at": "2026-12-11T13:22:56Z",
+    "synced_at": "2026-12-24T05:45:28.978612+00:00",
+    "assets": [
+      {
+        "source_asset_id": 865500330,
+        "filename": "chalaiden-0.3.3.apk",
+        "original_filename": "chalaiden-0.3.3.apk",
+        "sha256": "eaab8cc9eeb1bd2390c103ae5bd0dd2ce13e40aff34a0d42e8561be849aa4d70",
+        "file_size": 22339175,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "chalaiden-v0.3.3",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/chalaiden-v0.3.3"
+  },
+  "dex": {
+    "source_repository": "GT-Snix/DEX",
+    "source_release_id": 495666928,
+    "source_tag": "v0.4.0",
+    "source_published_at": "2026-12-24T05:28:24Z",
+    "synced_at": "2026-12-24T05:45:39.300586+00:00",
+    "assets": [
+      {
+        "source_asset_id": 932550372,
+        "filename": "DEX-0.4.0.apk",
+        "original_filename": "DEX-0.4.0.apk",
+        "sha256": "c5f6f647182c53d45e7d29c60a1e1d5ade14723a3ebf48dfa4862f1350e42491",
+        "file_size": 4308527,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "dex-v0.4.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/dex-v0.4.0"
+  },
+  "bilibili-innocent-lab": {
+    "source_repository": "jichuo1/Bilibili_Innocent_Lab",
+    "source_release_id": 490048672,
+    "source_tag": "v1.2.6",
+    "source_published_at": "2026-12-20T13:28:41Z",
+    "synced_at": "2026-12-24T05:45:44.323681+00:00",
+    "assets": [
+      {
+        "source_asset_id": 910802327,
+        "filename": "Bilibili_Innocent_Lab-v1.2.6-5b879af9.apk",
+        "original_filename": "Bilibili_Innocent_Lab-v1.2.6-5b879af9.apk",
+        "sha256": "2a692040d6b0d0292f8a867da990d2f057b541199965eb590853c073500164ef",
+        "file_size": 11327570,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "bilibili-innocent-lab-v1.2.6",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/bilibili-innocent-lab-v1.2.6"
+  },
+  "tsumugi": {
+    "source_repository": "koba-ai-apps/tsumugi",
+    "source_release_id": 495507918,
+    "source_tag": "v1.1.3",
+    "source_published_at": "2026-12-24T02:09:48Z",
+    "synced_at": "2026-12-24T05:45:48.522668+00:00",
+    "assets": [
+      {
+        "source_asset_id": 931762438,
+        "filename": "tsumugi-1.1.3.apk",
+        "original_filename": "tsumugi-1.1.3.apk",
+        "sha256": "ff56b2eb8f76be579041c86d2479222c4929cb19b166e55e7fbeb102a9ea3550",
+        "file_size": 3806741,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "tsumugi-v1.1.3",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tsumugi-v1.1.3"
+  },
+  "magpielite": {
+    "source_repository": "LvShu2009/MagpieLite",
+    "source_release_id": 494917550,
+    "source_tag": "v1.12.16",
+    "source_published_at": "2026-12-23T16:52:35Z",
+    "synced_at": "2026-12-24T05:46:11.831457+00:00",
+    "assets": [
+      {
+        "source_asset_id": 929238863,
+        "filename": "MagpieLite-slim.apk",
+        "original_filename": "MagpieLite-slim.apk",
+        "sha256": "54d20d5444be91f5da79fa52ea90f51918a61c1d4882011d77e730b3a0027a6c",
+        "file_size": 230347,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 929237805,
+        "filename": "MagpieLite.apk",
+        "original_filename": "MagpieLite.apk",
+        "sha256": "d7a30a3fcb205fb7f9aafba5807fe88817ef561431a16d95e149a0b842c2f72c",
+        "file_size": 49234987,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "magpielite-v1.12.16",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/magpielite-v1.12.16"
+  },
+  "hyperflow-releases": {
+    "source_repository": "dvt05/hyperflow-releases",
+    "source_release_id": 495677610,
+    "source_tag": "v2.20.1",
+    "source_published_at": "2026-12-24T05:42:02Z",
+    "synced_at": "2026-12-24T05:46:16.221041+00:00",
+    "assets": [
+      {
+        "source_asset_id": 932602964,
+        "filename": "HyperFlow-v2.20.1.apk",
+        "original_filename": "HyperFlow-v2.20.1.apk",
+        "sha256": "53f6cf5e99dda120180ca8663f9175f88cd548237953cb6d07bb46ae598d1b38",
+        "file_size": 2128465,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "hyperflow-releases-v2.20.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hyperflow-releases-v2.20.1"
+  },
+  "cool-launcher": {
+    "source_repository": "mohakindulkar/cool-launcher",
+    "source_release_id": 484551628,
+    "source_tag": "0.3.1",
+    "source_published_at": "2026-12-16T09:37:01Z",
+    "synced_at": "2026-12-24T05:46:20.939999+00:00",
+    "assets": [
+      {
+        "source_asset_id": 889713896,
+        "filename": "base.apk",
+        "original_filename": "base.apk",
+        "sha256": "cbc8587878f793125181c9a021f8cfd19484b2b2834cb29a5bfb5ded3c70425e",
+        "file_size": 3432869,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "cool-launcher-0.3.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cool-launcher-0.3.1"
+  },
+  "wystore": {
+    "source_repository": "wyrtensi/wystore",
+    "source_release_id": 495656870,
+    "source_tag": "v0.7.0",
+    "source_published_at": "2026-12-24T05:16:46Z",
+    "synced_at": "2026-12-24T05:46:50.924468+00:00",
+    "assets": [
+      {
+        "source_asset_id": 932505804,
+        "filename": "wystore-0.7.0.apk",
+        "original_filename": "wystore-0.7.0.apk",
+        "sha256": "aafd331888675894d671378a2dd22b36b5e1e7ec67d8c0d1b358ecf8b2935114",
+        "file_size": 36036545,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      },
+      {
+        "source_asset_id": 932505808,
+        "filename": "wystore.apk",
+        "original_filename": "wystore.apk",
+        "sha256": "aafd331888675894d671378a2dd22b36b5e1e7ec67d8c0d1b358ecf8b2935114",
+        "file_size": 36036545,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "wystore-v0.7.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/wystore-v0.7.0"
+  },
+  "falarmy": {
+    "source_repository": "sanjaymaniam/falarmy",
+    "source_release_id": 487458312,
+    "source_tag": "v0.1.2",
+    "source_published_at": "2026-12-18T06:02:22Z",
+    "synced_at": "2026-12-24T05:46:58.254574+00:00",
+    "assets": [
+      {
+        "source_asset_id": 899630561,
+        "filename": "falarmy-v0.1.2-release.apk",
+        "original_filename": "falarmy-v0.1.2-release.apk",
+        "sha256": "15f9e6bb16b9fb71684dd01101d68734e687d3cfc6567cf1f4fcc8943bf0866c",
+        "file_size": 46791009,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "falarmy-v0.1.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/falarmy-v0.1.2"
+  },
+  "ktvolte": {
+    "source_repository": "suhock/ktvolte",
+    "source_release_id": 495681665,
+    "source_tag": "v1.0.10",
+    "source_published_at": "2026-12-24T05:46:49Z",
+    "synced_at": "2026-12-24T05:47:03.878558+00:00",
+    "assets": [
+      {
+        "source_asset_id": 932620229,
+        "filename": "KtVolte-1.0.10.apk",
+        "original_filename": "KtVolte-1.0.10.apk",
+        "sha256": "2592bbbc298349f01d2bf28c7460a16c5cda59dfb927aa679d8b050e0c8e7f8d",
+        "file_size": 12153994,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "ktvolte-v1.0.10",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/ktvolte-v1.0.10"
+  },
+  "carmate": {
+    "source_repository": "wxwuming/CarMate",
+    "source_release_id": 495670112,
+    "source_tag": "v1.0.1",
+    "source_published_at": "2026-12-24T05:32:51Z",
+    "synced_at": "2026-12-24T05:47:08.566720+00:00",
+    "assets": [
+      {
+        "source_asset_id": 932565855,
+        "filename": "CarMate-1.0.1.apk",
+        "original_filename": "CarMate-1.0.1.apk",
+        "sha256": "385313462c7cd5e9687ac0bb3fbcc94acb5d61fcd6b6a36de5ddebbb187f761a",
+        "file_size": 11446682,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "carmate-v1.0.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/carmate-v1.0.1"
+  },
+  "perfoverlay": {
+    "source_repository": "Chan314212/PerfOverlay",
+    "source_release_id": 495675237,
+    "source_tag": "v1.4",
+    "source_published_at": "2026-12-24T05:38:54Z",
+    "synced_at": "2026-12-24T05:47:12.783318+00:00",
+    "assets": [
+      {
+        "source_asset_id": 932591089,
+        "filename": "PerfOverlay_v1.4.apk",
+        "original_filename": "PerfOverlay_v1.4.apk",
+        "sha256": "e4c507fbf4734401d95e4c88cabab2b9120a87539e6e90ca094b1085fd870b4d",
+        "file_size": 710164,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "perfoverlay-v1.4",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/perfoverlay-v1.4"
+  },
+  "voltrise": {
+    "source_repository": "zishuos-lab/Voltrise",
+    "source_release_id": 495668744,
+    "source_tag": "v1.16.0",
+    "source_published_at": "2026-12-24T05:30:38Z",
+    "synced_at": "2026-12-24T05:47:22.001454+00:00",
+    "assets": [
+      {
+        "source_asset_id": 932558638,
+        "filename": "Voltrise-1.16.0.apk",
+        "original_filename": "Voltrise-1.16.0.apk",
+        "sha256": "ab1b5eac461ff5d464e533797b614d252ad29a6ef7da2bd487c3646297952596",
+        "file_size": 3968707,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "voltrise-v1.16.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/voltrise-v1.16.0"
   }
 }
