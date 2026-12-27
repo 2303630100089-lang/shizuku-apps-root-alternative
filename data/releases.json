@@ -42756,5 +42756,382 @@
     ],
     "mirror_release_tag": "hyper120-v5.3.2",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hyper120-v5.3.2"
+  },
+  "reroute": {
+    "source_repository": "lkeen553A/reroute",
+    "source_release_id": 499613496,
+    "source_tag": "v1.0.4",
+    "source_published_at": "2026-12-27T14:01:16Z",
+    "synced_at": "2026-12-27T17:57:38.062711+00:00",
+    "assets": [
+      {
+        "source_asset_id": 952545529,
+        "filename": "Reroute_Lite_v1.0.4_release.apk",
+        "original_filename": "Reroute_Lite_v1.0.4_release.apk",
+        "sha256": "8169f771ee4ebe97fae57b629ce2bdef651c14b34d3c527a00c16778218dee67",
+        "file_size": 711302,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 952545531,
+        "filename": "Reroute_v1.0.4_release.apk",
+        "original_filename": "Reroute_v1.0.4_release.apk",
+        "sha256": "e3e8f79d21b3edd2cc1350841193ec36dd2bed84caea1a0202f5a2102f25549e",
+        "file_size": 14075003,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "reroute-v1.0.4",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/reroute-v1.0.4"
+  },
+  "hollowdroid": {
+    "source_repository": "iArshman/hollowdroid",
+    "source_release_id": 499505325,
+    "source_tag": "v3.1.0",
+    "source_published_at": "2026-12-27T12:02:40Z",
+    "synced_at": "2026-12-27T17:57:43.641964+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953596311,
+        "filename": "HollowDroid.apk",
+        "original_filename": "HollowDroid.apk",
+        "sha256": "b493831559d38c441e14a923e311a8018e0da791bc43f8c4fc5df45da0df6631",
+        "file_size": 9893127,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "hollowdroid-v3.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hollowdroid-v3.1.0"
+  },
+  "line-ai-reply": {
+    "source_repository": "steve19860004/line-ai-reply",
+    "source_release_id": 499840342,
+    "source_tag": "build-52",
+    "source_published_at": "2026-12-27T17:55:45Z",
+    "synced_at": "2026-12-27T17:58:11.250977+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953623871,
+        "filename": "LineAiReply-build52.apk",
+        "original_filename": "LineAiReply-build52.apk",
+        "sha256": "161b6b9e20662a9a8cfcdfd569bf4a8fa9b87c9b4b3e5c420c297293a7cdd13c",
+        "file_size": 50857554,
+        "architecture": "arm64-v8a, x86_64"
+      },
+      {
+        "source_asset_id": 953623872,
+        "filename": "LineAiReply.apk",
+        "original_filename": "LineAiReply.apk",
+        "sha256": "161b6b9e20662a9a8cfcdfd569bf4a8fa9b87c9b4b3e5c420c297293a7cdd13c",
+        "file_size": 50857554,
+        "architecture": "arm64-v8a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "line-ai-reply-build-52",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/line-ai-reply-build-52"
+  },
+  "dirtyvivo": {
+    "source_repository": "SuTeCH007/DirtyVivo",
+    "source_release_id": 499280556,
+    "source_tag": "v1.2.5",
+    "source_published_at": "2026-12-27T07:14:50Z",
+    "synced_at": "2026-12-27T17:58:15.697597+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953549055,
+        "filename": "DirtyVivo-v1.2.5.apk",
+        "original_filename": "DirtyVivo-v1.2.5.apk",
+        "sha256": "b56a8d2eed3d124e707e3fe7ea38348ee671251bbb12a09ccb13af222782b6c0",
+        "file_size": 3727680,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "dirtyvivo-v1.2.5",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/dirtyvivo-v1.2.5"
+  },
+  "galaxy5gsuite": {
+    "source_repository": "algospider/Galaxy5GSuite",
+    "source_release_id": 499805877,
+    "source_tag": "v2.0.1",
+    "source_published_at": "2026-12-27T17:19:18Z",
+    "synced_at": "2026-12-27T17:58:21.048310+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953459202,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "3e4e0e43447e92fa1b7e9bfbbb10be01e4e3cdd6e7f5c5d255bebdcd6c434850",
+        "file_size": 20502819,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "galaxy5gsuite-v2.0.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/galaxy5gsuite-v2.0.1"
+  },
+  "androvanta": {
+    "source_repository": "D1spell-tech/androvanta",
+    "source_release_id": 499808408,
+    "source_tag": "v0.1.0+54",
+    "source_published_at": "2026-12-27T17:21:25Z",
+    "synced_at": "2026-12-27T17:58:26.267834+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953471467,
+        "filename": "AndroVanta.apk",
+        "original_filename": "AndroVanta.apk",
+        "sha256": "87a97331a69bae587ca6f982e7aed290c7ee858828736485004f29ce286a45c0",
+        "file_size": 1261896,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "androvanta-v0.1.0-54",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/androvanta-v0.1.0-54"
+  },
+  "retroidpocketduosecondscreenstatusbar": {
+    "source_repository": "aziib/RetroidPocketDuoSecondScreenStatusBar",
+    "source_release_id": 499793541,
+    "source_tag": "v2.1.0",
+    "source_published_at": "2026-12-27T17:05:35Z",
+    "synced_at": "2026-12-27T17:58:30.815590+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953401951,
+        "filename": "RP-Duo-Sec-StatusBar-v2.1.0.apk",
+        "original_filename": "RP-Duo-Sec-StatusBar-v2.1.0.apk",
+        "sha256": "7260fa1add77cb2cb6db53adc8ef0c7304813bba1cbc12c528bb04a89d2b9f57",
+        "file_size": 7580386,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "retroidpocketduosecondscreenstatusbar-v2.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/retroidpocketduosecondscreenstatusbar-v2.1.0"
+  },
+  "tuxuncharge": {
+    "source_repository": "liyuzhou79-star/TuxunCharge",
+    "source_release_id": 499831227,
+    "source_tag": "v0.3.0",
+    "source_published_at": "2026-12-27T17:45:49Z",
+    "synced_at": "2026-12-27T17:58:36.855148+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953580660,
+        "filename": "TuxunCharge-v0.3.0.apk",
+        "original_filename": "TuxunCharge-v0.3.0.apk",
+        "sha256": "eeea8797a1e139a9b8cb07f41670d1d3fecf03e0b62bfc6fbdc22edb12672ac0",
+        "file_size": 1806501,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "tuxuncharge-v0.3.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tuxuncharge-v0.3.0"
+  },
+  "zoe-releases": {
+    "source_repository": "LuTekOps/zoe-releases",
+    "source_release_id": 499825596,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-27T17:40:20Z",
+    "synced_at": "2026-12-27T17:59:00.919511+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953554042,
+        "filename": "Zoe-1.0.0-release.apk",
+        "original_filename": "Zoe-1.0.0-release.apk",
+        "sha256": "b5282285aacef09df6df04bd112ba5fe9148229a99046b081cbac8b4e2708ebf",
+        "file_size": 91785048,
+        "architecture": "arm64-v8a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "zoe-releases-v1.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/zoe-releases-v1.0.0"
+  },
+  "island-bar": {
+    "source_repository": "vn-24k/island-bar",
+    "source_release_id": 499765372,
+    "source_tag": "acesso-v1.1.0",
+    "source_published_at": "2026-12-27T16:37:07Z",
+    "synced_at": "2026-12-27T17:59:04.581708+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953268050,
+        "filename": "Island-Acesso-1.1.apk",
+        "original_filename": "Island-Acesso-1.1.apk",
+        "sha256": "d42df17dad89b9ddc51d620aa1f2f74932f61de24c620c95a51f45211d2e68bd",
+        "file_size": 809632,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "island-bar-acesso-v1.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/island-bar-acesso-v1.1.0"
+  },
+  "n3k0-voice-changer": {
+    "source_repository": "N3K0CH1/n3k0-voice-changer",
+    "source_release_id": 499451086,
+    "source_tag": "v6.0.0",
+    "source_published_at": "2026-12-27T10:57:42Z",
+    "synced_at": "2026-12-27T17:59:11.185287+00:00",
+    "assets": [
+      {
+        "source_asset_id": 951815017,
+        "filename": "n3k0-voice-changer-6.0.0-android-arm64.apk",
+        "original_filename": "n3k0-voice-changer-6.0.0-android-arm64.apk",
+        "sha256": "4b1c78f5a2a37ca3d877253b8577555f2e718f7bc58b17b080e7ba9e692e25cf",
+        "file_size": 20949711,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "n3k0-voice-changer-v6.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/n3k0-voice-changer-v6.0.0"
+  },
+  "otozuku": {
+    "source_repository": "Clover-cmd/Otozuku",
+    "source_release_id": 499423806,
+    "source_tag": "v0.2.1",
+    "source_published_at": "2026-12-27T10:24:26Z",
+    "synced_at": "2026-12-27T17:59:14.882956+00:00",
+    "assets": [
+      {
+        "source_asset_id": 951619076,
+        "filename": "otozuku-v0.2.1.apk",
+        "original_filename": "otozuku-v0.2.1.apk",
+        "sha256": "22e5d01d6d40cb3d567bf166bd7c18bf0ad7ba10a33d1e2a9f5284cd79677406",
+        "file_size": 2596933,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "otozuku-v0.2.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/otozuku-v0.2.1"
+  },
+  "muse-ambient": {
+    "source_repository": "jonathancruzate/muse-ambient",
+    "source_release_id": 498099045,
+    "source_tag": "v0.7.0",
+    "source_published_at": "2026-12-26T06:02:27Z",
+    "synced_at": "2026-12-27T17:59:18.614908+00:00",
+    "assets": [
+      {
+        "source_asset_id": 944784524,
+        "filename": "Muse-Ambient-0.7.0.apk",
+        "original_filename": "Muse-Ambient-0.7.0.apk",
+        "sha256": "2cb18b3e32af04973aa96198b7397c08008f502ca12aeb1cd40dc4bfac6d5ebf",
+        "file_size": 1707071,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "muse-ambient-v0.7.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/muse-ambient-v0.7.0"
+  },
+  "earalarm": {
+    "source_repository": "Ab5inthe/earalarm",
+    "source_release_id": 499825323,
+    "source_tag": "v1.0",
+    "source_published_at": "2026-12-27T17:39:45Z",
+    "synced_at": "2026-12-27T17:59:22.364785+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953552887,
+        "filename": "earalarm.apk",
+        "original_filename": "earalarm.apk",
+        "sha256": "ac4346fd99cf8df32912a014a5f6194d36d2022afbe8f4ca78ebb4e4d10f61b8",
+        "file_size": 3335419,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "earalarm-v1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/earalarm-v1.0"
+  },
+  "mossterm": {
+    "source_repository": "ThreeBody6666/mossterm",
+    "source_release_id": 499840936,
+    "source_tag": "v0.9.4",
+    "source_published_at": "2026-12-27T17:56:28Z",
+    "synced_at": "2026-12-27T17:59:26.344924+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953626625,
+        "filename": "MossTerm-0.9.4-lite.apk",
+        "original_filename": "MossTerm-0.9.4-lite.apk",
+        "sha256": "fcc14b378c1a7dbc5d1876a4c52285653804be156ab35fb981ba08a1748d372a",
+        "file_size": 4534269,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "mossterm-v0.9.4",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/mossterm-v0.9.4"
+  },
+  "tsuyu-check": {
+    "source_repository": "HyperCriSiS/Tsuyu-Check",
+    "source_release_id": 499764852,
+    "source_tag": "v1.0.1",
+    "source_published_at": "2026-12-27T16:36:33Z",
+    "synced_at": "2026-12-27T17:59:30.206694+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953265391,
+        "filename": "Tsuyu-Check-1.0.1.apk",
+        "original_filename": "Tsuyu-Check-1.0.1.apk",
+        "sha256": "2ebf33dfd1a1576a9bdb58e7a5cab75521feaa2ad9da64d1708bb950f3e5ff70",
+        "file_size": 870328,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "tsuyu-check-v1.0.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tsuyu-check-v1.0.1"
+  },
+  "hyperos-viethoa": {
+    "source_repository": "PhamTriHien/HyperOS-VietHoa",
+    "source_release_id": 499812862,
+    "source_tag": "v1.0.2",
+    "source_published_at": "2026-12-27T17:26:12Z",
+    "synced_at": "2026-12-27T17:59:36.447637+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953494611,
+        "filename": "HyperOS_VietHoa_Mi-v1.0.2-arm64.apk",
+        "original_filename": "HyperOS_VietHoa_Mi-v1.0.2-arm64.apk",
+        "sha256": "219ddf20318ae1444fa0d71e7c136b3005682475db6a54e1b200fd3531b4ce7c",
+        "file_size": 7500405,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "hyperos-viethoa-v1.0.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hyperos-viethoa-v1.0.2"
+  },
+  "privatealbum": {
+    "source_repository": "helloklf/PrivateAlbum",
+    "source_release_id": 499809172,
+    "source_tag": "1.0.0",
+    "source_published_at": "2026-12-27T17:24:47Z",
+    "synced_at": "2026-12-27T17:59:47.651295+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953474673,
+        "filename": "cangtu-1.0.0-release.apk",
+        "original_filename": "cangtu-1.0.0-release.apk",
+        "sha256": "a1c9836fc41d3ae4d5409635d440e6d3e28bd6c1687d329d767afe2eed7ad8ff",
+        "file_size": 97753981,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "privatealbum-1.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/privatealbum-1.0.0"
+  },
+  "rustycache": {
+    "source_repository": "theggsrepo/rustycache",
+    "source_release_id": 499745673,
+    "source_tag": "v1.0.1",
+    "source_published_at": "2026-12-27T16:17:26Z",
+    "synced_at": "2026-12-27T17:59:52.348749+00:00",
+    "assets": [
+      {
+        "source_asset_id": 953173593,
+        "filename": "rustycache-1.0.1-android-arm64.apk",
+        "original_filename": "rustycache-1.0.1-android-arm64.apk",
+        "sha256": "37cd047aad496a6025424e993d43b4c03e0ff3a6eb0f6b3f3c61e0919cc4e7fa",
+        "file_size": 3916709,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "rustycache-v1.0.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/rustycache-v1.0.1"
   }
 }
