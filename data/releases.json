@@ -43390,5 +43390,383 @@
     ],
     "mirror_release_tag": "key-change-0.4.0",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/key-change-0.4.0"
+  },
+  "ytdlnis": {
+    "source_repository": "deniscerri/ytdlnis",
+    "source_release_id": 497208725,
+    "source_tag": "v1.9.2",
+    "source_published_at": "2026-12-25T10:38:24Z",
+    "synced_at": "2026-12-28T22:17:32.404075+00:00",
+    "assets": [
+      {
+        "source_asset_id": 940009780,
+        "filename": "YTDLnis-1.9.2-arm64-v8a-release-github.apk",
+        "original_filename": "YTDLnis-1.9.2-arm64-v8a-release-github.apk",
+        "sha256": "251362f5e49b38d9f8f8a6d492cf164a056db217a8c40c70c775d4c96d6d3af2",
+        "file_size": 71319098,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 940012031,
+        "filename": "YTDLnis-1.9.2-armeabi-v7a-release-github.apk",
+        "original_filename": "YTDLnis-1.9.2-armeabi-v7a-release-github.apk",
+        "sha256": "d56e452412355251f7f237da16b46f3482bf44d476d10b9dcac36425d45ab917",
+        "file_size": 59396287,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 940022334,
+        "filename": "YTDLnis-1.9.2-fdroid-arm64-v8a-release.apk",
+        "original_filename": "YTDLnis-1.9.2-fdroid-arm64-v8a-release.apk",
+        "sha256": "a876194fe75c1295c988b97241c6769ca223cfb34f1212fd40e31aa95d3f8205",
+        "file_size": 71319146,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 940023736,
+        "filename": "YTDLnis-1.9.2-fdroid-armeabi-v7a-release.apk",
+        "original_filename": "YTDLnis-1.9.2-fdroid-armeabi-v7a-release.apk",
+        "sha256": "cc3edfeb5ca11bd9b53a93ceaa76a25962eb9f9abfa80796739221c22007dfd5",
+        "file_size": 59396335,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 940026959,
+        "filename": "YTDLnis-1.9.2-fdroid-x86-release.apk",
+        "original_filename": "YTDLnis-1.9.2-fdroid-x86-release.apk",
+        "sha256": "d6a019d956bdd12fd70b45fcd4ed9d9aafbf5e7b061c5e6a90661472cc618244",
+        "file_size": 63236049,
+        "architecture": "x86"
+      },
+      {
+        "source_asset_id": 940024892,
+        "filename": "YTDLnis-1.9.2-fdroid-x86_64-release.apk",
+        "original_filename": "YTDLnis-1.9.2-fdroid-x86_64-release.apk",
+        "sha256": "e37fb8887df7fe5cf327a05e5a6ab11a69c0a14cae7b50b36807e770be1c506b",
+        "file_size": 67826936,
+        "architecture": "x86_64"
+      },
+      {
+        "source_asset_id": 940028437,
+        "filename": "YTDLnis-1.9.2-izzy-arm64-v8a-release.apk",
+        "original_filename": "YTDLnis-1.9.2-izzy-arm64-v8a-release.apk",
+        "sha256": "fc8f3a93923eccea164cd492cd6c728d2e172843e2c0afcca0589f57274ce73e",
+        "file_size": 50718274,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 940013282,
+        "filename": "YTDLnis-1.9.2-universal-release-github.apk",
+        "original_filename": "YTDLnis-1.9.2-universal-release-github.apk",
+        "sha256": "bdf234cb4c64caec97ec77f68276f800e40f102d2956467284d947d4fde04184",
+        "file_size": 220654682,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      },
+      {
+        "source_asset_id": 940020399,
+        "filename": "YTDLnis-1.9.2-x86-release-github.apk",
+        "original_filename": "YTDLnis-1.9.2-x86-release-github.apk",
+        "sha256": "5e0526d9497c90cb5494530f6b1dc3b766087e26d3688ddef7215726272616f7",
+        "file_size": 63236001,
+        "architecture": "x86"
+      },
+      {
+        "source_asset_id": 940018840,
+        "filename": "YTDLnis-1.9.2-x86_64-release-github.apk",
+        "original_filename": "YTDLnis-1.9.2-x86_64-release-github.apk",
+        "sha256": "d71a7b030f53d19e0bfa98e487c0d01bb560d623d58943ccb60ebd021a316a55",
+        "file_size": 67826888,
+        "architecture": "x86_64"
+      }
+    ],
+    "mirror_release_tag": "ytdlnis-v1.9.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/ytdlnis-v1.9.2"
+  },
+  "monsterhalo": {
+    "source_repository": "IQOO13-daiyanren/MonsterHalo",
+    "source_release_id": 501519003,
+    "source_tag": "v28.0.2",
+    "source_published_at": "2026-12-28T21:48:45Z",
+    "synced_at": "2026-12-28T22:17:36.340708+00:00",
+    "assets": [
+      {
+        "source_asset_id": 961073014,
+        "filename": "HaloControlPub.apk",
+        "original_filename": "HaloControlPub.apk",
+        "sha256": "9f64d4d8d9afaefc9babe7a7af1561417d43103486e9eb161fff0b55ac539dec",
+        "file_size": 1341717,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "monsterhalo-v28.0.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/monsterhalo-v28.0.2"
+  },
+  "roadtrip": {
+    "source_repository": "jameslovallo/RoadTrip",
+    "source_release_id": 501521715,
+    "source_tag": "v1.0.1",
+    "source_published_at": "2026-12-28T21:51:34Z",
+    "synced_at": "2026-12-28T22:17:41.772330+00:00",
+    "assets": [
+      {
+        "source_asset_id": 961084472,
+        "filename": "RoadTrip-1.0.1.apk",
+        "original_filename": "RoadTrip-1.0.1.apk",
+        "sha256": "230f5a9278995ddb3f2fa0f1f870a997be807c28b985f856f919de19bff9c558",
+        "file_size": 28529998,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "roadtrip-v1.0.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/roadtrip-v1.0.1"
+  },
+  "appplus": {
+    "source_repository": "meextron-glitch/AppPlus",
+    "source_release_id": 501524462,
+    "source_tag": "v5.0",
+    "source_published_at": "2026-12-28T21:54:37Z",
+    "synced_at": "2026-12-28T22:17:46.208305+00:00",
+    "assets": [
+      {
+        "source_asset_id": 961096184,
+        "filename": "AppPlus_v5.0.apk",
+        "original_filename": "AppPlus_v5.0.apk",
+        "sha256": "3a56b7c5ab550364d2639d68fcebeb3d895bfd8d0d1ece9a82372e72a312437e",
+        "file_size": 4008100,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "appplus-v5.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/appplus-v5.0"
+  },
+  "icode": {
+    "source_repository": "itzmejanak/iCode",
+    "source_release_id": 501536882,
+    "source_tag": "v1.3.0",
+    "source_published_at": "2026-12-28T22:06:11Z",
+    "synced_at": "2026-12-28T22:17:51.084235+00:00",
+    "assets": [
+      {
+        "source_asset_id": 961143984,
+        "filename": "iCode-1.3.0-arm64-v8a.apk",
+        "original_filename": "iCode-1.3.0-arm64-v8a.apk",
+        "sha256": "d0d1d259385e87801c1b49eb36ed0a46aeb24b8bb60ed1bca35565131978c52d",
+        "file_size": 33960601,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "icode-v1.3.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/icode-v1.3.0"
+  },
+  "vyspot": {
+    "source_repository": "vyto4ka/vyspot",
+    "source_release_id": 501523196,
+    "source_tag": "v0.0.3",
+    "source_published_at": "2026-12-28T21:53:11Z",
+    "synced_at": "2026-12-28T22:18:29.317589+00:00",
+    "assets": [
+      {
+        "source_asset_id": 961090440,
+        "filename": "vyspot-0.0.3-arm64-v8a.apk",
+        "original_filename": "vyspot-0.0.3-arm64-v8a.apk",
+        "sha256": "f9f1e3b851f75ebceca0fc3ecba08e7d873d49e67ccb3d643742ff41f0e915f3",
+        "file_size": 30607583,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 961090438,
+        "filename": "vyspot-0.0.3-armeabi-v7a.apk",
+        "original_filename": "vyspot-0.0.3-armeabi-v7a.apk",
+        "sha256": "88a79f97cd3ddb01444488a9e858a1037d8b742c4e0ac8fcf781dfe2a3c17fdf",
+        "file_size": 29964659,
+        "architecture": "armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "vyspot-v0.0.3",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/vyspot-v0.0.3"
+  },
+  "aethermusic": {
+    "source_repository": "AradGangster1/AetherMusic",
+    "source_release_id": 501463342,
+    "source_tag": "v2.9.9",
+    "source_published_at": "2026-12-28T20:55:35Z",
+    "synced_at": "2026-12-28T22:18:47.337297+00:00",
+    "assets": [
+      {
+        "source_asset_id": 960839878,
+        "filename": "AetherMusic-v2.9.9-arm64-v8a-release.apk",
+        "original_filename": "AetherMusic-v2.9.9-arm64-v8a-release.apk",
+        "sha256": "da0ab5138ef61359d6c774434ff1cb2d7bcfbe09840058eafcb6d221df204942",
+        "file_size": 2947914,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 960839879,
+        "filename": "AetherMusic-v2.9.9-armeabi-v7a-release.apk",
+        "original_filename": "AetherMusic-v2.9.9-armeabi-v7a-release.apk",
+        "sha256": "83b6b791a8ec8cf8efe4d15631837079bfd8492bcee4b945619ebf944c8e1579",
+        "file_size": 2945222,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 960839873,
+        "filename": "AetherMusic-v2.9.9-universal-release.apk",
+        "original_filename": "AetherMusic-v2.9.9-universal-release.apk",
+        "sha256": "8ec2a98ba6d06b3db319465d66583cc5b1d2a7da0f42be43daa4f62166d471da",
+        "file_size": 3045850,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      },
+      {
+        "source_asset_id": 960839877,
+        "filename": "AetherMusic-v2.9.9-x86-release.apk",
+        "original_filename": "AetherMusic-v2.9.9-x86-release.apk",
+        "sha256": "7118e15613b8cdcf49992cecc93246ce3077b11993cd30cc2e34ce7bf1104967",
+        "file_size": 2945938,
+        "architecture": "x86"
+      },
+      {
+        "source_asset_id": 960839875,
+        "filename": "AetherMusic-v2.9.9-x86_64-release.apk",
+        "original_filename": "AetherMusic-v2.9.9-x86_64-release.apk",
+        "sha256": "cb35f8424d2aa134f57baab6f544941911b2adef6823c10e90566354307f260c",
+        "file_size": 2947020,
+        "architecture": "x86_64"
+      }
+    ],
+    "mirror_release_tag": "aethermusic-v2.9.9",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/aethermusic-v2.9.9"
+  },
+  "p26-touchsuite": {
+    "source_repository": "dexxa057/p26-touchsuite",
+    "source_release_id": 501464147,
+    "source_tag": "v3.7.10",
+    "source_published_at": "2026-12-28T20:56:13Z",
+    "synced_at": "2026-12-28T22:19:29.435911+00:00",
+    "assets": [
+      {
+        "source_asset_id": 960842869,
+        "filename": "P26TouchSuite.apk",
+        "original_filename": "P26TouchSuite.apk",
+        "sha256": "c340be1fe3a2a8a43c22bc005cff23ce3d2f61e91d41d4767541131f048d389a",
+        "file_size": 39821144,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "p26-touchsuite-v3.7.10",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/p26-touchsuite-v3.7.10"
+  },
+  "acid-flash-apk": {
+    "source_repository": "waldwmar/ACID-FLASH-apk",
+    "source_release_id": 501126211,
+    "source_tag": "v0.3.0",
+    "source_published_at": "2026-12-28T16:09:51Z",
+    "synced_at": "2026-12-28T22:19:34.203459+00:00",
+    "assets": [
+      {
+        "source_asset_id": 959476145,
+        "filename": "ACID-FLASH-0.3.0.apk",
+        "original_filename": "ACID-FLASH-0.3.0.apk",
+        "sha256": "e4aa893ebbd22cdcb96d2a847ad9cfc052367ae266f562ca0bbfa5c425f95388",
+        "file_size": 5390233,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "acid-flash-apk-v0.3.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/acid-flash-apk-v0.3.0"
+  },
+  "buds-autoswitch": {
+    "source_repository": "kandrusyak/buds-autoswitch",
+    "source_release_id": 501535962,
+    "source_tag": "v1.1.0",
+    "source_published_at": "2026-12-28T22:05:12Z",
+    "synced_at": "2026-12-28T22:19:37.918465+00:00",
+    "assets": [
+      {
+        "source_asset_id": 961140143,
+        "filename": "BudsAutoSwitch-1.1.0.apk",
+        "original_filename": "BudsAutoSwitch-1.1.0.apk",
+        "sha256": "c2032f3185ad09489d18d88c5683d17a783b110d9befaaa8cd70de0fbafc9eec",
+        "file_size": 189319,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "buds-autoswitch-v1.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/buds-autoswitch-v1.1.0"
+  },
+  "honortoolbox": {
+    "source_repository": "savsir/HonorToolbox",
+    "source_release_id": 501232195,
+    "source_tag": "1.0.1",
+    "source_published_at": "2026-12-28T17:36:39Z",
+    "synced_at": "2026-12-28T22:19:41.794274+00:00",
+    "assets": [
+      {
+        "source_asset_id": 959902633,
+        "filename": "HonorToolbox-1.0.1.apk",
+        "original_filename": "HonorToolbox-1.0.1.apk",
+        "sha256": "10c097965b0cb398a8698c88f1b9acc9b4056a404d42e005c7d0c775087547a8",
+        "file_size": 2374622,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "honortoolbox-1.0.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/honortoolbox-1.0.1"
+  },
+  "samboot": {
+    "source_repository": "meextron-glitch/SamBoot",
+    "source_release_id": 501451037,
+    "source_tag": "v1.1",
+    "source_published_at": "2026-12-28T20:46:03Z",
+    "synced_at": "2026-12-28T22:19:45.691542+00:00",
+    "assets": [
+      {
+        "source_asset_id": 960793739,
+        "filename": "SamBoot_v1.1.apk",
+        "original_filename": "SamBoot_v1.1.apk",
+        "sha256": "c10e9096b14335d11cd127689ff6c1856f70f8d87966620a2f36925a9c4b8ac6",
+        "file_size": 4713145,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "samboot-v1.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/samboot-v1.1"
+  },
+  "ezscreenshot": {
+    "source_repository": "SilverShadow321/EZScreenShot",
+    "source_release_id": 501538984,
+    "source_tag": "ez-v0.2.1",
+    "source_published_at": "2026-12-28T22:08:19Z",
+    "synced_at": "2026-12-28T22:19:50.976966+00:00",
+    "assets": [
+      {
+        "source_asset_id": 961152711,
+        "filename": "EZScreenShot-0.2.1.apk",
+        "original_filename": "EZScreenShot-0.2.1.apk",
+        "sha256": "e904c4085fcf3f5c486f3c1b0cd5b97a8f7ea0ce36076b5fef82093a964998ce",
+        "file_size": 22851290,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "ezscreenshot-ez-v0.2.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/ezscreenshot-ez-v0.2.1"
+  },
+  "updatecockpit": {
+    "source_repository": "schinfo/UpdateCockpit",
+    "source_release_id": 501541059,
+    "source_tag": "v1.35.2",
+    "source_published_at": "2026-12-28T22:10:20Z",
+    "synced_at": "2026-12-28T22:19:54.405995+00:00",
+    "assets": [
+      {
+        "source_asset_id": 961162637,
+        "filename": "UpdateCockpit-137.apk",
+        "original_filename": "UpdateCockpit-137.apk",
+        "sha256": "12077f57ade911306ffba55f4be0e220677295c48d96f4876c6d8689a683e827",
+        "file_size": 100344,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "updatecockpit-v1.35.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/updatecockpit-v1.35.2"
   }
 }
