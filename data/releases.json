@@ -44075,5 +44075,373 @@
     ],
     "mirror_release_tag": "dexpro-v2.0.4",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/dexpro-v2.0.4"
+  },
+  "lunac": {
+    "source_repository": "chrisquinta/LunaC",
+    "source_release_id": 501760245,
+    "source_tag": "v1.0.2",
+    "source_published_at": "2026-12-29T02:24:12Z",
+    "synced_at": "2026-12-29T06:49:35.237335+00:00",
+    "assets": [
+      {
+        "source_asset_id": 962245688,
+        "filename": "LunaC-Blink.apk",
+        "original_filename": "LunaC-Blink.apk",
+        "sha256": "32e40050738465ad6305f52249953a411acbcaee5b89fe7d89ba0db77be2d559",
+        "file_size": 7148506,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 962245690,
+        "filename": "LunaC-Debloat.apk",
+        "original_filename": "LunaC-Debloat.apk",
+        "sha256": "d63d0c37224b83a93308b678d4ce23e917367e2769410b636cbb6e54f5b53fa8",
+        "file_size": 53800,
+        "architecture": "unknown"
+      },
+      {
+        "source_asset_id": 962245680,
+        "filename": "LunaC-DSP.apk",
+        "original_filename": "LunaC-DSP.apk",
+        "sha256": "28024b4a140ea727941a24f14fbeeb2c208cbef00ecf70f4cc210306e8cb4506",
+        "file_size": 66997690,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      },
+      {
+        "source_asset_id": 962245691,
+        "filename": "LunaC-Mirror.apk",
+        "original_filename": "LunaC-Mirror.apk",
+        "sha256": "7ec4b8bd2d55388721fa66798cd084bd3a23de102c88a75411bec74c3b59b215",
+        "file_size": 10761683,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 962245763,
+        "filename": "LunaC-TV.apk",
+        "original_filename": "LunaC-TV.apk",
+        "sha256": "72a06e42489d1e9630e9d40dc71154788b91bd4ecded534d1856f31ff6bf7aa9",
+        "file_size": 9599919,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "lunac-v1.0.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/lunac-v1.0.2"
+  },
+  "xemcp": {
+    "source_repository": "MineACEx/XeMCP",
+    "source_release_id": 501230090,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-28T17:38:39Z",
+    "synced_at": "2026-12-29T06:49:52.508802+00:00",
+    "assets": [
+      {
+        "source_asset_id": 962507047,
+        "filename": "XeMCP-Release.apk",
+        "original_filename": "XeMCP-Release.apk",
+        "sha256": "90c5c41e954c59d696866f936a38c9b077aa4152cf946210d3d4233a281a32b4",
+        "file_size": 57806097,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "xemcp-v1.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/xemcp-v1.0.0"
+  },
+  "dsh-lite-android": {
+    "source_repository": "MaizioO123/dsh-lite-android",
+    "source_release_id": 501969093,
+    "source_tag": "v0.8.0",
+    "source_published_at": "2026-12-29T06:36:09Z",
+    "synced_at": "2026-12-29T06:50:45.794873+00:00",
+    "assets": [
+      {
+        "source_asset_id": 963315119,
+        "filename": "DSH-Lite-0.8.0-arm64.apk",
+        "original_filename": "DSH-Lite-0.8.0-arm64.apk",
+        "sha256": "8b394cf6933b5aef5d0465131a52e23dba6a2939b171f2d90d808f9fe34d34ba",
+        "file_size": 196487015,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 963315121,
+        "filename": "DSH-Lite-0.8.0-x86_64.apk",
+        "original_filename": "DSH-Lite-0.8.0-x86_64.apk",
+        "sha256": "93772322a2f78a513343c03277b5c34d13a9c964743871f02a645fe4260c7375",
+        "file_size": 205554586,
+        "architecture": "x86_64"
+      }
+    ],
+    "mirror_release_tag": "dsh-lite-android-v0.8.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/dsh-lite-android-v0.8.0"
+  },
+  "sgmusic": {
+    "source_repository": "vgmr-99/sgmusic",
+    "source_release_id": 500665832,
+    "source_tag": "v1.6.9",
+    "source_published_at": "2026-12-28T10:07:50Z",
+    "synced_at": "2026-12-29T06:50:59.960016+00:00",
+    "assets": [
+      {
+        "source_asset_id": 957649020,
+        "filename": "Timbre-1.6.9-arm64-v8a.apk",
+        "original_filename": "Timbre-1.6.9-arm64-v8a.apk",
+        "sha256": "06357e83a37f2a385f605bc9dca476b98a642de4b59276b4611650717fdca25a",
+        "file_size": 17054893,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 957649012,
+        "filename": "Timbre-1.6.9-armeabi-v7a.apk",
+        "original_filename": "Timbre-1.6.9-armeabi-v7a.apk",
+        "sha256": "7be97f804575c4a0c261e0d5a192f5de0bfe3a2786bd307e2519bf977f28457c",
+        "file_size": 16458121,
+        "architecture": "armeabi-v7a"
+      },
+      {
+        "source_asset_id": 957648997,
+        "filename": "Timbre-1.6.9-x86.apk",
+        "original_filename": "Timbre-1.6.9-x86.apk",
+        "sha256": "470fe39279b82f639e531b776713048214d519c75a3fe84e14e86cfa53967fca",
+        "file_size": 16863417,
+        "architecture": "x86"
+      },
+      {
+        "source_asset_id": 957649004,
+        "filename": "Timbre-1.6.9-x86_64.apk",
+        "original_filename": "Timbre-1.6.9-x86_64.apk",
+        "sha256": "caa5ccee5ee60ccc2eed7afb15ea910319905050d700a00ded5a223355d261d3",
+        "file_size": 16796878,
+        "architecture": "x86_64"
+      }
+    ],
+    "mirror_release_tag": "sgmusic-v1.6.9",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/sgmusic-v1.6.9"
+  },
+  "padstage": {
+    "source_repository": "ALTERLK/PadStage",
+    "source_release_id": 501802452,
+    "source_tag": "v0.6.0",
+    "source_published_at": "2026-12-29T03:13:46Z",
+    "synced_at": "2026-12-29T06:51:03.605354+00:00",
+    "assets": [
+      {
+        "source_asset_id": 962463556,
+        "filename": "PadStage-v0.6.0.apk",
+        "original_filename": "PadStage-v0.6.0.apk",
+        "sha256": "413cd9adc02fb114b9a428123c231dfd9d2c4abf37d9282ee3f87b72b1df1c1b",
+        "file_size": 140824,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "padstage-v0.6.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/padstage-v0.6.0"
+  },
+  "iqoo3-iqooneo6se-root": {
+    "source_repository": "NaOH3326/IQOO3-IQOONeo6SE-ROOT",
+    "source_release_id": 501968143,
+    "source_tag": "v0.3",
+    "source_published_at": "2026-12-29T06:34:20Z",
+    "synced_at": "2026-12-29T06:51:19.620061+00:00",
+    "assets": [
+      {
+        "source_asset_id": 963310883,
+        "filename": "iQOO-OneKey.apk",
+        "original_filename": "iQOO-OneKey.apk",
+        "sha256": "165bd8b7fbfa8c44e3eaf4c413f66fdf0a1f8e1e0d4075c19aca1a37da85964c",
+        "file_size": 21481641,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "iqoo3-iqooneo6se-root-v0.3",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/iqoo3-iqooneo6se-root-v0.3"
+  },
+  "x": {
+    "source_repository": "ww2459856134-max/-x",
+    "source_release_id": 501979905,
+    "source_tag": "261229_2275",
+    "source_published_at": "2026-12-29T06:47:49Z",
+    "synced_at": "2026-12-29T06:51:27.757160+00:00",
+    "assets": [
+      {
+        "source_asset_id": 963367736,
+        "filename": "touchtool-b.apk",
+        "original_filename": "touchtool-b.apk",
+        "sha256": "04fd1e798073bf127ec8490ffca3be8542e55d115e3421cf63313ffec44e7667",
+        "file_size": 66660838,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "x-261229_2275",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/x-261229_2275"
+  },
+  "debloat-kit": {
+    "source_repository": "deba608/debloat-kit",
+    "source_release_id": 500703353,
+    "source_tag": "v2.1.4",
+    "source_published_at": "2026-12-28T10:39:02Z",
+    "synced_at": "2026-12-29T06:51:34.283467+00:00",
+    "assets": [
+      {
+        "source_asset_id": 957818378,
+        "filename": "DebloatKit-v2.1.4-android.apk",
+        "original_filename": "DebloatKit-v2.1.4-android.apk",
+        "sha256": "13af9526260e782dc9f6262067c6542f58a9c75a3b0e33217d1a974e04928a44",
+        "file_size": 34375809,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "debloat-kit-v2.1.4",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/debloat-kit-v2.1.4"
+  },
+  "light-debloat": {
+    "source_repository": "LIGHTKRUSHER/LIGHT-Debloat",
+    "source_release_id": 501926594,
+    "source_tag": "v1.3.0",
+    "source_published_at": "2026-12-29T05:45:32Z",
+    "synced_at": "2026-12-29T06:51:38.898708+00:00",
+    "assets": [
+      {
+        "source_asset_id": 963102361,
+        "filename": "LIGHT-Debloat-v1.3.0.apk",
+        "original_filename": "LIGHT-Debloat-v1.3.0.apk",
+        "sha256": "a862edda1a319e75e605776ac745c769e927db257a6de30184dbcf674307f8ca",
+        "file_size": 25724690,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "light-debloat-v1.3.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/light-debloat-v1.3.0"
+  },
+  "x5-workstation": {
+    "source_repository": "PX-VOID/X5-workstation",
+    "source_release_id": 501965224,
+    "source_tag": "v0.7.0-phase7",
+    "source_published_at": "2026-12-29T06:30:50Z",
+    "synced_at": "2026-12-29T06:51:54.219885+00:00",
+    "assets": [
+      {
+        "source_asset_id": 963297055,
+        "filename": "x5-v0.7.0-phase7-arm64.apk",
+        "original_filename": "x5-v0.7.0-phase7-arm64.apk",
+        "sha256": "714696a3b7572e9220441080965514951d0704c76ef50e2296793ab3079e36f5",
+        "file_size": 5267243,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "x5-workstation-v0.7.0-phase7",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/x5-workstation-v0.7.0-phase7"
+  },
+  "boxtools": {
+    "source_repository": "Jack4B/boxTools",
+    "source_release_id": 501546180,
+    "source_tag": "v1.1.0",
+    "source_published_at": "2026-12-28T22:15:22Z",
+    "synced_at": "2026-12-29T06:51:59.352853+00:00",
+    "assets": [
+      {
+        "source_asset_id": 961234175,
+        "filename": "leelbox-pilot-1.1.0.apk",
+        "original_filename": "leelbox-pilot-1.1.0.apk",
+        "sha256": "d6d7f911aab35d2976693658dd08b91583a76053fbd457d548eb975c1784dce8",
+        "file_size": 5966678,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "boxtools-v1.1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/boxtools-v1.1.0"
+  },
+  "staroot": {
+    "source_repository": "MallKeyyy/Staroot",
+    "source_release_id": 501943402,
+    "source_tag": "main",
+    "source_published_at": "2026-12-29T06:05:13Z",
+    "synced_at": "2026-12-29T06:52:12.496051+00:00",
+    "assets": [
+      {
+        "source_asset_id": 963201734,
+        "filename": "Staroot.apk",
+        "original_filename": "Staroot.apk",
+        "sha256": "fc9c0c5bc04807bd9bdb24804b05bbd3d883770ccab4f317e97def94cc38f0c2",
+        "file_size": 5714813,
+        "architecture": "arm64-v8a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "staroot-main",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/staroot-main"
+  },
+  "gripsense": {
+    "source_repository": "nekomi66/GripSense",
+    "source_release_id": 501939927,
+    "source_tag": "v2.24.2",
+    "source_published_at": "2026-12-29T06:01:30Z",
+    "synced_at": "2026-12-29T06:52:16.914936+00:00",
+    "assets": [
+      {
+        "source_asset_id": 963168606,
+        "filename": "GripSense-2.24.2-gripsense-v37.apk",
+        "original_filename": "GripSense-2.24.2-gripsense-v37.apk",
+        "sha256": "41380bd86fef248434e0071e40e5e43584d7cf49b1bf7cca60f2446e078e037b",
+        "file_size": 8578773,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "gripsense-v2.24.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/gripsense-v2.24.2"
+  },
+  "dual-volume": {
+    "source_repository": "CKRetroTech/Dual-Volume",
+    "source_release_id": 501966817,
+    "source_tag": "v1.0",
+    "source_published_at": "2026-12-29T06:41:07Z",
+    "synced_at": "2026-12-29T06:52:20.500612+00:00",
+    "assets": [
+      {
+        "source_asset_id": 963339629,
+        "filename": "DualVolume-1.0.apk",
+        "original_filename": "DualVolume-1.0.apk",
+        "sha256": "fbb4313cc7c77a7dd3d2819fc592b45ccd42000b863a0080fb5cac30cd9271a0",
+        "file_size": 25346,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "dual-volume-v1.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/dual-volume-v1.0"
+  },
+  "trash-removal": {
+    "source_repository": "FreddyRamirez202/trash-removal",
+    "source_release_id": 501926866,
+    "source_tag": "v1.2.0",
+    "source_published_at": "2026-12-29T05:45:37Z",
+    "synced_at": "2026-12-29T06:52:24.819207+00:00",
+    "assets": [
+      {
+        "source_asset_id": 963103818,
+        "filename": "TrashRemoval-v1.2.0.apk",
+        "original_filename": "TrashRemoval-v1.2.0.apk",
+        "sha256": "8e1259d069ec41e0364955b8ac8e8cba532e949003bc614033abdbadb0ed5a49",
+        "file_size": 17293223,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "trash-removal-v1.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/trash-removal-v1.2.0"
+  },
+  "quest-keepalive": {
+    "source_repository": "leonsilicon/quest-keepalive",
+    "source_release_id": 501944361,
+    "source_tag": "v0.2.3",
+    "source_published_at": "2026-12-29T06:06:23Z",
+    "synced_at": "2026-12-29T06:52:30.346560+00:00",
+    "assets": [
+      {
+        "source_asset_id": 963190679,
+        "filename": "quest-keepalive-0.2.3.apk",
+        "original_filename": "quest-keepalive-0.2.3.apk",
+        "sha256": "eb5e8e67f319f239489e4fd3dc4f9d1b6c268242a2b0a66c0e04ab8450f83d23",
+        "file_size": 4317344,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "quest-keepalive-v0.2.3",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/quest-keepalive-v0.2.3"
   }
 }
