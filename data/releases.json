@@ -44886,5 +44886,328 @@
     ],
     "mirror_release_tag": "transsion-ota-finder-v1.5.0",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/transsion-ota-finder-v1.5.0"
+  },
+  "timeguard": {
+    "source_repository": "weiguang2345/TimeGuard",
+    "source_release_id": 504875016,
+    "source_tag": "v2.1.1",
+    "source_published_at": "2026-12-31T03:47:58Z",
+    "synced_at": "2026-12-31T05:54:16.940293+00:00",
+    "assets": [
+      {
+        "source_asset_id": 975766006,
+        "filename": "TimeGuard-v2.1.1.apk",
+        "original_filename": "TimeGuard-v2.1.1.apk",
+        "sha256": "083924cd533c26ee942892e898164e0b3e8873ab3223fc3bc78356ef90d8d52e",
+        "file_size": 115458,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "timeguard-v2.1.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/timeguard-v2.1.1"
+  },
+  "arca": {
+    "source_repository": "rootLocalGhost/Arca",
+    "source_release_id": 504918104,
+    "source_tag": "v3.0.0",
+    "source_published_at": "2026-12-31T04:45:04Z",
+    "synced_at": "2026-12-31T05:54:30.376327+00:00",
+    "assets": [
+      {
+        "source_asset_id": 975991200,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "5d7dd3e229310b09a8c4c619e197edb9a47cd97c07ed1ab12bbaa6ea076cb5f1",
+        "file_size": 13710003,
+        "architecture": "arm64-v8a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "arca-v3.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/arca-v3.0.0"
+  },
+  "edgeflow-oho-plus": {
+    "source_repository": "batrunghoang833/EdgeFlow-OHO-Plus",
+    "source_release_id": 504965372,
+    "source_tag": "v2.0.0",
+    "source_published_at": "2026-12-31T05:46:31Z",
+    "synced_at": "2026-12-31T05:54:34.044285+00:00",
+    "assets": [
+      {
+        "source_asset_id": 976227315,
+        "filename": "EdgeFlow-OHO-Plus-v2.0.0.apk",
+        "original_filename": "EdgeFlow-OHO-Plus-v2.0.0.apk",
+        "sha256": "1e091b823534af98348e2b9f67fc0ecc47211f6d643996e002606c35eba7d22c",
+        "file_size": 1460158,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "edgeflow-oho-plus-v2.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/edgeflow-oho-plus-v2.0.0"
+  },
+  "dsh-launcher-android": {
+    "source_repository": "qawse110/dsh-launcher-android",
+    "source_release_id": 504950869,
+    "source_tag": "v4.32.3",
+    "source_published_at": "2026-12-31T05:27:48Z",
+    "synced_at": "2026-12-31T05:54:41.218401+00:00",
+    "assets": [
+      {
+        "source_asset_id": 976179938,
+        "filename": "DshLauncher-v4.32.3.apk",
+        "original_filename": "DshLauncher-v4.32.3.apk",
+        "sha256": "052116c5b270dc7374fa0df869fc55b81c9f4714e862b57e3fffbfa636245c4a",
+        "file_size": 84094371,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "dsh-launcher-android-v4.32.3",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/dsh-launcher-android-v4.32.3"
+  },
+  "lizard-kq-framework": {
+    "source_repository": "PoorMaid/lizard-kq-framework",
+    "source_release_id": 504952999,
+    "source_tag": "v2.6.0",
+    "source_published_at": "2026-12-31T05:30:41Z",
+    "synced_at": "2026-12-31T05:54:44.550381+00:00",
+    "assets": [
+      {
+        "source_asset_id": 976174714,
+        "filename": "LizardKqFramework-2.6.0.apk",
+        "original_filename": "LizardKqFramework-2.6.0.apk",
+        "sha256": "ef7237acd21e4e3067f2605db1ac353f4ee3f090468225e96144ad969f7b8297",
+        "file_size": 582857,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "lizard-kq-framework-v2.6.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/lizard-kq-framework-v2.6.0"
+  },
+  "carbridge": {
+    "source_repository": "yuangr/carbridge",
+    "source_release_id": 504963494,
+    "source_tag": "v0.9.3",
+    "source_published_at": "2026-12-31T05:44:10Z",
+    "synced_at": "2026-12-31T05:54:47.858284+00:00",
+    "assets": [
+      {
+        "source_asset_id": 976218019,
+        "filename": "carbridge-0.9.3.apk",
+        "original_filename": "carbridge-0.9.3.apk",
+        "sha256": "4c2cc8dd4a2e1e681b7596c855a8c607159c4279ffcfb05df7f24454571d075a",
+        "file_size": 993358,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "carbridge-v0.9.3",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/carbridge-v0.9.3"
+  },
+  "ceejvfx-apps": {
+    "source_repository": "ceejvfx/ceejvfx-apps",
+    "source_release_id": 504968423,
+    "source_tag": "gainlab-v0.3.2",
+    "source_published_at": "2026-12-31T05:50:13Z",
+    "synced_at": "2026-12-31T05:54:51.033996+00:00",
+    "assets": [
+      {
+        "source_asset_id": 976242029,
+        "filename": "GainLab.apk",
+        "original_filename": "GainLab.apk",
+        "sha256": "cb9d855f84c8c8531e7718bdcfedf887b8655f7e2dce20babb3e2b85beaa1b29",
+        "file_size": 1437575,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "ceejvfx-apps-gainlab-v0.3.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/ceejvfx-apps-gainlab-v0.3.2"
+  },
+  "droidmony": {
+    "source_repository": "NarYuki/Droidmony",
+    "source_release_id": 502107428,
+    "source_tag": "v0.2.0",
+    "source_published_at": "2026-12-29T09:41:01Z",
+    "synced_at": "2026-12-31T05:54:55.871245+00:00",
+    "assets": [
+      {
+        "source_asset_id": 964175372,
+        "filename": "droidmony-0.2.0.apk",
+        "original_filename": "droidmony-0.2.0.apk",
+        "sha256": "677ff3cda274d7450d34e5cb1d8da7ee2bf8045ed8021f699888548af74fbdb3",
+        "file_size": 21310055,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "droidmony-v0.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/droidmony-v0.2.0"
+  },
+  "s10-ghostlock": {
+    "source_repository": "KippCodes/s10-ghostlock",
+    "source_release_id": 503628529,
+    "source_tag": "v1.2.1",
+    "source_published_at": "2026-12-30T08:24:26Z",
+    "synced_at": "2026-12-31T05:55:00.978470+00:00",
+    "assets": [
+      {
+        "source_asset_id": 970407072,
+        "filename": "s10root-1.2.1.apk",
+        "original_filename": "s10root-1.2.1.apk",
+        "sha256": "bea35073344196240c24b1c5214258b8ce502e2eaa24621fc1a3c357e57b668c",
+        "file_size": 24946055,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "s10-ghostlock-v1.2.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/s10-ghostlock-v1.2.1"
+  },
+  "idledeck": {
+    "source_repository": "pannpanns/IdleDeck",
+    "source_release_id": 504968362,
+    "source_tag": "v0.7.0",
+    "source_published_at": "2026-12-31T05:50:25Z",
+    "synced_at": "2026-12-31T05:55:04.406420+00:00",
+    "assets": [
+      {
+        "source_asset_id": 976248745,
+        "filename": "IdleDeck-Android-1.0.2.apk",
+        "original_filename": "IdleDeck-Android-1.0.2.apk",
+        "sha256": "fd18ee9a48f127a7cb1b8de711dcb99f384ed1c4787b17cf26871b29d3ea248c",
+        "file_size": 184796,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "idledeck-v0.7.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/idledeck-v0.7.0"
+  },
+  "hesroot": {
+    "source_repository": "cardkejm/HesRoot",
+    "source_release_id": 502285540,
+    "source_tag": "v1.2.1",
+    "source_published_at": "2026-12-29T11:27:03Z",
+    "synced_at": "2026-12-31T05:55:09.571095+00:00",
+    "assets": [
+      {
+        "source_asset_id": 964777761,
+        "filename": "HesRoot-v1.2.1.apk",
+        "original_filename": "HesRoot-v1.2.1.apk",
+        "sha256": "6d06439750c6d5ef1e5438032a2106bdf7151f8885c6668c97e32cabf0af2610",
+        "file_size": 48744945,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "hesroot-v1.2.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/hesroot-v1.2.1"
+  },
+  "ya3mc": {
+    "source_repository": "mankebi290/YA3MC",
+    "source_release_id": 504959272,
+    "source_tag": "v0.2.6",
+    "source_published_at": "2026-12-31T05:38:42Z",
+    "synced_at": "2026-12-31T05:55:13.517682+00:00",
+    "assets": [
+      {
+        "source_asset_id": 976196773,
+        "filename": "YA3MC-v0.2.6-arm64-v8a.apk",
+        "original_filename": "YA3MC-v0.2.6-arm64-v8a.apk",
+        "sha256": "f75e3dfe85e644ee537ae4e87b33f7685852d4d082b8d8c16a463a1f5faeebfc",
+        "file_size": 15618602,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "ya3mc-v0.2.6",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/ya3mc-v0.2.6"
+  },
+  "honortemproot": {
+    "source_repository": "LJ6776/HonorTempRoot",
+    "source_release_id": 504966339,
+    "source_tag": "v3.00",
+    "source_published_at": "2026-12-31T05:47:37Z",
+    "synced_at": "2026-12-31T05:55:35.325851+00:00",
+    "assets": [
+      {
+        "source_asset_id": 976231510,
+        "filename": "HonorTempRoot-v3.00.apk",
+        "original_filename": "HonorTempRoot-v3.00.apk",
+        "sha256": "b47bc6f0464e8724ab66cb2e46060c52ae908e22e0d5b1d282bf06bee8c86f86",
+        "file_size": 94345280,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "honortemproot-v3.00",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/honortemproot-v3.00"
+  },
+  "openandroidassistant": {
+    "source_repository": "w1b/OpenAndroidAssistant",
+    "source_release_id": 503400368,
+    "source_tag": "v0.1.1",
+    "source_published_at": "2026-12-30T04:01:31Z",
+    "synced_at": "2026-12-31T05:55:52.517739+00:00",
+    "assets": [
+      {
+        "source_asset_id": 969272124,
+        "filename": "OpenAndroidAssistant-v0.1.1.apk",
+        "original_filename": "OpenAndroidAssistant-v0.1.1.apk",
+        "sha256": "9be78c528bbb7d26ce73e92527af010143d46386a797cae586ca5dac0d71f00d",
+        "file_size": 102560445,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "openandroidassistant-v0.1.1",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/openandroidassistant-v0.1.1"
+  },
+  "not-a-thing-launcher": {
+    "source_repository": "alakmar344/Not-a-thing-launcher",
+    "source_release_id": 504904986,
+    "source_tag": "v0",
+    "source_published_at": "2026-12-31T04:27:17Z",
+    "synced_at": "2026-12-31T05:55:56.408721+00:00",
+    "assets": [
+      {
+        "source_asset_id": 975921000,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "309382d5be00aed2920428bce994fdca114009028c23aae0542c2828180d3343",
+        "file_size": 6220295,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "not-a-thing-launcher-v0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/not-a-thing-launcher-v0"
+  },
+  "extdesk-remote": {
+    "source_repository": "dtdzsf/extdesk-remote",
+    "source_release_id": 504932276,
+    "source_tag": "v1.2.0",
+    "source_published_at": "2026-12-31T05:03:36Z",
+    "synced_at": "2026-12-31T05:56:00.786791+00:00",
+    "assets": [
+      {
+        "source_asset_id": 976061708,
+        "filename": "ExtDesk-Remote-v1.2.0-release.apk",
+        "original_filename": "ExtDesk-Remote-v1.2.0-release.apk",
+        "sha256": "d2774f3999d2d297d6470d5f03fac64d2d79271d4bc67893294f9bbe8032b975",
+        "file_size": 23100276,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "extdesk-remote-v1.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/extdesk-remote-v1.2.0"
+  },
+  "android-audiopilot": {
+    "source_repository": "Jeoitim/android-audiopilot",
+    "source_release_id": 504954387,
+    "source_tag": "v0.2.0",
+    "source_published_at": "2026-12-31T05:32:29Z",
+    "synced_at": "2026-12-31T05:56:05.844105+00:00",
+    "assets": [
+      {
+        "source_asset_id": 976174268,
+        "filename": "AudioPilot-0.2.0.apk",
+        "original_filename": "AudioPilot-0.2.0.apk",
+        "sha256": "ecf5d65bf829e491fd8a9f239dbb461a56482e6ddb8ec6fab8c974dbcf9490b7",
+        "file_size": 24085062,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "android-audiopilot-v0.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/android-audiopilot-v0.2.0"
   }
 }
