@@ -3178,22 +3178,30 @@
   },
   "shizako": {
     "source_repository": "xm1437/Shizako",
-    "source_release_id": 499351747,
-    "source_tag": "zako4.50",
-    "source_published_at": "2026-12-27T08:53:38Z",
-    "synced_at": "2026-12-27T12:12:39.967358+00:00",
+    "source_release_id": 505683263,
+    "source_tag": "zako4.51元旦特供",
+    "source_published_at": "2026-12-31T18:03:38Z",
+    "synced_at": "2026-12-31T19:44:10.323759+00:00",
     "assets": [
       {
-        "source_asset_id": 951520648,
-        "filename": "shizako-zako4.50-release.apk",
-        "original_filename": "shizako-zako4.50-release.apk",
-        "sha256": "610aa1f5131f2e1090fc824e380db337e2e7eaba99a488911501edb5c73f6e41",
-        "file_size": 7805206,
+        "source_asset_id": 979725085,
+        "filename": "shizako-fdroid-release.apk",
+        "original_filename": "shizako-fdroid-release.apk",
+        "sha256": "8c7f600bead9616ea96d3f243a0214e80fb0e1f0bef56d915b06c2b5c544e12a",
+        "file_size": 8017217,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      },
+      {
+        "source_asset_id": 979478056,
+        "filename": "shizako-zako4.51-release.apk",
+        "original_filename": "shizako-zako4.51-release.apk",
+        "sha256": "720af5687a665fdd64ac25656341e200b32ac0bc02c342a99b77a5c468e9e14f",
+        "file_size": 8127937,
         "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
       }
     ],
-    "mirror_release_tag": "shizako-zako4.50",
-    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shizako-zako4.50"
+    "mirror_release_tag": "shizako-zako4.51",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/shizako-zako4.51"
   },
   "aether": {
     "source_repository": "Zhou-Shilin/Aether",
@@ -45338,5 +45346,249 @@
     ],
     "mirror_release_tag": "tws-latency-v0.3.0",
     "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/tws-latency-v0.3.0"
+  },
+  "anitts": {
+    "source_repository": "Noah-DxD/AniTTS",
+    "source_release_id": 505761588,
+    "source_tag": "v1.0.0",
+    "source_published_at": "2026-12-31T19:33:42Z",
+    "synced_at": "2026-12-31T19:43:48.862745+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979852470,
+        "filename": "AniTTS-v1.0.0-arm64-v8a.apk",
+        "original_filename": "AniTTS-v1.0.0-arm64-v8a.apk",
+        "sha256": "a68ebcfab634ffea034ef30c58d1608f03363df94e2473952cd7d49bad00c037",
+        "file_size": 93868698,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "anitts-v1.0.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/anitts-v1.0.0"
+  },
+  "bitlockerdroid": {
+    "source_repository": "Linoleic/BitLockerDroid",
+    "source_release_id": 505717754,
+    "source_tag": "v1.6.0",
+    "source_published_at": "2026-12-31T18:41:52Z",
+    "synced_at": "2026-12-31T19:43:57.451126+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979637882,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "3dd413283874d232c4ef47f90aa1231b795233e10055a2e44d968bb9fd41c7a2",
+        "file_size": 11066403,
+        "architecture": "arm64-v8a, armeabi-v7a, x86_64"
+      }
+    ],
+    "mirror_release_tag": "bitlockerdroid-v1.6.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/bitlockerdroid-v1.6.0"
+  },
+  "celsuite-p2p": {
+    "source_repository": "HenryJayZ/CelSuite_P2P",
+    "source_release_id": 505711119,
+    "source_tag": "v2612.31.2",
+    "source_published_at": "2026-12-31T18:34:18Z",
+    "synced_at": "2026-12-31T19:44:01.876155+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979606792,
+        "filename": "CelSuite-P2P-v2612.31.2.apk",
+        "original_filename": "CelSuite-P2P-v2612.31.2.apk",
+        "sha256": "1f5072ba056ee7cb6a34bd3e8d17956bc03b62368b9d95a33970c23ca8e08967",
+        "file_size": 6812035,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "celsuite-p2p-v2612.31.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/celsuite-p2p-v2612.31.2"
+  },
+  "box-bridge": {
+    "source_repository": "kernel-tester-x/Box-Bridge",
+    "source_release_id": 505707157,
+    "source_tag": "v2.7.0-b31",
+    "source_published_at": "2026-12-31T18:29:56Z",
+    "synced_at": "2026-12-31T19:44:34.156433+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979587801,
+        "filename": "Box-Bridge-arm64-v8a.apk",
+        "original_filename": "Box-Bridge-arm64-v8a.apk",
+        "sha256": "1f0d145bfaf766c3d3a9d9b562aca77d2ef5a49e00d0c56c5800552a43544f4b",
+        "file_size": 67998280,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "box-bridge-v2.7.0-b31",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/box-bridge-v2.7.0-b31"
+  },
+  "pebble-personal": {
+    "source_repository": "NielaoGanBu/Pebble-Personal",
+    "source_release_id": 505764254,
+    "source_tag": "v1.2.1-personal.5",
+    "source_published_at": "2026-12-31T19:36:58Z",
+    "synced_at": "2026-12-31T19:44:38.843135+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979864907,
+        "filename": "Pebble-Personal-1.2.1-personal.5.apk",
+        "original_filename": "Pebble-Personal-1.2.1-personal.5.apk",
+        "sha256": "1be617479bc78474ef9a8d4144a4fd162bd03ede53cda4ccd8e2b65af571f8bd",
+        "file_size": 9026735,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "pebble-personal-v1.2.1-personal.5",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/pebble-personal-v1.2.1-personal.5"
+  },
+  "otter": {
+    "source_repository": "SoFluffyOS/otter",
+    "source_release_id": 505379863,
+    "source_tag": "v0.2.0",
+    "source_published_at": "2026-12-31T13:13:40Z",
+    "synced_at": "2026-12-31T19:44:47.385088+00:00",
+    "assets": [
+      {
+        "source_asset_id": 978143152,
+        "filename": "Otter-0.2.0.apk",
+        "original_filename": "Otter-0.2.0.apk",
+        "sha256": "3c55d7e01c244f24359456b4d9ed0c30b1185534b84e7ee694f7fc3142289c59",
+        "file_size": 19144543,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 978143153,
+        "filename": "Otter-android.apk",
+        "original_filename": "Otter-android.apk",
+        "sha256": "3c55d7e01c244f24359456b4d9ed0c30b1185534b84e7ee694f7fc3142289c59",
+        "file_size": 19144543,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "otter-v0.2.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/otter-v0.2.0"
+  },
+  "agora": {
+    "source_repository": "newo-ether/Agora",
+    "source_release_id": 501090984,
+    "source_tag": "v2.4.2",
+    "source_published_at": "2026-12-28T15:49:55Z",
+    "synced_at": "2026-12-31T19:44:54.850629+00:00",
+    "assets": [
+      {
+        "source_asset_id": 959340629,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "00151978f2999a0ede5fe22bea85bef2dd67db807994c6eeebcb63e49d193f94",
+        "file_size": 63860760,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "agora-v2.4.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/agora-v2.4.2"
+  },
+  "resdrop-screen-resolution-dpi": {
+    "source_repository": "scabarix/ResDrop-Screen-Resolution-DPI",
+    "source_release_id": 505661422,
+    "source_tag": "v1.4",
+    "source_published_at": "2026-12-31T17:40:33Z",
+    "synced_at": "2026-12-31T19:44:58.925916+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979374125,
+        "filename": "ResDrop-1.4-release.apk",
+        "original_filename": "ResDrop-1.4-release.apk",
+        "sha256": "14a9984f71195184294fb5e748b8897534198946b1da98e71276da99dcd8d70e",
+        "file_size": 562512,
+        "architecture": "unknown"
+      }
+    ],
+    "mirror_release_tag": "resdrop-screen-resolution-dpi-v1.4",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/resdrop-screen-resolution-dpi-v1.4"
+  },
+  "cve-2026-98260-cve-2026-99490-vivo-temproot": {
+    "source_repository": "aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot",
+    "source_release_id": 502416329,
+    "source_tag": "v3.12.0",
+    "source_published_at": "2026-12-29T13:16:45Z",
+    "synced_at": "2026-12-31T19:45:20.415406+00:00",
+    "assets": [
+      {
+        "source_asset_id": 965206145,
+        "filename": "VivoRoot-v3.12.0-release.apk",
+        "original_filename": "VivoRoot-v3.12.0-release.apk",
+        "sha256": "151041ce04bda5d4edaf57e93d1cbbe44e4993c77412b3b786c8165f47110539",
+        "file_size": 10120960,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "cve-2026-98260-cve-2026-99490-vivo-temproot-v3.12.0",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/cve-2026-98260-cve-2026-99490-vivo-temproot-v3.12.0"
+  },
+  "stutter-watch": {
+    "source_repository": "flochiii/stutter-watch",
+    "source_release_id": 505754817,
+    "source_tag": "v0.8.4",
+    "source_published_at": "2026-12-31T19:25:22Z",
+    "synced_at": "2026-12-31T19:45:31.837949+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979829527,
+        "filename": "stutter-watch-android-v0.8.4-arm64.apk",
+        "original_filename": "stutter-watch-android-v0.8.4-arm64.apk",
+        "sha256": "883ddc50dc54a25fc135ca999bb9f4ac7d506a2b8164c8aa6b3bcb0fb138044a",
+        "file_size": 30004583,
+        "architecture": "arm64-v8a"
+      },
+      {
+        "source_asset_id": 979832126,
+        "filename": "stutter-watch-android-v0.8.4-universal.apk",
+        "original_filename": "stutter-watch-android-v0.8.4-universal.apk",
+        "sha256": "3f3a440ab333bba17ae9d2828cea3d5a9e24d238e6a922a8a3bfc3e473f2f074",
+        "file_size": 37283434,
+        "architecture": "arm64-v8a, armeabi-v7a"
+      }
+    ],
+    "mirror_release_tag": "stutter-watch-v0.8.4",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/stutter-watch-v0.8.4"
+  },
+  "droidmode": {
+    "source_repository": "zax4r0/DroidMode",
+    "source_release_id": 505770142,
+    "source_tag": "v1.3.2",
+    "source_published_at": "2026-12-31T19:44:39Z",
+    "synced_at": "2026-12-31T19:45:39.128906+00:00",
+    "assets": [
+      {
+        "source_asset_id": 979894967,
+        "filename": "app-release.apk",
+        "original_filename": "app-release.apk",
+        "sha256": "6e01fb226f476878b1714a55c7730348f020a75061482e1fe06b98d1cbfc4a4f",
+        "file_size": 18241815,
+        "architecture": "arm64-v8a, armeabi-v7a, x86, x86_64"
+      }
+    ],
+    "mirror_release_tag": "droidmode-v1.3.2",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/droidmode-v1.3.2"
+  },
+  "opencode-mobile-standalone": {
+    "source_repository": "awdasddawsdsadwa-stack/opencode-mobile-standalone",
+    "source_release_id": 505202975,
+    "source_tag": "v0.5.7",
+    "source_published_at": "2026-12-31T10:15:38Z",
+    "synced_at": "2026-12-31T19:46:04.947123+00:00",
+    "assets": [
+      {
+        "source_asset_id": 977340548,
+        "filename": "opencode-mobile-0.5.7-arm64.apk",
+        "original_filename": "opencode-mobile-0.5.7-arm64.apk",
+        "sha256": "5c9e4f279d366c6eb742097bdc81023734126922a093a40854c5129591b95433",
+        "file_size": 117326200,
+        "architecture": "arm64-v8a"
+      }
+    ],
+    "mirror_release_tag": "opencode-mobile-standalone-v0.5.7",
+    "mirror_release_url": "https://github.com/2303630100089-lang/shizuku-apps-root-alternative/releases/tag/opencode-mobile-standalone-v0.5.7"
   }
 }
